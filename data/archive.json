@@ -480,7 +480,7 @@
       "title": "2manychain$",
       "dek": "Single release.",
       "description": "Teased as “*2manychain$ 🔗🌐🔗”.",
-      "image": "assets/placeholder-release.svg",
+      "image": "assets/2manychains-cover.jpg",
       "links": [
         {
           "label": "open project",
@@ -490,6 +490,10 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/p/CIG1UfapkME/"
+        },
+        {
+          "label": "bandcamp",
+          "url": "https://worldwidewev.bandcamp.com/track/2manychains"
         }
       ],
       "tags": [
@@ -507,9 +511,14 @@
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/p/CIG1UfapkME/"
+          },
+          {
+            "label": "bandcamp",
+            "url": "https://worldwidewev.bandcamp.com/track/2manychains"
           }
         ]
-      }
+      },
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAIDBf/EACAQAAICAQMFAAAAAAAAAAAAAAABAhEDIjFREiFhgaH/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A5ySS8luOpRdW/hNWrW3JtDNUac5LS1sBhkg4TcXTrgFZJ9U2+/sARFtFSdIACAAB/9k="
     },
     {
       "showInArchive": true,
@@ -868,7 +877,7 @@
       "title": "powerstar",
       "dek": "Single release.",
       "description": "“my new song ‘powerstar’ 🌠”, visuals by @lordstingray, 952 likes.",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c200017312cad8d5a5b8cde4",
+      "image": "assets/hero-streaming-cover.jpg",
       "links": [
         {
           "label": "open project",
@@ -880,8 +889,8 @@
           "url": "https://www.instagram.com/reel/Cgr5qGPJQB5/"
         },
         {
-          "label": "spotify",
-          "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+          "label": "apple music",
+          "url": "https://music.apple.com/us/album/powerstar/1801477961?i=1801477964"
         }
       ],
       "tags": [
@@ -901,11 +910,12 @@
             "url": "https://www.instagram.com/reel/Cgr5qGPJQB5/"
           },
           {
-            "label": "spotify",
-            "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+            "label": "apple music",
+            "url": "https://music.apple.com/us/album/powerstar/1801477961?i=1801477964"
           }
         ]
-      }
+      },
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAIDAf/EABwQAAICAgMAAAAAAAAAAAAAAAABAhEDQRIiUf/EABcBAQEBAQAAAAAAAAAAAAAAAAEAAwT/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAREh/9oADAMBAAIRAxEAPwDMFwycNJrxlLL2txVGHHdtZAN22wBAASdk7q9KgAIj/9k="
     },
     {
       "showInArchive": true,
@@ -918,7 +928,7 @@
       "title": "gotsmoke",
       "dek": "Single release.",
       "description": "“my new song ‘gotsmoke’ 🌐”.",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c200017312cad8d5a5b8cde4",
+      "image": "assets/hero-streaming-cover.jpg",
       "links": [
         {
           "label": "open project",
@@ -930,8 +940,8 @@
           "url": "https://www.instagram.com/reel/Cg0gn4dL7Pa/"
         },
         {
-          "label": "spotify",
-          "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+          "label": "apple music",
+          "url": "https://music.apple.com/us/album/gotsmoke/1801477961?i=1801477962"
         }
       ],
       "tags": [
@@ -951,11 +961,12 @@
             "url": "https://www.instagram.com/reel/Cg0gn4dL7Pa/"
           },
           {
-            "label": "spotify",
-            "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+            "label": "apple music",
+            "url": "https://music.apple.com/us/album/gotsmoke/1801477961?i=1801477962"
           }
         ]
-      }
+      },
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAIDAf/EABwQAAICAgMAAAAAAAAAAAAAAAABAhEDQRIiUf/EABcBAQEBAQAAAAAAAAAAAAAAAAEAAwT/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAREh/9oADAMBAAIRAxEAPwDMFwycNJrxlLL2txVGHHdtZAN22wBAASdk7q9KgAIj/9k="
     },
     {
       "showInArchive": true,
@@ -1069,7 +1080,7 @@
       "title": "deep pockets dub",
       "dek": "Single release.",
       "description": "“hidden B side unlocked: deep pockets dub 💽. ‘hot’ was originally an EP with two campaign placements lined up.”",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c200017312cad8d5a5b8cde4",
+      "image": "assets/hot-ep-streaming-cover.jpg",
       "links": [
         {
           "label": "open project",
@@ -1081,8 +1092,8 @@
           "url": "https://www.instagram.com/p/CtiH85aNIIs/"
         },
         {
-          "label": "spotify",
-          "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+          "label": "apple music",
+          "url": "https://music.apple.com/us/album/deep-pockets-dub/1801482475?i=1801482477"
         }
       ],
       "tags": [
@@ -1104,11 +1115,12 @@
             "url": "https://www.instagram.com/p/CtiH85aNIIs/"
           },
           {
-            "label": "spotify",
-            "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+            "label": "apple music",
+            "url": "https://music.apple.com/us/album/deep-pockets-dub/1801482475?i=1801482477"
           }
         ]
-      }
+      },
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAMEAf/EACAQAAICAQQDAQAAAAAAAAAAAAABAgMRISJBYRIxUXH/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABkRAQEBAAMAAAAAAAAAAAAAAAABEQIxMv/aAAwDAQACEQMRAD8Aw0wUpJPkvdVBQiox17I14cdfS+FPPdnMm8Y3cAu6rxkxmawwdb1A0iuTjJYKW2PpfgAb2pPKIAEm/9k="
     },
     {
       "showInArchive": true,
@@ -1527,7 +1539,7 @@
       "title": "savestate (wev’s metro acid mix) for boy.2ooo",
       "dek": "Remix release.",
       "description": "“have been rinsing this heavy in my sets lately.” How-i-made-it reel exists.",
-      "image": "assets/placeholder-release.svg",
+      "image": "assets/savestate-wevs-metro-acid-mix-cover.jpg",
       "links": [
         {
           "label": "open project",
@@ -1537,6 +1549,10 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/reel/DG6E6Lsxydm/"
+        },
+        {
+          "label": "bandcamp",
+          "url": "https://boy2000.bandcamp.com/track/savestate-wevs-metro-acid-mix"
         }
       ],
       "tags": [
@@ -1554,9 +1570,14 @@
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/reel/DG6E6Lsxydm/"
+          },
+          {
+            "label": "bandcamp",
+            "url": "https://boy2000.bandcamp.com/track/savestate-wevs-metro-acid-mix"
           }
         ]
-      }
+      },
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAAMAAAAAAAAAAAAAAAAAAAEDBP/EAB0QAAIDAAIDAAAAAAAAAAAAAAABAgMREhMhMWH/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A3XW9MU+LlrzwWJ6kw/pRXKUbXDjkF6k3ugaAQmABGLQAG4AAP//Z"
     },
     {
       "showInArchive": true,
@@ -2029,7 +2050,7 @@
       "title": "shiki no uta (wev edit)",
       "dek": "Edit release.",
       "description": "Samurai Champloo ending-theme edit, teased on reels for ~2 years (“sorry it took 2 years lol”). Released on Bandcamp Friday; announcement reel did 885 likes / 64 comments. Discography now 33 releases.",
-      "image": "assets/placeholder-release.svg",
+      "image": "assets/shiki-no-uta-wev-edit-cover.jpg",
       "links": [
         {
           "label": "open project",
@@ -2066,7 +2087,8 @@
             "url": "https://worldwidewev.bandcamp.com/track/shiki-no-uta-wev-edit"
           }
         ]
-      }
+      },
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAAQD/8QAIxAAAgMAAAUFAQAAAAAAAAAAAQIAAxESIUFRYQQTIjFxkf/EABcBAQEBAQAAAAAAAAAAAAAAAAMBAAL/xAAZEQADAQEBAAAAAAAAAAAAAAAAAQIxEUH/2gAMAwEAAhEDEQA/AJPTlEYcYB89pSHqt1c4h+TL2QwWxSCOx5TetAg5Ajeh6Qqa0dLwiuoKPiAlTzESm65UfD95Eqp8OHM9JabGBCb8Sf5KrrWrr1c3zETVpZwgJLEknSYiIgR//9k="
     },
     {
       "showInArchive": true,
