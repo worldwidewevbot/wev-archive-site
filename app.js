@@ -424,6 +424,7 @@ function renderProjectMedia(item) {
   if (media?.kind === "video") {
     return `<video src="${escapeAttribute(media.src)}" controls playsinline preload="metadata"></video>`;
   }
+  if (item.panorama) return `<div class="project-panorama" tabindex="0" role="region" aria-label="Scrollable panoramic product photos"><img src="${escapeAttribute(media?.src || item.image)}" alt="Wireframe hoodie photo sequence" /><span>Scroll to explore →</span></div>`;
   return `<img src="${escapeAttribute(media?.src || item.image || "assets/placeholder-release.svg")}" alt="" />`;
 }
 

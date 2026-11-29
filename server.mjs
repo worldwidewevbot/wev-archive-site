@@ -8,6 +8,8 @@ const execAsync = promisify(exec);
 
 const root = process.cwd();
 const types = {
+  ".webp": "image/webp",
+  ".mp4": "video/mp4",
   ".css": "text/css; charset=utf-8",
   ".html": "text/html; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",

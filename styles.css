@@ -2054,3 +2054,14 @@ body.lightbox-open { overflow: hidden; }
     margin-left: 0;
   }
 }
+
+/* Wide product stories remain readable at native aspect ratio. */
+.project-detail-media:has(.project-panorama) { overflow: visible; }
+.project-panorama { position: relative; width: 100%; overflow-x: auto; overscroll-behavior-inline: contain; }
+.project-detail-media .project-panorama img { position: static; width: auto; max-width: none; height: clamp(240px, 48vh, 520px); object-fit: contain; display: block; }
+.project-panorama span { position: sticky; left: 12px; display: inline-block; padding: 6px 10px; background: #111; color: white; font-size: 12px; }
+.project-panorama:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.archive-layout > .project-panel, .project-detail, .project-detail-media { min-width: 0; max-width: 100%; }
+.project-panorama { max-width: calc(100vw - 4px); }
+/* Component display rules must not override native UI visibility. */
+[hidden] { display: none !important; }

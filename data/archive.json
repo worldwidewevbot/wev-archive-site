@@ -249,7 +249,7 @@
       "title": "Williamsburg Bridge secret rave",
       "dek": "Live Moment.",
       "description": "Guest set; full set on YouTube. “DJ set of the year, on the williamsburg bridge. i love my city.”",
-      "image": "assets/placeholder-flier.svg",
+      "image": "https://img.youtube.com/vi/pzMV4IEmhk4/hqdefault.jpg",
       "links": [
         {
           "label": "open project",
@@ -267,8 +267,7 @@
       "project": {
         "headline": "Williamsburg Bridge secret rave",
         "body": [
-          "Guest set; full set on YouTube. “DJ set of the year, on the williamsburg bridge. i love my city.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Guest set; full set on YouTube. “DJ set of the year, on the williamsburg bridge. i love my city.”"
         ],
         "links": [
           {
@@ -276,7 +275,13 @@
             "url": "https://www.instagram.com/reel/DKhanrjsWnv/"
           }
         ]
-      }
+      },
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "pzMV4IEmhk4"
+        }
+      ]
     }
   ],
   "items": [
@@ -337,7 +342,7 @@
       "title": "e4rfquake edit",
       "dek": "Edit release.",
       "description": "“e4rfquake edit out now, link in biology 🌐”.",
-      "image": "assets/placeholder-release.svg",
+      "image": "assets/user-input-2026-11-29/e4rfquake-edit-2019-05-27.webp",
       "links": [
         {
           "label": "open project",
@@ -357,8 +362,7 @@
       "project": {
         "headline": "e4rfquake edit",
         "body": [
-          "“e4rfquake edit out now, link in biology 🌐”.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "“e4rfquake edit out now, link in biology 🌐”."
         ],
         "links": [
           {
@@ -473,57 +477,6 @@
       "showInArchive": true,
       "isSelectedWork": false,
       "showInWorks": false,
-      "id": "2manychain-2020-11-27",
-      "type": "releases",
-      "year": "2020",
-      "date": "2020-11-27",
-      "title": "2manychain$",
-      "dek": "Single release.",
-      "description": "Teased as “*2manychain$ 🔗🌐🔗”.",
-      "image": "assets/2manychains-cover.jpg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/CIG1UfapkME/"
-        },
-        {
-          "label": "bandcamp",
-          "url": "https://worldwidewev.bandcamp.com/track/2manychains"
-        }
-      ],
-      "tags": [
-        "music",
-        "release",
-        "single"
-      ],
-      "project": {
-        "headline": "2manychain$",
-        "body": [
-          "Teased as “*2manychain$ 🔗🌐🔗”.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/CIG1UfapkME/"
-          },
-          {
-            "label": "bandcamp",
-            "url": "https://worldwidewev.bandcamp.com/track/2manychains"
-          }
-        ]
-      },
-      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAIDBf/EACAQAAICAQMFAAAAAAAAAAAAAAABAhEDIjFREiFhgaH/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A5ySS8luOpRdW/hNWrW3JtDNUac5LS1sBhkg4TcXTrgFZJ9U2+/sARFtFSdIACAAB/9k="
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
       "id": "technobody-w-djhoodboi-2021-03-10",
       "type": "releases",
       "year": "2021",
@@ -618,48 +571,6 @@
           {
             "label": "spotify",
             "url": "https://open.spotify.com/album/1aOJMaKI9Vn8At6qe0znfd"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "pinkpantheress-edit-2021-09-22",
-      "type": "releases",
-      "year": "2021",
-      "date": "2021-09-22",
-      "title": "pinkpantheress edit",
-      "dek": "Edit release.",
-      "description": "“pinkpantheress edit out now 💔”.",
-      "image": "assets/placeholder-release.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/CUIQ_8Bgc9v/"
-        }
-      ],
-      "tags": [
-        "edit",
-        "music",
-        "release"
-      ],
-      "project": {
-        "headline": "pinkpantheress edit",
-        "body": [
-          "“pinkpantheress edit out now 💔”.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/CUIQ_8Bgc9v/"
           }
         ]
       }
@@ -2094,282 +2005,6 @@
       "showInArchive": true,
       "isSelectedWork": false,
       "showInWorks": false,
-      "id": "twitch-streaming-era-2020-2021",
-      "type": "live",
-      "year": "2020",
-      "date": "2020–2021",
-      "title": "Twitch streaming era",
-      "dek": "Live Moment.",
-      "description": "Regular twitch.tv/worldwidewev sets; technobody premiere stream pulled 30 subs in one stream.",
-      "image": "assets/placeholder-flier.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        }
-      ],
-      "tags": [
-        "live moment"
-      ],
-      "project": {
-        "headline": "Twitch streaming era",
-        "body": [
-          "Regular twitch.tv/worldwidewev sets; technobody premiere stream pulled 30 subs in one stream.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": []
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "denver-debut-2022-02-20",
-      "type": "live",
-      "year": "2022",
-      "date": "2022-02-20",
-      "title": "Denver debut",
-      "dek": "Live Moment.",
-      "description": "“possibly my favorite set so far” w/ @ecodao_.",
-      "image": "assets/placeholder-flier.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/CaNsQyqP3eJ/"
-        }
-      ],
-      "tags": [
-        "live moment"
-      ],
-      "project": {
-        "headline": "Denver debut",
-        "body": [
-          "“possibly my favorite set so far” w/ @ecodao_.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/CaNsQyqP3eJ/"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "first-europe-shows-announced-2022-04-14",
-      "type": "live",
-      "year": "2022",
-      "date": "2022-04-14",
-      "title": "First Europe shows announced",
-      "dek": "Live Moment.",
-      "description": "“can’t believe i’m about to play my songs in europe???”",
-      "image": "assets/placeholder-flier.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/CcWGPh-Oh_Z/"
-        }
-      ],
-      "tags": [
-        "live moment"
-      ],
-      "project": {
-        "headline": "First Europe shows announced",
-        "body": [
-          "“can’t believe i’m about to play my songs in europe???”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/CcWGPh-Oh_Z/"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "sold-out-babysallright-2022-07-10",
-      "type": "live",
-      "year": "2022",
-      "date": "2022-07-10",
-      "title": "Sold-out @babysallright",
-      "dek": "Live Moment.",
-      "description": "“played my music to a sold out @babysallright… 8 year old me would be proud.”",
-      "image": "assets/placeholder-flier.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/reel/Cf2eNFSuyHG/"
-        }
-      ],
-      "tags": [
-        "live moment",
-        "sold out"
-      ],
-      "project": {
-        "headline": "Sold-out @babysallright",
-        "body": [
-          "“played my music to a sold out @babysallright… 8 year old me would be proud.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/reel/Cf2eNFSuyHG/"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "elsewhere-camcorder-set-2022-10-17",
-      "type": "live",
-      "year": "2022",
-      "date": "2022-10-17",
-      "title": "Elsewhere camcorder set",
-      "dek": "Live Moment.",
-      "description": "“king @jazensaga caught me on the camcorder finally rinsing this edit at @elsewherespace.”",
-      "image": "assets/placeholder-flier.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/reel/Cj1G0yfNpm4/"
-        }
-      ],
-      "tags": [
-        "edit",
-        "live moment"
-      ],
-      "project": {
-        "headline": "Elsewhere camcorder set",
-        "body": [
-          "“king @jazensaga caught me on the camcorder finally rinsing this edit at @elsewherespace.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/reel/Cj1G0yfNpm4/"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "first-sold-out-set-of-2023-2023-03-27",
-      "type": "live",
-      "year": "2023",
-      "date": "2023-03-27",
-      "title": "First sold-out set of 2023",
-      "dek": "Live Moment.",
-      "description": "@homeroom.music / @grooveclub.nyc. “friday was a movie.”",
-      "image": "assets/placeholder-flier.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/CqT2WDSulGG/"
-        }
-      ],
-      "tags": [
-        "live moment",
-        "sold out"
-      ],
-      "project": {
-        "headline": "First sold-out set of 2023",
-        "body": [
-          "@homeroom.music / @grooveclub.nyc. “friday was a movie.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/CqT2WDSulGG/"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "opening-for-rome-in-silver-elsewhere-2023-04-26",
-      "type": "live",
-      "year": "2023",
-      "date": "2023-04-26",
-      "title": "Opening for Rome in Silver @ Elsewhere",
-      "dek": "Live Moment.",
-      "description": "Plus @atrak remix pressings arrived same week.",
-      "image": "assets/placeholder-flier.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/Crgdo4juQZb/"
-        }
-      ],
-      "tags": [
-        "live moment",
-        "press",
-        "remix"
-      ],
-      "project": {
-        "headline": "Opening for Rome in Silver @ Elsewhere",
-        "body": [
-          "Plus @atrak remix pressings arrived same week.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/Crgdo4juQZb/"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
       "id": "tokyo-debut-japan-run-2023-08-29-09-2023",
       "type": "live",
       "year": "2023",
@@ -2452,47 +2087,6 @@
       "showInArchive": true,
       "isSelectedWork": false,
       "showInWorks": false,
-      "id": "viral-anime-edit-reel-era-2024-02",
-      "type": "live",
-      "year": "2024",
-      "date": "2024-02",
-      "title": "Viral anime-edit reel era",
-      "dek": "Live Moment.",
-      "description": "Toonami/Kingdom Hearts/Naruto/Donkey Kong reels; top post “this one’s for tom” hit 598K likes, “still looking for my kairi” 129K. The breakout moment.",
-      "image": "assets/placeholder-flier.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/reel/C3DSII0uNNT/"
-        }
-      ],
-      "tags": [
-        "edit",
-        "live moment"
-      ],
-      "project": {
-        "headline": "Viral anime-edit reel era",
-        "body": [
-          "Toonami/Kingdom Hearts/Naruto/Donkey Kong reels; top post “this one’s for tom” hit 598K likes, “still looking for my kairi” 129K. The breakout moment.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/reel/C3DSII0uNNT/"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
       "id": "first-la-headline-fountain-la-2024-03-16",
       "type": "live",
       "year": "2024",
@@ -2541,7 +2135,7 @@
       "title": "feel everything immersive release show",
       "dek": "Live Moment.",
       "description": "Brooklyn w/ @lordstingray immersive visuals, @dazegxd @feverdreamxx @perfectchao. Sold-out collectible toy drop. Recap: “it’s hard to find the words for how much this night means to me.”",
-      "image": "assets/placeholder-flier.svg",
+      "image": "assets/user-input-2026-11-29/feel-everything-immersive-release-show-2024-05-09.webp",
       "links": [
         {
           "label": "open project",
@@ -2562,8 +2156,7 @@
       "project": {
         "headline": "feel everything immersive release show",
         "body": [
-          "Brooklyn w/ @lordstingray immersive visuals, @dazegxd @feverdreamxx @perfectchao. Sold-out collectible toy drop. Recap: “it’s hard to find the words for how much this night means to me.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Brooklyn w/ @lordstingray immersive visuals, @dazegxd @feverdreamxx @perfectchao. Sold-out collectible toy drop. Recap: “it’s hard to find the words for how much this night means to me.”"
         ],
         "links": [
           {
@@ -2584,7 +2177,7 @@
       "title": "Williamsburg Bridge secret rave",
       "dek": "Live Moment.",
       "description": "Guest set; full set on YouTube. “DJ set of the year, on the williamsburg bridge. i love my city.”",
-      "image": "assets/placeholder-flier.svg",
+      "image": "https://img.youtube.com/vi/pzMV4IEmhk4/hqdefault.jpg",
       "links": [
         {
           "label": "open project",
@@ -2602,8 +2195,7 @@
       "project": {
         "headline": "Williamsburg Bridge secret rave",
         "body": [
-          "Guest set; full set on YouTube. “DJ set of the year, on the williamsburg bridge. i love my city.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Guest set; full set on YouTube. “DJ set of the year, on the williamsburg bridge. i love my city.”"
         ],
         "links": [
           {
@@ -2611,50 +2203,13 @@
             "url": "https://www.instagram.com/reel/DKhanrjsWnv/"
           }
         ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "japan-tour-2nd-2024-06-07-2024",
-      "type": "live",
-      "year": "2024",
-      "date": "2024-06 → 07-2024",
-      "title": "Japan tour (2nd)",
-      "dek": "Live Moment.",
-      "description": "Tokyo (whitespace lab, Circus Tokyo), Fukuoka. “japan tour is a wrap, what a surreal month.”",
-      "image": "assets/placeholder-flier.svg",
-      "links": [
+      },
+      "blocks": [
         {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/C88V5zFyRra/"
+          "type": "youtube",
+          "id": "pzMV4IEmhk4"
         }
-      ],
-      "tags": [
-        "japan",
-        "live moment",
-        "tokyo",
-        "tour"
-      ],
-      "project": {
-        "headline": "Japan tour (2nd)",
-        "body": [
-          "Tokyo (whitespace lab, Circus Tokyo), Fukuoka. “japan tour is a wrap, what a surreal month.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/C88V5zFyRra/"
-          }
-        ]
-      }
+      ]
     },
     {
       "showInArchive": true,
@@ -2709,47 +2264,6 @@
       "showInArchive": true,
       "isSelectedWork": false,
       "showInWorks": false,
-      "id": "philly-wowphilly-2024-10-17",
-      "type": "live",
-      "year": "2024",
-      "date": "2024-10-17",
-      "title": "Philly @ wowphilly",
-      "dek": "Live Moment.",
-      "description": "Halloween weekend set; best costume won a signed vinyl.",
-      "image": "assets/placeholder-flier.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/reel/DBPNUKWykyM/"
-        }
-      ],
-      "tags": [
-        "live moment",
-        "vinyl"
-      ],
-      "project": {
-        "headline": "Philly @ wowphilly",
-        "body": [
-          "Halloween weekend set; best costume won a signed vinyl.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/reel/DBPNUKWykyM/"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
       "id": "first-thelotradio-set-2025-04-21",
       "type": "live",
       "year": "2025",
@@ -2757,7 +2271,7 @@
       "title": "First @thelotradio set",
       "dek": "Live Moment.",
       "description": "“rinsed some tracks from the EP, japanese CD shop finds, cutty OST tracks.”",
-      "image": "assets/placeholder-flier.svg",
+      "image": "https://img.youtube.com/vi/DZDFlSFrzDM/hqdefault.jpg",
       "links": [
         {
           "label": "open project",
@@ -2779,8 +2293,7 @@
       "project": {
         "headline": "First @thelotradio set",
         "body": [
-          "“rinsed some tracks from the EP, japanese CD shop finds, cutty OST tracks.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "“rinsed some tracks from the EP, japanese CD shop finds, cutty OST tracks.”"
         ],
         "links": [
           {
@@ -2788,47 +2301,13 @@
             "url": "https://www.instagram.com/p/DIuDZg4RXwc/"
           }
         ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "house-of-yes-debut-2025-04-29",
-      "type": "live",
-      "year": "2025",
-      "date": "2025-04-29",
-      "title": "House of Yes debut",
-      "dek": "Live Moment.",
-      "description": "“have always wanted to play music here.”",
-      "image": "assets/placeholder-flier.svg",
-      "links": [
+      },
+      "blocks": [
         {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/DJCq3kKRcJp/"
+          "type": "youtube",
+          "id": "DZDFlSFrzDM"
         }
-      ],
-      "tags": [
-        "live moment"
-      ],
-      "project": {
-        "headline": "House of Yes debut",
-        "body": [
-          "“have always wanted to play music here.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/DJCq3kKRcJp/"
-          }
-        ]
-      }
+      ]
     },
     {
       "showInArchive": true,
@@ -3093,46 +2572,6 @@
       "showInArchive": true,
       "isSelectedWork": false,
       "showInWorks": false,
-      "id": "texas-run-2026-07",
-      "type": "live",
-      "year": "2026",
-      "date": "2026-07",
-      "title": "Texas run",
-      "dek": "Live Moment.",
-      "description": "“houston texas was top 5 sets ever”; Boise debut @haphap_lounge, Denver @daytripla.",
-      "image": "assets/placeholder-flier.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/Da3XT-cGvqm/"
-        }
-      ],
-      "tags": [
-        "live moment"
-      ],
-      "project": {
-        "headline": "Texas run",
-        "body": [
-          "“houston texas was top 5 sets ever”; Boise debut @haphap_lounge, Denver @daytripla.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/Da3XT-cGvqm/"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
       "id": "animenyc-official-afterparty-headliner-2026-08-20",
       "type": "live",
       "year": "2026",
@@ -3140,7 +2579,7 @@
       "title": "AnimeNYC official afterparty headliner",
       "dek": "Live Moment.",
       "description": "@slateny. “best anime intro mixes.”",
-      "image": "assets/placeholder-flier.svg",
+      "image": "assets/user-input-2026-11-29/animenyc-official-afterparty-headliner-2026-08-20.webp",
       "links": [
         {
           "label": "open project",
@@ -3159,8 +2598,7 @@
       "project": {
         "headline": "AnimeNYC official afterparty headliner",
         "body": [
-          "@slateny. “best anime intro mixes.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "@slateny. “best anime intro mixes.”"
         ],
         "links": [
           {
@@ -3168,78 +2606,6 @@
             "url": "https://www.instagram.com/p/Da-2lUQjtss/"
           }
         ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "12-12-zeyzey-miami-announced-2026-09-05",
-      "type": "live",
-      "year": "2026",
-      "date": "2026-09-05",
-      "title": "12.12 @ ZeyZey Miami announced",
-      "dek": "Live Moment.",
-      "description": "“WEV brings video game-inspired sounds to our disco on 12.12.” Tickets: zeyzeymiami.com.",
-      "image": "assets/placeholder-flier.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/Dc61nQUj_Y3/"
-        }
-      ],
-      "tags": [
-        "game",
-        "live moment"
-      ],
-      "project": {
-        "headline": "12.12 @ ZeyZey Miami announced",
-        "body": [
-          "“WEV brings video game-inspired sounds to our disco on 12.12.” Tickets: zeyzeymiami.com.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/Dc61nQUj_Y3/"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "le-bain-upcoming-2026-10-17",
-      "type": "live",
-      "year": "2026",
-      "date": "2026-10-17",
-      "title": "Le Bain (upcoming)",
-      "dek": "Live Moment.",
-      "description": "NYC. Details TBD.",
-      "image": "assets/placeholder-flier.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        }
-      ],
-      "tags": [
-        "live moment"
-      ],
-      "project": {
-        "headline": "Le Bain (upcoming)",
-        "body": [
-          "NYC. Details TBD.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": []
       }
     },
     {
@@ -3328,55 +2694,14 @@
       "showInArchive": true,
       "isSelectedWork": false,
       "showInWorks": false,
-      "id": "wev-on-vinyl-part-2-2022-03-26",
-      "type": "goods",
-      "year": "2022",
-      "date": "2022-03-26",
-      "title": "wev on vinyl part 2",
-      "dek": "Good.",
-      "description": "Via @________gr8 + @thenewordermagazine; exclusive tune w/ @nick.am.",
-      "image": "assets/placeholder-goods.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/CbknHWug9T5/"
-        }
-      ],
-      "tags": [
-        "good",
-        "vinyl"
-      ],
-      "project": {
-        "headline": "wev on vinyl part 2",
-        "body": [
-          "Via @________gr8 + @thenewordermagazine; exclusive tune w/ @nick.am.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/CbknHWug9T5/"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
       "id": "wireframe-hoodies-2022-05-13",
       "type": "goods",
       "year": "2022",
       "date": "2022-05-13",
       "title": "wireframe hoodies",
       "dek": "Good.",
-      "description": "Pre-order til 5/20. Embroidered.",
-      "image": "assets/placeholder-goods.svg",
+      "description": "Embroidered wireframe hoodies. Pre-orders ran through May 20, 2022.",
+      "image": "assets/user-input-2026-11-29/wireframe-hoodies-2022-05-13.webp",
       "links": [
         {
           "label": "open project",
@@ -3396,8 +2721,7 @@
       "project": {
         "headline": "wireframe hoodies",
         "body": [
-          "Pre-order til 5/20. Embroidered.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Embroidered wireframe hoodies. Pre-orders ran through May 20, 2022."
         ],
         "links": [
           {
@@ -3405,7 +2729,8 @@
             "url": "https://www.instagram.com/p/CdgrbwivW5t/"
           }
         ]
-      }
+      },
+      "panorama": true
     },
     {
       "showInArchive": true,
@@ -3418,7 +2743,7 @@
       "title": "watchyaback! tees via @ronindivision",
       "dek": "Good.",
       "description": "",
-      "image": "assets/placeholder-goods.svg",
+      "image": "assets/user-input-2026-11-29/ronin-0.webp",
       "links": [
         {
           "label": "open project",
@@ -3436,16 +2761,29 @@
       ],
       "project": {
         "headline": "watchyaback! tees via @ronindivision",
-        "body": [
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
+        "body": [],
         "links": [
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/p/Cl9cJT7OC5K/"
+          },
+          {
+            "label": "Rōnin Division — Watch Ya Back Tee",
+            "url": "https://ronindivision.com/products/watch-ya-back-tee-black"
           }
         ]
-      }
+      },
+      "gallery": [
+        "assets/user-input-2026-11-29/ronin-0.webp",
+        "assets/user-input-2026-11-29/ronin-1.webp"
+      ],
+      "blocks": [
+        {
+          "type": "video",
+          "src": "assets/user-input-2026-11-29/watchyaback-tees-via-ronindivision-2022-12-09.mp4",
+          "caption": "wev × Rōnin Division — WATCHYABACK! / Lord Stingray"
+        }
+      ]
     },
     {
       "showInArchive": true,
@@ -3455,10 +2793,10 @@
       "type": "goods",
       "year": "2024",
       "date": "2024-04-22",
-      "title": "feel everything 12” vinyl",
+      "title": "feel everything — vinyl, collectible toy & 303 keychain",
       "dek": "Good.",
-      "description": "140g black, poster by @lordstingray, cover @bubbltek. First batch shipped 2024-04-26.",
-      "image": "assets/placeholder-goods.svg",
+      "description": "feel everything merch collection: 12-inch vinyl, collectible toy, and miniature 303 keychain.",
+      "image": "assets/user-input-2026-11-29/feel-everything-12-vinyl-2024-04-22.webp",
       "links": [
         {
           "label": "open project",
@@ -3475,98 +2813,22 @@
         "vinyl"
       ],
       "project": {
-        "headline": "feel everything 12” vinyl",
+        "headline": "feel everything — vinyl, collectible toy & 303 keychain",
         "body": [
-          "140g black, poster by @lordstingray, cover @bubbltek. First batch shipped 2024-04-26.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "feel everything merch collection: 12-inch vinyl, collectible toy, and miniature 303 keychain.",
+          "feel everything merch collection: 12-inch vinyl, collectible toy, and miniature 303 keychain.",
+          "Blister-pack PVC figures w/ @lordstingray + @y2_kyle. Sold out at release show; online restock 2024-05-21.",
+          "Designed + 3D-printed in Brooklyn; “collectible version of the #303 used to make my EP.” How-it’s-made reel 2025-05-08."
         ],
         "links": [
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/p/C6E83EOuKde/"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "feel-everything-collectible-toy-2024-05-08",
-      "type": "goods",
-      "year": "2024",
-      "date": "2024-05-08",
-      "title": "feel everything collectible toy",
-      "dek": "Good.",
-      "description": "Blister-pack PVC figures w/ @lordstingray + @y2_kyle. Sold out at release show; online restock 2024-05-21.",
-      "image": "assets/placeholder-goods.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/C6uRQvWulM8/"
-        }
-      ],
-      "tags": [
-        "collectible",
-        "good",
-        "release",
-        "remix pack",
-        "sold out"
-      ],
-      "project": {
-        "headline": "feel everything collectible toy",
-        "body": [
-          "Blister-pack PVC figures w/ @lordstingray + @y2_kyle. Sold out at release show; online restock 2024-05-21.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
+          },
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/p/C6uRQvWulM8/"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "303-keychain-miniature-303-2025-03-03",
-      "type": "goods",
-      "year": "2025",
-      "date": "2025-03-03",
-      "title": "303 keychain (miniature 303)",
-      "dek": "Good.",
-      "description": "Designed + 3D-printed in Brooklyn; “collectible version of the #303 used to make my EP.” How-it’s-made reel 2025-05-08.",
-      "image": "assets/placeholder-goods.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/DGwAsVryNK6/"
-        }
-      ],
-      "tags": [
-        "collectible",
-        "EP",
-        "good"
-      ],
-      "project": {
-        "headline": "303 keychain (miniature 303)",
-        "body": [
-          "Designed + 3D-printed in Brooklyn; “collectible version of the #303 used to make my EP.” How-it’s-made reel 2025-05-08.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
+          },
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/p/DGwAsVryNK6/"
@@ -3585,7 +2847,7 @@
       "title": "start something 12” LP white label",
       "dek": "Good.",
       "description": "Hand-stamped/numbered, ed. 100, bonus @castillonaire remix. Pre-order til 10/17.",
-      "image": "assets/placeholder-goods.svg",
+      "image": "assets/user-input-2026-11-29/start-something-12-lp-white-label-2025-10-01.webp",
       "links": [
         {
           "label": "open project",
@@ -3604,8 +2866,7 @@
       "project": {
         "headline": "start something 12” LP white label",
         "body": [
-          "Hand-stamped/numbered, ed. 100, bonus @castillonaire remix. Pre-order til 10/17.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Hand-stamped/numbered, ed. 100, bonus @castillonaire remix. Pre-order til 10/17."
         ],
         "links": [
           {
@@ -3646,8 +2907,7 @@
       "project": {
         "headline": "shred head + W64 beanies",
         "body": [
-          "Artwork @sevensixties. Shred heads sold out same day; restocked 2026-02-04.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Artwork @sevensixties. Shred heads sold out same day; restocked 2026-02-04."
         ],
         "links": [
           {
@@ -3655,7 +2915,13 @@
             "url": "https://www.instagram.com/p/DUGigNIkYYb/"
           }
         ]
-      }
+      },
+      "media": [
+        {
+          "kind": "video",
+          "src": "assets/user-input-2026-11-29/shred-head-w64-beanies-2026-01-29.mp4"
+        }
+      ]
     },
     {
       "showInArchive": true,
@@ -3822,55 +3088,12 @@
       "project": {
         "headline": "ZOZO Villa SS22 fashion film",
         "body": [
-          "Music by wev + @nick.am, produced by @backcoltd.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Music by wev + @nick.am, produced by @backcoltd."
         ],
         "links": [
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/reel/CdMK32jvJ0G/"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": true,
-      "id": "serato-sample-ad-2022-07-13",
-      "type": "placements",
-      "year": "2022",
-      "date": "2022-07-13",
-      "title": "Serato Sample ad",
-      "dek": "Placement.",
-      "description": "w/ @laurenfaith — “we used serato sample to make a record for our upcoming EP.” #ad.",
-      "image": "assets/placeholder-license.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/tv/Cf9dEtSjpfZ/"
-        }
-      ],
-      "tags": [
-        "EP",
-        "placement",
-        "Serato"
-      ],
-      "project": {
-        "headline": "Serato Sample ad",
-        "body": [
-          "w/ @laurenfaith — “we used serato sample to make a record for our upcoming EP.” #ad.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/tv/Cf9dEtSjpfZ/"
           }
         ]
       }
@@ -3949,16 +3172,25 @@
       "project": {
         "headline": "BBC Ice Cream x G-Shock 20th anniversary",
         "body": [
-          "Unreleased dub w/ @lordstingray visual.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Unreleased dub w/ @lordstingray visual."
         ],
         "links": [
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/reel/CtaDUtFNBXh/"
+          },
+          {
+            "label": "campaign coverage",
+            "url": "https://www.highsnobiety.com/p/bbc-icecream-g-shock"
           }
         ]
-      }
+      },
+      "media": [
+        {
+          "kind": "video",
+          "src": "assets/user-input-2026-11-29/bbc-ice-cream-x-g-shock-20th-anniversary-2023-06-12.mp4"
+        }
+      ]
     },
     {
       "showInArchive": true,
@@ -4033,8 +3265,8 @@
       "showInWorks": true,
       "id": "forbes-feature-2023-12-19",
       "type": "placements",
-      "year": "2023",
-      "date": "2023-12-19",
+      "year": "2024",
+      "date": "2024-12-19",
       "title": "Forbes feature",
       "dek": "Placement.",
       "description": "w/ @swamisound for @renegade.nyc — b2b off the back of a box truck.",
@@ -4048,6 +3280,10 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/p/DDxa4zDTBYM/"
+        },
+        {
+          "label": "read Forbes feature",
+          "url": "https://www.forbes.com/sites/lisakocay/2024/12/19/how-streets-raves-culture-and-community-define-powerhouse-party-brand-renegade/"
         }
       ],
       "tags": [
@@ -4056,13 +3292,16 @@
       "project": {
         "headline": "Forbes feature",
         "body": [
-          "w/ @swamisound for @renegade.nyc — b2b off the back of a box truck.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "w/ @swamisound for @renegade.nyc — b2b off the back of a box truck."
         ],
         "links": [
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/p/DDxa4zDTBYM/"
+          },
+          {
+            "label": "read Forbes feature",
+            "url": "https://www.forbes.com/sites/lisakocay/2024/12/19/how-streets-raves-culture-and-community-define-powerhouse-party-brand-renegade/"
           }
         ]
       }
@@ -4114,39 +3353,6 @@
             "url": "https://www.youtube.com/watch?v=Q6nKsPo9468"
           }
         ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": true,
-      "id": "marc-jacobs-connection-2024-08-09",
-      "type": "placements",
-      "year": "2024",
-      "date": "2024-08-09",
-      "title": "Marc Jacobs connection",
-      "dek": "Placement.",
-      "description": "‘start something’ post tagged @marcjacobs. Brand relationship on record.",
-      "image": "assets/placeholder-license.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        }
-      ],
-      "tags": [
-        "brand",
-        "Marc Jacobs",
-        "placement"
-      ],
-      "project": {
-        "headline": "Marc Jacobs connection",
-        "body": [
-          "‘start something’ post tagged @marcjacobs. Brand relationship on record.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": []
       }
     },
     {
@@ -4242,43 +3448,21 @@
       "project": {
         "headline": "‘hero’ for heavn",
         "body": [
-          "Placement listed in the “placements” highlight; visual by @lordstingray.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Placement listed in the “placements” highlight; visual by @lordstingray."
         ],
-        "links": []
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": true,
-      "id": "circles-w-nick-am-for-zozo-villa-2024-10-09-highlight",
-      "type": "placements",
-      "year": "2024",
-      "date": "2024-10-09 (highlight)",
-      "title": "‘circles’ (w/ nick.am) for ZOZO Villa",
-      "dek": "Placement.",
-      "description": "Placement listed in the “placements” highlight. Companion to the 2022-05-05 grid post about the ZOZO Villa SS22 film — this names the specific track placed.",
-      "image": "assets/placeholder-license.svg",
-      "links": [
+        "links": [
+          {
+            "label": "campaign coverage",
+            "url": "https://culted.com/fashion/heaven-marc-jacobs-gen-z-fashion-mia-khalifa-lil-uzi-vert-grunge-y2k-paris-hilton"
+          }
+        ]
+      },
+      "media": [
         {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
+          "kind": "video",
+          "src": "assets/user-input-2026-11-29/hero-for-heavn-2024-10-09-highlight.mp4"
         }
-      ],
-      "tags": [
-        "placement",
-        "ZOZO Villa"
-      ],
-      "project": {
-        "headline": "‘circles’ (w/ nick.am) for ZOZO Villa",
-        "body": [
-          "Placement listed in the “placements” highlight. Companion to the 2022-05-05 grid post about the ZOZO Villa SS22 film — this names the specific track placed.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": []
-      }
+      ]
     },
     {
       "showInArchive": true,
@@ -4385,111 +3569,6 @@
     {
       "showInArchive": true,
       "isSelectedWork": false,
-      "showInWorks": true,
-      "id": "5-records-that-found-me-2026-05-03",
-      "type": "placements",
-      "year": "2026",
-      "date": "2026-05-03",
-      "title": "5 Records That Found Me",
-      "dek": "Placement.",
-      "description": "wev shares 5 records that found him — a video essay exploring the music that shaped his sonic vocabulary.",
-      "image": "assets/placeholder-license.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/reel/DX4wG_qic3r/"
-        },
-        {
-          "label": "instagram",
-          "url": "https://www.instagram.com/reel/DX4wG_qic3r"
-        }
-      ],
-      "tags": [
-        "placement"
-      ],
-      "project": {
-        "headline": "5 Records That Found Me",
-        "body": [
-          "wev shares 5 records that found him — a video essay exploring the music that shaped his sonic vocabulary.",
-          "Video feature."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/reel/DX4wG_qic3r/"
-          },
-          {
-            "label": "instagram",
-            "url": "https://www.instagram.com/reel/DX4wG_qic3r"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "who-is-wev-hyde-fm-2026-05-15",
-      "type": "placements",
-      "year": "2026",
-      "date": "2026-05-15",
-      "title": "WHO IS WEV? (Hyde FM)",
-      "dek": "Placement.",
-      "description": "Hyde FM radio feature and interview published May 2026 to coincide with the OST album release.",
-      "image": "assets/placeholder-license.svg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/DYXtrXaFo3f/"
-        },
-        {
-          "label": "instagram",
-          "url": "https://www.instagram.com/p/DYXtrXaFo3f"
-        },
-        {
-          "label": "hydefm",
-          "url": "https://www.instagram.com/hydefmradio/"
-        }
-      ],
-      "tags": [
-        "placement",
-        "press"
-      ],
-      "project": {
-        "headline": "WHO IS WEV? (Hyde FM)",
-        "body": [
-          "Hyde FM radio feature and interview published May 2026 to coincide with the OST album release.",
-          "Interview + Spotify top 10."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/DYXtrXaFo3f/"
-          },
-          {
-            "label": "instagram",
-            "url": "https://www.instagram.com/p/DYXtrXaFo3f"
-          },
-          {
-            "label": "hydefm",
-            "url": "https://www.instagram.com/hydefmradio/"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
       "showInWorks": false,
       "id": "earmilk-ost-release-day-interview-2026-05-29",
       "type": "placements",
@@ -4550,6 +3629,13 @@
       "tags": [
         "poster",
         "live"
+      ],
+      "project": {
+        "body": []
+      },
+      "gallery": [
+        "assets/user-input-2026-11-29/feel-everything-immersive-release-show-2024-05-09.webp",
+        "assets/user-input-2026-11-29/animenyc-official-afterparty-headliner-2026-08-20.webp"
       ]
     },
     {
@@ -4574,30 +3660,8 @@
         "pre-order",
         "goods"
       ],
-      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQCA//EAB8QAAICAgMAAwAAAAAAAAAAAAECAAMREgQhMRRRgf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABcRAQEBAQAAAAAAAAAAAAAAAAABESH/2gAMAwEAAhEDEQA/AL79goKtqB71Jbb7airB8qT4R7KeRY1agriSvyWDKzKjY+x3+TUhL3F8REyMvWtgAYZxMfGq2B0yR5kxEujrERIP/9k="
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "license-portal",
-      "type": "licensing",
-      "year": "current",
-      "title": "music licensing",
-      "dek": "A rebuilt licensing portal aligned with the archive style.",
-      "description": "Searchable tracks, usage notes, mood tags, and a direct inquiry path. This replaces the separate license.wev.world experience with a native page in the new site.",
-      "image": "assets/placeholder-license.svg",
-      "links": [
-        {
-          "label": "open portal",
-          "url": "#licensing"
-        }
-      ],
-      "tags": [
-        "sync",
-        "film",
-        "commercial"
-      ]
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQCA//EAB8QAAICAgMAAwAAAAAAAAAAAAECAAMREgQhMRRRgf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABcRAQEBAQAAAAAAAAAAAAAAAAABESH/2gAMAwEAAhEDEQA/AL79goKtqB71Jbb7airB8qT4R7KeRY1agriSvyWDKzKjY+x3+TUhL3F8REyMvWtgAYZxMfGq2B0yR5kxEujrERIP/9k=",
+      "project": {}
     }
   ],
   "videos": [
@@ -6477,20 +5541,16 @@
       "featuredIds": [
         "the-new-order-magazine-025-interview-2021-10-07",
         "zozo-villa-ss22-fashion-film-2022-05-05",
-        "serato-sample-ad-2022-07-13",
         "highsnobiety-x-adidas-hot-2022-09-29",
         "bbc-ice-cream-x-g-shock-20th-anniversary-2023-06-12",
         "bomb-rush-cyberfunk-team-reptile-2023-08-17",
         "forbes-feature-2023-12-19",
         "audio-technica-vinyl-mix-2024-04-30",
-        "marc-jacobs-connection-2024-08-09",
         "start-something-for-marc-jacobs-2024-10-09-highlight",
         "hash-joint-w-birocratic-for-gu-japan-2024-10-09-highlight",
         "hero-for-heavn-2024-10-09-highlight",
-        "circles-w-nick-am-for-zozo-villa-2024-10-09-highlight",
         "paralympics-x-toyota-animation-sync-2025-03-27",
-        "rocket-league-wev-flag-in-game-2026-03-12",
-        "5-records-that-found-me-2026-05-03"
+        "rocket-league-wev-flag-in-game-2026-03-12"
       ]
     }
   },
