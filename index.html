@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>wev archive</title>
     <meta name="description" content="A rolling archive for wev releases, works, live dates, licensing, goods, and fliers." />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=20261129-grid2" />
   </head>
   <body>
     <header class="site-header">
@@ -221,6 +221,8 @@
             <button class="catalog-button" type="button" data-admin-action="clear-token">clear github token</button>
             <button class="catalog-button" type="button" data-admin-action="export">export archive json</button>
             <button class="catalog-button" type="button" data-admin-action="download">download json</button>
+            <button class="catalog-button" type="button" data-admin-action="restore-draft">restore saved draft</button>
+            <button class="catalog-button" type="button" data-admin-action="download-draft">download saved draft</button>
             <button class="catalog-button" type="button" data-admin-action="reset">reset local edits</button>
           </div>
           <p class="admin-save-status" aria-live="polite"></p>
@@ -232,6 +234,6 @@
       <div class="project-modal-backdrop" data-action="close-project"></div>
       <div class="project-panel" role="dialog" aria-modal="true" aria-label="Project details"></div>
     </div>
-    <script src="app.js" type="module"></script>
+    <script src="app.js?v=20261129-grid2" type="module"></script>
   </body>
 </html>

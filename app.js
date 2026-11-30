@@ -1,4 +1,5 @@
 const state = {
+  publishedSnapshot: null,
   filter: "all",
   view: "grid",
   page: "selected",
@@ -51,13 +52,14 @@ const els = {
 };
 
 async function loadArchive() {
-  const response = await fetch("data/archive.json");
+  const response = await fetch("data/archive.json", { cache: "no-store" });
   if (!response.ok) {
     throw new Error(`Archive content failed to load: ${response.status}`);
   }
   state.data = await response.json();
-  applyArchiveDraft();
+  state.publishedSnapshot = JSON.stringify(state.data);
   render();
+  if (localStorage.getItem("wevArchiveDraft")) setSaveStatus("Published site loaded. A saved draft is available in the editor; it has not been applied.");
 }
 
 function render() {
@@ -222,7 +224,8 @@ function renderGridItem(item) {
   card.className = "grid-item";
   card.dataset.type = item.type;
   const media = getPrimaryMedia(item);
-  const src = media?.src || item.image || "assets/placeholder-release.svg";
+  const youtubeId = item.video?.id || (item.blocks?.[0]?.type === "youtube" ? item.blocks[0].id : null);
+  const src = item.thumbnail || media?.poster || (youtubeId ? `https://img.youtube.com/vi/${youtubeId}/hqdefault.jpg` : null) || (media?.kind !== "video" ? media?.src : null) || item.image || "assets/placeholder-release.svg";
   const ph = item.placeholder ? ` style="--ph:url(${item.placeholder})"` : "";
   card.innerHTML = `
     <div class="img-wrap"${ph}>
@@ -291,7 +294,7 @@ function renderItemMedia(item) {
   const media = getPrimaryMedia(item);
   if (item.video) return renderVideoEmbed(item.video);
   if (media?.kind === "video") {
-    return `<video class="archive-media" src="${escapeAttribute(media.src)}" controls playsinline preload="metadata"></video>`;
+    return `<video class="archive-media" src="${escapeAttribute(media.src)}" controls playsinline preload="metadata"${media.poster ? ` poster="${escapeAttribute(media.poster)}"` : ""}></video>`;
   }
   const src = media?.src || item.image || "assets/placeholder-release.svg";
   const ph = item.placeholder ? ` style="--ph:url(${item.placeholder})"` : "";
@@ -422,7 +425,7 @@ function renderProjectMedia(item) {
   }
   const media = getPrimaryMedia(item);
   if (media?.kind === "video") {
-    return `<video src="${escapeAttribute(media.src)}" controls playsinline preload="metadata"></video>`;
+    return `<video src="${escapeAttribute(media.src)}" controls playsinline preload="metadata"${media.poster ? ` poster="${escapeAttribute(media.poster)}"` : ""}></video>`;
   }
   if (item.panorama) return `<div class="project-panorama" tabindex="0" role="region" aria-label="Scrollable panoramic product photos"><img src="${escapeAttribute(media?.src || item.image)}" alt="Wireframe hoodie photo sequence" /><span>Scroll to explore →</span></div>`;
   return `<img src="${escapeAttribute(media?.src || item.image || "assets/placeholder-release.svg")}" alt="" />`;
@@ -439,7 +442,7 @@ function renderProjectBlocks(item) {
 
 function renderProjectBlock(block) {
   if (block.type === "image") return `<figure><img src="${escapeAttribute(block.src || "")}" alt="" /><figcaption>${escapeHtml(block.caption || "")}</figcaption></figure>`;
-  if (block.type === "video") return `<figure><video src="${escapeAttribute(block.src || "")}" controls playsinline preload="metadata"></video><figcaption>${escapeHtml(block.caption || "")}</figcaption></figure>`;
+  if (block.type === "video") return `<figure><video src="${escapeAttribute(block.src || "")}" controls playsinline preload="metadata"${block.poster ? ` poster="${escapeAttribute(block.poster)}"` : ""}></video><figcaption>${escapeHtml(block.caption || "")}</figcaption></figure>`;
   if (block.type === "youtube") return `<figure class="yt-figure"><div class="yt-embed"><iframe src="https://www.youtube.com/embed/${escapeAttribute(block.id || "")}" title="${escapeAttribute(block.caption || "video")}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>${block.caption ? `<figcaption>${escapeHtml(block.caption)}</figcaption>` : ""}</figure>`;
   if (block.type === "embed") return `<p><a class="text-link" href="${escapeAttribute(block.url || "#")}" target="_blank" rel="noreferrer">${escapeHtml(block.label || block.url || "embed")}</a></p>`;
   if (block.type === "quote") return `<blockquote>${escapeHtml(block.text || "")}</blockquote>`;
@@ -1221,6 +1224,13 @@ async function publishToGitHub() {
       return;
     }
 
+    if (!meta.content) throw new Error(meta.message || "Could not check the published archive.");
+    const remote = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(meta.content.replace(/\s/g, "")), c => c.charCodeAt(0))));
+    if (JSON.stringify(remote) !== state.publishedSnapshot) {
+      saveArchiveDraft();
+      setSaveStatus("The published site changed since this editor opened. Your draft is saved. Download it before reloading; publishing was stopped to protect newer changes.");
+      return;
+    }
     const content = btoa(unescape(encodeURIComponent(JSON.stringify(state.data, null, 2) + "\n")));
     const res = await fetch(API, {
       method: "PUT",
@@ -1238,6 +1248,7 @@ async function publishToGitHub() {
 
     if (res.content) {
       localStorage.removeItem("wevArchiveDraft");
+      state.publishedSnapshot = JSON.stringify(state.data);
       setSaveStatus("Published to GitHub Pages. Live in ~30s.");
     } else {
       setSaveStatus("GitHub error: " + (res.message || JSON.stringify(res)));
@@ -1257,7 +1268,11 @@ function handleAdminAction(action) {
     setSaveStatus("GitHub token cleared.");
     return;
   }
-  if (action === "save") {
+  if (action === "restore-draft") {
+    applyArchiveDraft();
+  } else if (action === "download-draft") {
+    downloadSavedDraft();
+  } else if (action === "save") {
     saveArchiveDraft();
     render();
     setSaveStatus("Draft saved and site updated.");
@@ -1281,19 +1296,47 @@ function handleAdminAction(action) {
   }
 }
 
+// Browser drafts are opt-in previews, never the source of the public archive.
 function applyArchiveDraft() {
-  const draft = localStorage.getItem("wevArchiveDraft");
-  if (!draft) return;
+  const raw = localStorage.getItem("wevArchiveDraft");
+  if (!raw) { setSaveStatus("No saved draft."); return; }
   try {
-    const archive = JSON.parse(draft);
-    if (archive && typeof archive === "object") state.data = archive;
+    const draft = JSON.parse(raw);
+    if (draft.version !== 1 || draft.base !== state.publishedSnapshot) {
+      setSaveStatus("This draft predates the published site. It was kept for download, but cannot replace newer changes. Download it to recover edits, then edit the current site.");
+      return;
+    }
+    if (!Array.isArray(draft.data?.items) || !draft.data?.licensing) throw new Error("Invalid draft");
+    state.data = draft.data;
+    render();
+    setSaveStatus("Saved draft restored for preview in this tab. Reload to view the published site.");
   } catch {
-    localStorage.removeItem("wevArchiveDraft");
+    setSaveStatus("Saved draft could not be restored. It is still available for download.");
   }
 }
 
 function saveArchiveDraft() {
-  localStorage.setItem("wevArchiveDraft", JSON.stringify(state.data));
+  // Preserve the pre-migration draft before the first new autosave.
+  const previous = localStorage.getItem("wevArchiveDraft");
+  if (previous) {
+    try {
+      const draft = JSON.parse(previous);
+      if (draft.version !== 1 || draft.base !== state.publishedSnapshot) localStorage.setItem("wevArchiveDraftRecovery", previous);
+    } catch { localStorage.setItem("wevArchiveDraftRecovery", previous); }
+  }
+  localStorage.setItem("wevArchiveDraft", JSON.stringify({ version: 1, base: state.publishedSnapshot, data: state.data }));
+}
+
+function downloadSavedDraft() {
+  const raw = localStorage.getItem("wevArchiveDraftRecovery") || localStorage.getItem("wevArchiveDraft");
+  if (!raw) { setSaveStatus("No saved draft to download."); return; }
+  const url = URL.createObjectURL(new Blob([raw], { type: "application/json" }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "wev-saved-draft-recovery.json";
+  link.click();
+  URL.revokeObjectURL(url);
+  setSaveStatus("Saved draft downloaded; published site unchanged.");
 }
 
 function markCmsDirty() {
