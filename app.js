@@ -82,7 +82,8 @@ function mergeArchiveItems(selectedWorks, items, videos = []) {
   const videoItems = videos.map((video, index) => ({
     id: `video-${video.id}`,
     type: "video",
-    year: video.year || "video",
+    year: video.year || String(video.date || video.publishedDate || "").slice(0, 4) || "video",
+    date: video.date || video.publishedDate,
     title: video.title,
     dek: video.caption,
     description: "Selected public video embed.",

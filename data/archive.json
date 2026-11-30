@@ -26,7 +26,7 @@
       "title": "watchyaback!",
       "dek": "Single release.",
       "description": "Collab + visual with @lordstingray for @ronindivision 10th anniversary. Teaser did 1,432 likes.",
-      "image": "assets/placeholder-release.svg",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737237b61f23ac7eb1f24f061a",
       "links": [
         {
           "label": "open project",
@@ -36,6 +36,10 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/reel/ClmaHfyOie_/"
+        },
+        {
+          "label": "spotify",
+          "url": "https://open.spotify.com/album/1cwvh5CxBaWnBa96KQsfjs"
         }
       ],
       "tags": [
@@ -53,6 +57,10 @@
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/reel/ClmaHfyOie_/"
+          },
+          {
+            "label": "spotify",
+            "url": "https://open.spotify.com/album/1cwvh5CxBaWnBa96KQsfjs"
           }
         ]
       }
@@ -68,7 +76,7 @@
       "title": "feel everything EP (w/ nick.am)",
       "dek": "Ep release.",
       "description": "3+ years in the making. Cover art @bubbltek, world-building @lordstingray. EP lore series on IG (PlayStation production, ‘circles’ origin story). 12” vinyl announced 2024-04-22, stocked at @humanheadnyc.",
-      "image": "assets/placeholder-release.svg",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c200017312cad8d5a5b8cde4",
       "links": [
         {
           "label": "open project",
@@ -78,6 +86,10 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/p/C5YxJ7jOBq5/"
+        },
+        {
+          "label": "spotify",
+          "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
         }
       ],
       "tags": [
@@ -85,67 +97,147 @@
         "ep",
         "music",
         "release",
-        "vinyl"
+        "vinyl",
+        "single"
       ],
       "project": {
         "headline": "feel everything EP (w/ nick.am)",
         "body": [
           "3+ years in the making. Cover art @bubbltek, world-building @lordstingray. EP lore series on IG (PlayStation production, ‘circles’ origin story). 12” vinyl announced 2024-04-22, stocked at @humanheadnyc.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Release history",
+          "walk2me (w/ nick.am) — 2024-02-02. First single of the nick.am project. “just put out this tune with my friend @nick.am.”",
+          "second nick.am single — 2024-02-23. “the second single from our project is out today ✈️🌐”. Made on a PlayStation (project lore)."
         ],
         "links": [
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/p/C5YxJ7jOBq5/"
+          },
+          {
+            "label": "spotify",
+            "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+          },
+          {
+            "label": "walk2me (w/ nick.am) — instagram source",
+            "url": "https://www.instagram.com/p/C23Eq4sOGzy/"
+          },
+          {
+            "label": "walk2me (w/ nick.am) — spotify",
+            "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+          },
+          {
+            "label": "second nick.am single — instagram source",
+            "url": "https://www.instagram.com/p/C3sudVXOdA9/"
+          },
+          {
+            "label": "second nick.am single — spotify",
+            "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
           }
         ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": true,
-      "showInWorks": false,
-      "id": "shigoto-werk-2025-03-24",
-      "type": "releases",
-      "year": "2025",
-      "date": "2025-03-24",
-      "title": "shigoto werk",
-      "dek": "Single release.",
-      "description": "Made on tour in Japan (summer 2024) in a home studio. “have been rinsing it in my sets since then, and now it’s yours.” Later: Rocket League Season 21 soundtrack + in-game feature.",
-      "image": "assets/placeholder-release.svg",
-      "links": [
+      },
+      "relatedEntries": [
         {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "walk2me-w-nick-am-2024-02-02",
+          "type": "releases",
+          "year": "2024",
+          "date": "2024-02-02",
+          "title": "walk2me (w/ nick.am)",
+          "dek": "Single release.",
+          "description": "First single of the nick.am project. “just put out this tune with my friend @nick.am.”",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c200017312cad8d5a5b8cde4",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/p/C23Eq4sOGzy/"
+            },
+            {
+              "label": "spotify",
+              "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+            }
+          ],
+          "tags": [
+            "music",
+            "release",
+            "single"
+          ],
+          "project": {
+            "headline": "walk2me (w/ nick.am)",
+            "body": [
+              "First single of the nick.am project. “just put out this tune with my friend @nick.am.”",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/p/C23Eq4sOGzy/"
+              },
+              {
+                "label": "spotify",
+                "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+              }
+            ]
+          }
         },
         {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/DHlkVxnO4FB/"
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "second-nick-am-single-2024-02-23",
+          "type": "releases",
+          "year": "2024",
+          "date": "2024-02-23",
+          "title": "second nick.am single",
+          "dek": "Single release.",
+          "description": "“the second single from our project is out today ✈️🌐”. Made on a PlayStation (project lore).",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c200017312cad8d5a5b8cde4",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/p/C3sudVXOdA9/"
+            },
+            {
+              "label": "spotify",
+              "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+            }
+          ],
+          "tags": [
+            "music",
+            "release",
+            "single"
+          ],
+          "project": {
+            "headline": "second nick.am single",
+            "body": [
+              "“the second single from our project is out today ✈️🌐”. Made on a PlayStation (project lore).",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/p/C3sudVXOdA9/"
+              },
+              {
+                "label": "spotify",
+                "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+              }
+            ]
+          }
         }
       ],
-      "tags": [
-        "game",
-        "japan",
-        "music",
-        "release",
-        "Rocket League",
-        "single",
-        "tour"
-      ],
-      "project": {
-        "headline": "shigoto werk",
-        "body": [
-          "Made on tour in Japan (summer 2024) in a home studio. “have been rinsing it in my sets since then, and now it’s yours.” Later: Rocket League Season 21 soundtrack + in-game feature.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/DHlkVxnO4FB/"
-          }
-        ]
-      }
+      "gallery": []
     },
     {
       "showInArchive": true,
@@ -158,7 +250,7 @@
       "title": "start something EP",
       "dek": "Ep release.",
       "description": "Six acid tracks, “made between new york and tokyo over the last year.” 12” white-label vinyl ed. 100, hand-stamped/numbered in Brooklyn (Dec 2025). Bonus @castillonaire remix.",
-      "image": "assets/placeholder-release.svg",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739839c7653204c5c57c09671f",
       "links": [
         {
           "label": "open project",
@@ -168,6 +260,10 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/p/DIhU0qsTz5K/"
+        },
+        {
+          "label": "spotify",
+          "url": "https://open.spotify.com/album/5sOR6YEvoUWPRZDDmRIirR"
         }
       ],
       "tags": [
@@ -177,21 +273,285 @@
         "release",
         "remix",
         "tokyo",
-        "vinyl"
+        "vinyl",
+        "single",
+        "game",
+        "japan",
+        "Rocket League",
+        "tour",
+        "music video",
+        "releases"
       ],
       "project": {
         "headline": "start something EP",
         "body": [
           "Six acid tracks, “made between new york and tokyo over the last year.” 12” white-label vinyl ed. 100, hand-stamped/numbered in Brooklyn (Dec 2025). Bonus @castillonaire remix.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Release history",
+          "start something — 2024-08-09. “out now everywhere + my favorite mix i’ve ever recorded for @thirdfloorsounds.” Tagged @marcjacobs.",
+          "shigoto werk — 2025-03-24. Made on tour in Japan (summer 2024) in a home studio. “have been rinsing it in my sets since then, and now it’s yours.” Later: Rocket League Season 21 soundtrack + in-game feature.",
+          "acid in tokyo (feat. yinyo_tyo) — 2025-04-03. Japan-only release. Camcorder music video shot in Tokyo (released Nov 2025).",
+          "acid in tokyo (feat. YINYO) — 2025-01-01. Official music video directed in Tokyo. Featuring YINYO."
         ],
         "links": [
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/p/DIhU0qsTz5K/"
+          },
+          {
+            "label": "spotify",
+            "url": "https://open.spotify.com/album/5sOR6YEvoUWPRZDDmRIirR"
+          },
+          {
+            "label": "start something — instagram source",
+            "url": "https://www.instagram.com/reel/C-kv0onu8Jx/"
+          },
+          {
+            "label": "start something — spotify",
+            "url": "https://open.spotify.com/album/0uG1I6xF87XXT25dWuloo0"
+          },
+          {
+            "label": "shigoto werk — instagram source",
+            "url": "https://www.instagram.com/p/DHlkVxnO4FB/"
+          },
+          {
+            "label": "shigoto werk — spotify",
+            "url": "https://open.spotify.com/album/5EpGMUkh0letnOqx4GhuHz"
+          },
+          {
+            "label": "acid in tokyo (feat. yinyo_tyo) — instagram source",
+            "url": "https://www.instagram.com/p/DIAMSqMz6GV/"
+          },
+          {
+            "label": "acid in tokyo (feat. yinyo_tyo) — apple music",
+            "url": "https://music.apple.com/us/album/acid-in-tokyo-feat-yinyo/1801396263?i=1801396273"
+          },
+          {
+            "label": "acid in tokyo (feat. YINYO) — youtube",
+            "url": "https://www.youtube.com/watch?v=26axV92xe4c"
           }
         ]
-      }
+      },
+      "relatedEntries": [
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "start-something-2024-08-09",
+          "type": "releases",
+          "year": "2024",
+          "date": "2024-08-09",
+          "title": "start something",
+          "dek": "Single release.",
+          "description": "“out now everywhere + my favorite mix i’ve ever recorded for @thirdfloorsounds.” Tagged @marcjacobs.",
+          "image": "https://i.scdn.co/image/ab67616d0000b273984fe2ca7ac9a1d4f7502b05",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/reel/C-kv0onu8Jx/"
+            },
+            {
+              "label": "spotify",
+              "url": "https://open.spotify.com/album/0uG1I6xF87XXT25dWuloo0"
+            }
+          ],
+          "tags": [
+            "music",
+            "release",
+            "single"
+          ],
+          "project": {
+            "headline": "start something",
+            "body": [
+              "“out now everywhere + my favorite mix i’ve ever recorded for @thirdfloorsounds.” Tagged @marcjacobs.",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/reel/C-kv0onu8Jx/"
+              },
+              {
+                "label": "spotify",
+                "url": "https://open.spotify.com/album/0uG1I6xF87XXT25dWuloo0"
+              }
+            ]
+          }
+        },
+        {
+          "showInArchive": true,
+          "isSelectedWork": true,
+          "showInWorks": false,
+          "id": "shigoto-werk-2025-03-24",
+          "type": "releases",
+          "year": "2025",
+          "date": "2025-03-24",
+          "title": "shigoto werk",
+          "dek": "Single release.",
+          "description": "Made on tour in Japan (summer 2024) in a home studio. “have been rinsing it in my sets since then, and now it’s yours.” Later: Rocket League Season 21 soundtrack + in-game feature.",
+          "image": "https://i.scdn.co/image/ab67616d0000b273585add987f773ae3f85640bc",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/p/DHlkVxnO4FB/"
+            },
+            {
+              "label": "spotify",
+              "url": "https://open.spotify.com/album/5EpGMUkh0letnOqx4GhuHz"
+            }
+          ],
+          "tags": [
+            "game",
+            "japan",
+            "music",
+            "release",
+            "Rocket League",
+            "single",
+            "tour"
+          ],
+          "project": {
+            "headline": "shigoto werk",
+            "body": [
+              "Made on tour in Japan (summer 2024) in a home studio. “have been rinsing it in my sets since then, and now it’s yours.” Later: Rocket League Season 21 soundtrack + in-game feature.",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/p/DHlkVxnO4FB/"
+              },
+              {
+                "label": "spotify",
+                "url": "https://open.spotify.com/album/5EpGMUkh0letnOqx4GhuHz"
+              }
+            ]
+          }
+        },
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "acid-in-tokyo-feat-yinyo-tyo-2025-04-03",
+          "type": "releases",
+          "year": "2025",
+          "date": "2025-04-03",
+          "title": "acid in tokyo (feat. yinyo_tyo)",
+          "dek": "Single release.",
+          "description": "Japan-only release. Camcorder music video shot in Tokyo (released Nov 2025).",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/46/bd/0846bd7c-c913-e208-f189-5caad037ba4e/663918135204.jpg/1000x1000bb.jpg",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/p/DIAMSqMz6GV/"
+            },
+            {
+              "label": "apple music",
+              "url": "https://music.apple.com/us/album/acid-in-tokyo-feat-yinyo/1801396263?i=1801396273"
+            }
+          ],
+          "tags": [
+            "japan",
+            "music",
+            "release",
+            "single",
+            "tokyo"
+          ],
+          "project": {
+            "headline": "acid in tokyo (feat. yinyo_tyo)",
+            "body": [
+              "Japan-only release. Camcorder music video shot in Tokyo (released Nov 2025).",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/p/DIAMSqMz6GV/"
+              },
+              {
+                "label": "apple music",
+                "url": "https://music.apple.com/us/album/acid-in-tokyo-feat-yinyo/1801396263?i=1801396273"
+              }
+            ]
+          }
+        },
+        {
+          "showInArchive": true,
+          "isSelectedWork": true,
+          "showInWorks": false,
+          "id": "acid-in-tokyo-2025",
+          "type": "releases",
+          "year": "2025",
+          "date": "2025-01-01",
+          "title": "acid in tokyo (feat. YINYO)",
+          "dek": "Official music video.",
+          "description": "Official music video directed in Tokyo. Featuring YINYO.",
+          "image": "https://img.youtube.com/vi/26axV92xe4c/maxresdefault.jpg",
+          "links": [
+            {
+              "label": "watch",
+              "url": "https://www.youtube.com/watch?v=26axV92xe4c"
+            },
+            {
+              "label": "spotify",
+              "url": "https://open.spotify.com/track/7jETAeMftEv9LQHNSmMa8C"
+            }
+          ],
+          "tags": [
+            "music video",
+            "releases"
+          ],
+          "blocks": [
+            {
+              "type": "youtube",
+              "id": "26axV92xe4c",
+              "caption": "acid in tokyo feat. YINYO — official video"
+            }
+          ],
+          "project": {
+            "headline": "acid in tokyo",
+            "body": [
+              "Official music video shot in Tokyo featuring YINYO."
+            ],
+            "links": [
+              {
+                "label": "youtube",
+                "url": "https://www.youtube.com/watch?v=26axV92xe4c"
+              }
+            ]
+          }
+        }
+      ],
+      "gallery": [
+        "https://i.scdn.co/image/ab67616d0000b273984fe2ca7ac9a1d4f7502b05",
+        "https://i.scdn.co/image/ab67616d0000b273585add987f773ae3f85640bc",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/46/bd/0846bd7c-c913-e208-f189-5caad037ba4e/663918135204.jpg/1000x1000bb.jpg",
+        "https://img.youtube.com/vi/26axV92xe4c/maxresdefault.jpg"
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Music videos and release visuals"
+        },
+        {
+          "type": "youtube",
+          "id": "26axV92xe4c",
+          "caption": "acid in tokyo feat. YINYO — official video"
+        }
+      ]
     },
     {
       "showInArchive": true,
@@ -204,7 +564,7 @@
       "title": "OST",
       "dek": "Album release.",
       "description": "Debut album. Mixed by @nosajkrap, mastered by @joshuapleeter. Contributors include @lordstingray, @sc.ruz, @nick.am, @yoshitee_ and more. Early listening @dimension.70. Release set @thelotradio 2026-06-02. 12” translucent purple vinyl pre-order (Aug 2026). “a record which captures the spirit i feel living and working in new york.”",
-      "image": "assets/placeholder-release.svg",
+      "image": "assets/ost-artwork-final.jpg",
       "links": [
         {
           "label": "open project",
@@ -214,6 +574,10 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/p/DY788qXGpCM/"
+        },
+        {
+          "label": "spotify",
+          "url": "https://open.spotify.com/album/0bW9pf2djC7kJKs0b2GWUi"
         }
       ],
       "tags": [
@@ -222,21 +586,254 @@
         "music",
         "radio",
         "release",
-        "vinyl"
+        "vinyl",
+        "single"
       ],
       "project": {
         "headline": "OST",
         "body": [
           "Debut album. Mixed by @nosajkrap, mastered by @joshuapleeter. Contributors include @lordstingray, @sc.ruz, @nick.am, @yoshitee_ and more. Early listening @dimension.70. Release set @thelotradio 2026-06-02. 12” translucent purple vinyl pre-order (Aug 2026). “a record which captures the spirit i feel living and working in new york.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Release history",
+          "TECHNOCHRONIC (feat. yoshitee_) — 2026-02-19. “the second or third time yoshi pulled up… his scratch flow reminded me of daft punk’s ‘technologic’.” Visuals @lordstingray.",
+          "GET W THIS — 2026-04-03. Lead single; OST album announced same day. 3,453 likes — biggest announcement post to date. Visualizer @lordstingray.",
+          "SPECTRUM (w/ sc.ruz) — 2026-05-15. “easily the most requested ID i’ve had since starting to rinse it a couple years ago… over the next 2 years there were more [versions].” OST single."
         ],
         "links": [
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/p/DY788qXGpCM/"
+          },
+          {
+            "label": "spotify",
+            "url": "https://open.spotify.com/album/0bW9pf2djC7kJKs0b2GWUi"
+          },
+          {
+            "label": "TECHNOCHRONIC (feat. yoshitee_) — instagram source",
+            "url": "https://www.instagram.com/p/DU9MlSJkfQv/"
+          },
+          {
+            "label": "TECHNOCHRONIC (feat. yoshitee_) — spotify",
+            "url": "https://open.spotify.com/album/3hayQmXiv1NyCk8ibHGqAb"
+          },
+          {
+            "label": "GET W THIS — instagram source",
+            "url": "https://www.instagram.com/p/DWrccYJFfvb/"
+          },
+          {
+            "label": "GET W THIS — spotify",
+            "url": "https://open.spotify.com/album/2ZpQqO3Oa0ZWuYKZZPqr8o"
+          },
+          {
+            "label": "SPECTRUM (w/ sc.ruz) — instagram source",
+            "url": "https://www.instagram.com/p/DYXqMIVmu15/"
+          },
+          {
+            "label": "SPECTRUM (w/ sc.ruz) — spotify",
+            "url": "https://open.spotify.com/album/0efHSSeL9EvkNEAYwLW00N"
           }
         ]
-      }
+      },
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAGQABAAIDAAAAAAAAAAAAAAAAAAMEAQIF/8QAHxABAAICAgIDAAAAAAAAAAAAAQACAxEhMQRBEhOx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAIDAf/EABsRAAMAAgMAAAAAAAAAAAAAAAABAiExAxFR/9oADAMBAAIRAxEAPwDNPHbcvBNrYsZT2O+0ljKWxpatWwmkP2R/cZRKY73rrSh0x3dt9rROZS2is4rDrUTomI+IPOj3EdcuMmOPCSNB0REiVEREAP/Z",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/ost-vinyl-preorder-mockup.jpg",
+          "caption": "12” translucent purple vinyl"
+        },
+        {
+          "type": "image",
+          "src": "assets/ost-cd-1.jpg",
+          "caption": "OST compact disc"
+        },
+        {
+          "type": "image",
+          "src": "assets/ost-shirt-flat.jpg",
+          "caption": "7oz OST shirt"
+        },
+        {
+          "type": "image",
+          "src": "assets/ost-merch-blast.jpg",
+          "caption": "merch package"
+        },
+        {
+          "type": "youtube",
+          "id": "1cpPujuAgx4",
+          "caption": "release set @ thelotradio 2026-06-02"
+        }
+      ],
+      "gallery": [
+        "assets/ost-listening-party-1.jpg",
+        "assets/ost-listening-party-2.jpg",
+        "assets/ost-listening-party-3.jpg",
+        "assets/ost-listening-party-4.jpg",
+        "assets/ost-listening-party-5.jpg",
+        "assets/ost-release-party-1.jpg",
+        "assets/ost-release-party-2.jpg",
+        "assets/ost-release-party-3.jpg",
+        "assets/ost-release-party-4.jpg",
+        "assets/ost-release-party-5.jpg",
+        "assets/ost-release-party-6.jpg",
+        "assets/ost-release-party-7.jpg",
+        "assets/technochronic-cover-art.jpg",
+        "assets/get-w-this-cover-art.jpg",
+        "assets/spectrum-cover-art.jpg"
+      ],
+      "relatedEntries": [
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "technochronic-feat-yoshitee-2026-02-19",
+          "type": "releases",
+          "year": "2026",
+          "date": "2026-02-19",
+          "title": "TECHNOCHRONIC (feat. yoshitee_)",
+          "dek": "Single release.",
+          "description": "“the second or third time yoshi pulled up… his scratch flow reminded me of daft punk’s ‘technologic’.” Visuals @lordstingray.",
+          "image": "assets/technochronic-cover-art.jpg",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/p/DU9MlSJkfQv/"
+            },
+            {
+              "label": "spotify",
+              "url": "https://open.spotify.com/album/3hayQmXiv1NyCk8ibHGqAb"
+            }
+          ],
+          "tags": [
+            "apparel",
+            "music",
+            "release",
+            "single"
+          ],
+          "project": {
+            "headline": "TECHNOCHRONIC (feat. yoshitee_)",
+            "body": [
+              "“the second or third time yoshi pulled up… his scratch flow reminded me of daft punk’s ‘technologic’.” Visuals @lordstingray.",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/p/DU9MlSJkfQv/"
+              },
+              {
+                "label": "spotify",
+                "url": "https://open.spotify.com/album/3hayQmXiv1NyCk8ibHGqAb"
+              }
+            ]
+          },
+          "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQDAf/EAB8QAAIDAAICAwAAAAAAAAAAAAECAAMRITESQQRhcf/EABcBAQEBAQAAAAAAAAAAAAAAAAADAQT/xAAYEQEBAQEBAAAAAAAAAAAAAAAAAQIRMv/aAAwDAQACEQMRAD8Ax+PUqAMyhiR79TVvFlIKhtA7HU7W6Mi6M3oiEKgN5afqdEk4IbaSjkLyIlN16rYQQN/Ik7nImotZWCg8GU3WsqaM5iJufIhJJOnkxESQ/9k="
+        },
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "get-w-this-2026-04-03",
+          "type": "releases",
+          "year": "2026",
+          "date": "2026-04-03",
+          "title": "GET W THIS",
+          "dek": "Single release.",
+          "description": "Lead single; OST album announced same day. 3,453 likes — biggest announcement post to date. Visualizer @lordstingray.",
+          "image": "assets/get-w-this-cover-art.jpg",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/p/DWrccYJFfvb/"
+            },
+            {
+              "label": "spotify",
+              "url": "https://open.spotify.com/album/2ZpQqO3Oa0ZWuYKZZPqr8o"
+            }
+          ],
+          "tags": [
+            "album",
+            "music",
+            "release",
+            "single"
+          ],
+          "project": {
+            "headline": "GET W THIS",
+            "body": [
+              "Lead single; OST album announced same day. 3,453 likes — biggest announcement post to date. Visualizer @lordstingray.",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/p/DWrccYJFfvb/"
+              },
+              {
+                "label": "spotify",
+                "url": "https://open.spotify.com/album/2ZpQqO3Oa0ZWuYKZZPqr8o"
+              }
+            ]
+          }
+        },
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "spectrum-w-sc-ruz-2026-05-15",
+          "type": "releases",
+          "year": "2026",
+          "date": "2026-05-15",
+          "title": "SPECTRUM (w/ sc.ruz)",
+          "dek": "Single release.",
+          "description": "“easily the most requested ID i’ve had since starting to rinse it a couple years ago… over the next 2 years there were more [versions].” OST single.",
+          "image": "assets/spectrum-cover-art.jpg",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/p/DYXqMIVmu15/"
+            },
+            {
+              "label": "spotify",
+              "url": "https://open.spotify.com/album/0efHSSeL9EvkNEAYwLW00N"
+            }
+          ],
+          "tags": [
+            "music",
+            "release",
+            "single"
+          ],
+          "project": {
+            "headline": "SPECTRUM (w/ sc.ruz)",
+            "body": [
+              "“easily the most requested ID i’ve had since starting to rinse it a couple years ago… over the next 2 years there were more [versions].” OST single.",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/p/DYXqMIVmu15/"
+              },
+              {
+                "label": "spotify",
+                "url": "https://open.spotify.com/album/0efHSSeL9EvkNEAYwLW00N"
+              }
+            ]
+          },
+          "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAGQABAQADAQAAAAAAAAAAAAAAAAUBAgQD/8QAHxAAAgICAwEBAQAAAAAAAAAAAQIAAwQREiExYUFR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwD0wsRK61d1Bcjff5Ol60sXi6hh9ExWwetXU7BG5so7PZPe+z5EI+RiMlpFakoex8iUMnKrps4t7rcQTgwsmypwgIKk+GUMy96aeSAbP9ERFIzMzsWYkk+kxEQL/9k="
+        }
+      ]
     },
     {
       "showInArchive": true,
@@ -285,52 +882,6 @@
     }
   ],
   "items": [
-    {
-      "showInArchive": true,
-      "isSelectedWork": true,
-      "showInWorks": false,
-      "id": "acid-in-tokyo-2025",
-      "type": "releases",
-      "year": "2025",
-      "date": "2025-01-01",
-      "title": "acid in tokyo (feat. YINYO)",
-      "dek": "Official music video.",
-      "description": "Official music video directed in Tokyo. Featuring YINYO.",
-      "image": "https://img.youtube.com/vi/26axV92xe4c/maxresdefault.jpg",
-      "links": [
-        {
-          "label": "watch",
-          "url": "https://www.youtube.com/watch?v=26axV92xe4c"
-        },
-        {
-          "label": "spotify",
-          "url": "https://open.spotify.com/track/7jETAeMftEv9LQHNSmMa8C"
-        }
-      ],
-      "tags": [
-        "music video",
-        "releases"
-      ],
-      "blocks": [
-        {
-          "type": "youtube",
-          "id": "26axV92xe4c",
-          "caption": "acid in tokyo feat. YINYO — official video"
-        }
-      ],
-      "project": {
-        "headline": "acid in tokyo",
-        "body": [
-          "Official music video shot in Tokyo featuring YINYO."
-        ],
-        "links": [
-          {
-            "label": "youtube",
-            "url": "https://www.youtube.com/watch?v=26axV92xe4c"
-          }
-        ]
-      }
-    },
     {
       "showInArchive": true,
       "isSelectedWork": false,
@@ -579,56 +1130,6 @@
       "showInArchive": true,
       "isSelectedWork": false,
       "showInWorks": false,
-      "id": "dawn-w-laurenfaith-2021-10-21",
-      "type": "releases",
-      "year": "2021",
-      "date": "2021-10-21",
-      "title": "dawn (w/ laurenfaith)",
-      "dek": "Single release.",
-      "description": "B-side to dusk, released as a double single with Lauren Faith in January 2022.",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/3b/16/383b16d0-89cd-1cb9-bedc-a54bd640bede/625612857738.png/1000x1000bb.jpg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/CVSzUOUAmTJ/"
-        },
-        {
-          "label": "apple music",
-          "url": "https://music.apple.com/us/album/dawn/1603940668?i=1603940670"
-        }
-      ],
-      "tags": [
-        "music",
-        "release",
-        "single"
-      ],
-      "project": {
-        "headline": "dawn (w/ laurenfaith)",
-        "body": [
-          "B-side to dusk, released as a double single with Lauren Faith in January 2022.",
-          "“dawn w/ @laurenfaith — out now everywhere 🌇🌐”."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/CVSzUOUAmTJ/"
-          },
-          {
-            "label": "apple music",
-            "url": "https://music.apple.com/us/album/dawn/1603940668?i=1603940670"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
       "id": "dusk-2022-01-27",
       "type": "releases",
       "year": "2022",
@@ -661,7 +1162,8 @@
         "headline": "dusk",
         "body": [
           "“dusk OUT NOW on all platforms 🌐💫 feeling very blessed”.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Release history",
+          "dawn (w/ laurenfaith) — 2021-10-21. B-side to dusk, released as a double single with Lauren Faith in January 2022."
         ],
         "links": [
           {
@@ -671,9 +1173,72 @@
           {
             "label": "spotify",
             "url": "https://open.spotify.com/album/2qp9qhgtySlWF53XO5WPUV"
+          },
+          {
+            "label": "dawn (w/ laurenfaith) — instagram source",
+            "url": "https://www.instagram.com/p/CVSzUOUAmTJ/"
+          },
+          {
+            "label": "dawn (w/ laurenfaith) — apple music",
+            "url": "https://music.apple.com/us/album/dawn/1603940668?i=1603940670"
           }
         ]
-      }
+      },
+      "relatedEntries": [
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "dawn-w-laurenfaith-2021-10-21",
+          "type": "releases",
+          "year": "2021",
+          "date": "2021-10-21",
+          "title": "dawn (w/ laurenfaith)",
+          "dek": "Single release.",
+          "description": "B-side to dusk, released as a double single with Lauren Faith in January 2022.",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/3b/16/383b16d0-89cd-1cb9-bedc-a54bd640bede/625612857738.png/1000x1000bb.jpg",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/p/CVSzUOUAmTJ/"
+            },
+            {
+              "label": "apple music",
+              "url": "https://music.apple.com/us/album/dawn/1603940668?i=1603940670"
+            }
+          ],
+          "tags": [
+            "music",
+            "release",
+            "single"
+          ],
+          "project": {
+            "headline": "dawn (w/ laurenfaith)",
+            "body": [
+              "B-side to dusk, released as a double single with Lauren Faith in January 2022.",
+              "“dawn w/ @laurenfaith — out now everywhere 🌇🌐”."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/p/CVSzUOUAmTJ/"
+              },
+              {
+                "label": "apple music",
+                "url": "https://music.apple.com/us/album/dawn/1603940668?i=1603940670"
+              }
+            ]
+          }
+        }
+      ],
+      "gallery": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/3b/16/383b16d0-89cd-1cb9-bedc-a54bd640bede/625612857738.png/1000x1000bb.jpg"
+      ]
     },
     {
       "showInArchive": true,
@@ -757,13 +1322,16 @@
         "EP",
         "ep",
         "music",
-        "release"
+        "release",
+        "single"
       ],
       "project": {
         "headline": "HERO EP",
         "body": [
           "3 tracks “for deep in the club”, self-released. ‘hero’ visualizer by @lordstingray did 1,057 likes.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Release history",
+          "powerstar — 2022-07-31. “my new song ‘powerstar’ 🌠”, visuals by @lordstingray, 952 likes.",
+          "gotsmoke — 2022-08-03. “my new song ‘gotsmoke’ 🌐”."
         ],
         "links": [
           {
@@ -773,111 +1341,132 @@
           {
             "label": "spotify",
             "url": "https://open.spotify.com/album/4bQgSVot1TtemJa0unTZvv"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "powerstar-2022-07-31",
-      "type": "releases",
-      "year": "2022",
-      "date": "2022-07-31",
-      "title": "powerstar",
-      "dek": "Single release.",
-      "description": "“my new song ‘powerstar’ 🌠”, visuals by @lordstingray, 952 likes.",
-      "image": "assets/hero-streaming-cover.jpg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/reel/Cgr5qGPJQB5/"
-        },
-        {
-          "label": "apple music",
-          "url": "https://music.apple.com/us/album/powerstar/1801477961?i=1801477964"
-        }
-      ],
-      "tags": [
-        "music",
-        "release",
-        "single"
-      ],
-      "project": {
-        "headline": "powerstar",
-        "body": [
-          "“my new song ‘powerstar’ 🌠”, visuals by @lordstingray, 952 likes.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
+          },
           {
-            "label": "instagram source",
+            "label": "powerstar — instagram source",
             "url": "https://www.instagram.com/reel/Cgr5qGPJQB5/"
           },
           {
-            "label": "apple music",
+            "label": "powerstar — apple music",
             "url": "https://music.apple.com/us/album/powerstar/1801477961?i=1801477964"
-          }
-        ]
-      },
-      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAIDAf/EABwQAAICAgMAAAAAAAAAAAAAAAABAhEDQRIiUf/EABcBAQEBAQAAAAAAAAAAAAAAAAEAAwT/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAREh/9oADAMBAAIRAxEAPwDMFwycNJrxlLL2txVGHHdtZAN22wBAASdk7q9KgAIj/9k="
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "gotsmoke-2022-08-03",
-      "type": "releases",
-      "year": "2022",
-      "date": "2022-08-03",
-      "title": "gotsmoke",
-      "dek": "Single release.",
-      "description": "“my new song ‘gotsmoke’ 🌐”.",
-      "image": "assets/hero-streaming-cover.jpg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/reel/Cg0gn4dL7Pa/"
-        },
-        {
-          "label": "apple music",
-          "url": "https://music.apple.com/us/album/gotsmoke/1801477961?i=1801477962"
-        }
-      ],
-      "tags": [
-        "music",
-        "release",
-        "single"
-      ],
-      "project": {
-        "headline": "gotsmoke",
-        "body": [
-          "“my new song ‘gotsmoke’ 🌐”.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
+          },
           {
-            "label": "instagram source",
+            "label": "gotsmoke — instagram source",
             "url": "https://www.instagram.com/reel/Cg0gn4dL7Pa/"
           },
           {
-            "label": "apple music",
+            "label": "gotsmoke — apple music",
             "url": "https://music.apple.com/us/album/gotsmoke/1801477961?i=1801477962"
           }
         ]
       },
-      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAIDAf/EABwQAAICAgMAAAAAAAAAAAAAAAABAhEDQRIiUf/EABcBAQEBAQAAAAAAAAAAAAAAAAEAAwT/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAREh/9oADAMBAAIRAxEAPwDMFwycNJrxlLL2txVGHHdtZAN22wBAASdk7q9KgAIj/9k="
+      "relatedEntries": [
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "powerstar-2022-07-31",
+          "type": "releases",
+          "year": "2022",
+          "date": "2022-07-31",
+          "title": "powerstar",
+          "dek": "Single release.",
+          "description": "“my new song ‘powerstar’ 🌠”, visuals by @lordstingray, 952 likes.",
+          "image": "assets/hero-streaming-cover.jpg",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/reel/Cgr5qGPJQB5/"
+            },
+            {
+              "label": "apple music",
+              "url": "https://music.apple.com/us/album/powerstar/1801477961?i=1801477964"
+            }
+          ],
+          "tags": [
+            "music",
+            "release",
+            "single"
+          ],
+          "project": {
+            "headline": "powerstar",
+            "body": [
+              "“my new song ‘powerstar’ 🌠”, visuals by @lordstingray, 952 likes.",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/reel/Cgr5qGPJQB5/"
+              },
+              {
+                "label": "apple music",
+                "url": "https://music.apple.com/us/album/powerstar/1801477961?i=1801477964"
+              }
+            ]
+          },
+          "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAIDAf/EABwQAAICAgMAAAAAAAAAAAAAAAABAhEDQRIiUf/EABcBAQEBAQAAAAAAAAAAAAAAAAEAAwT/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAREh/9oADAMBAAIRAxEAPwDMFwycNJrxlLL2txVGHHdtZAN22wBAASdk7q9KgAIj/9k="
+        },
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "gotsmoke-2022-08-03",
+          "type": "releases",
+          "year": "2022",
+          "date": "2022-08-03",
+          "title": "gotsmoke",
+          "dek": "Single release.",
+          "description": "“my new song ‘gotsmoke’ 🌐”.",
+          "image": "assets/hero-streaming-cover.jpg",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/reel/Cg0gn4dL7Pa/"
+            },
+            {
+              "label": "apple music",
+              "url": "https://music.apple.com/us/album/gotsmoke/1801477961?i=1801477962"
+            }
+          ],
+          "tags": [
+            "music",
+            "release",
+            "single"
+          ],
+          "project": {
+            "headline": "gotsmoke",
+            "body": [
+              "“my new song ‘gotsmoke’ 🌐”.",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/reel/Cg0gn4dL7Pa/"
+              },
+              {
+                "label": "apple music",
+                "url": "https://music.apple.com/us/album/gotsmoke/1801477961?i=1801477962"
+              }
+            ]
+          },
+          "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAIDAf/EABwQAAICAgMAAAAAAAAAAAAAAAABAhEDQRIiUf/EABcBAQEBAQAAAAAAAAAAAAAAAAEAAwT/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAREh/9oADAMBAAIRAxEAPwDMFwycNJrxlLL2txVGHHdtZAN22wBAASdk7q9KgAIj/9k="
+        }
+      ],
+      "gallery": [
+        "assets/hero-streaming-cover.jpg"
+      ]
     },
     {
       "showInArchive": true,
@@ -910,13 +1499,16 @@
         "game",
         "music",
         "release",
-        "single"
+        "single",
+        "EP",
+        "placement"
       ],
       "project": {
         "headline": "hot",
         "body": [
           "“i made a record and it’s hot, this is not a game 🌐 available everywhere”.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Release history",
+          "deep pockets dub — 2023-06-15. “hidden B side unlocked: deep pockets dub 💽. ‘hot’ was originally an EP with two campaign placements lined up.”"
         ],
         "links": [
           {
@@ -926,9 +1518,75 @@
           {
             "label": "spotify",
             "url": "https://open.spotify.com/album/3oaSFfg9So5ZMaIagLVVDi"
+          },
+          {
+            "label": "deep pockets dub — instagram source",
+            "url": "https://www.instagram.com/p/CtiH85aNIIs/"
+          },
+          {
+            "label": "deep pockets dub — apple music",
+            "url": "https://music.apple.com/us/album/deep-pockets-dub/1801482475?i=1801482477"
           }
         ]
-      }
+      },
+      "relatedEntries": [
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "deep-pockets-dub-2023-06-15",
+          "type": "releases",
+          "year": "2023",
+          "date": "2023-06-15",
+          "title": "deep pockets dub",
+          "dek": "Single release.",
+          "description": "“hidden B side unlocked: deep pockets dub 💽. ‘hot’ was originally an EP with two campaign placements lined up.”",
+          "image": "assets/hot-ep-streaming-cover.jpg",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/p/CtiH85aNIIs/"
+            },
+            {
+              "label": "apple music",
+              "url": "https://music.apple.com/us/album/deep-pockets-dub/1801482475?i=1801482477"
+            }
+          ],
+          "tags": [
+            "EP",
+            "music",
+            "placement",
+            "release",
+            "single"
+          ],
+          "project": {
+            "headline": "deep pockets dub",
+            "body": [
+              "“hidden B side unlocked: deep pockets dub 💽. ‘hot’ was originally an EP with two campaign placements lined up.”",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/p/CtiH85aNIIs/"
+              },
+              {
+                "label": "apple music",
+                "url": "https://music.apple.com/us/album/deep-pockets-dub/1801482475?i=1801482477"
+              }
+            ]
+          },
+          "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAMEAf/EACAQAAICAQQDAQAAAAAAAAAAAAABAgMRISJBYRIxUXH/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABkRAQEBAAMAAAAAAAAAAAAAAAABEQIxMv/aAAwDAQACEQMRAD8Aw0wUpJPkvdVBQiox17I14cdfS+FPPdnMm8Y3cAu6rxkxmawwdb1A0iuTjJYKW2PpfgAb2pPKIAEm/9k="
+        }
+      ],
+      "gallery": [
+        "assets/hot-ep-streaming-cover.jpg"
+      ]
     },
     {
       "showInArchive": true,
@@ -984,59 +1642,6 @@
       "showInArchive": true,
       "isSelectedWork": false,
       "showInWorks": false,
-      "id": "deep-pockets-dub-2023-06-15",
-      "type": "releases",
-      "year": "2023",
-      "date": "2023-06-15",
-      "title": "deep pockets dub",
-      "dek": "Single release.",
-      "description": "“hidden B side unlocked: deep pockets dub 💽. ‘hot’ was originally an EP with two campaign placements lined up.”",
-      "image": "assets/hot-ep-streaming-cover.jpg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/CtiH85aNIIs/"
-        },
-        {
-          "label": "apple music",
-          "url": "https://music.apple.com/us/album/deep-pockets-dub/1801482475?i=1801482477"
-        }
-      ],
-      "tags": [
-        "EP",
-        "music",
-        "placement",
-        "release",
-        "single"
-      ],
-      "project": {
-        "headline": "deep pockets dub",
-        "body": [
-          "“hidden B side unlocked: deep pockets dub 💽. ‘hot’ was originally an EP with two campaign placements lined up.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/CtiH85aNIIs/"
-          },
-          {
-            "label": "apple music",
-            "url": "https://music.apple.com/us/album/deep-pockets-dub/1801482475?i=1801482477"
-          }
-        ]
-      },
-      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAMEAf/EACAQAAICAQQDAQAAAAAAAAAAAAABAgMRISJBYRIxUXH/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABkRAQEBAAMAAAAAAAAAAAAAAAABEQIxMv/aAAwDAQACEQMRAD8Aw0wUpJPkvdVBQiox17I14cdfS+FPPdnMm8Y3cAu6rxkxmawwdb1A0iuTjJYKW2PpfgAb2pPKIAEm/9k="
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
       "id": "higher-2023-07-27",
       "type": "releases",
       "year": "2023",
@@ -1085,106 +1690,6 @@
     },
     {
       "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "walk2me-w-nick-am-2024-02-02",
-      "type": "releases",
-      "year": "2024",
-      "date": "2024-02-02",
-      "title": "walk2me (w/ nick.am)",
-      "dek": "Single release.",
-      "description": "First single of the nick.am project. “just put out this tune with my friend @nick.am.”",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c200017312cad8d5a5b8cde4",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/C23Eq4sOGzy/"
-        },
-        {
-          "label": "spotify",
-          "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
-        }
-      ],
-      "tags": [
-        "music",
-        "release",
-        "single"
-      ],
-      "project": {
-        "headline": "walk2me (w/ nick.am)",
-        "body": [
-          "First single of the nick.am project. “just put out this tune with my friend @nick.am.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/C23Eq4sOGzy/"
-          },
-          {
-            "label": "spotify",
-            "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "second-nick-am-single-2024-02-23",
-      "type": "releases",
-      "year": "2024",
-      "date": "2024-02-23",
-      "title": "second nick.am single",
-      "dek": "Single release.",
-      "description": "“the second single from our project is out today ✈️🌐”. Made on a PlayStation (project lore).",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c200017312cad8d5a5b8cde4",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/C3sudVXOdA9/"
-        },
-        {
-          "label": "spotify",
-          "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
-        }
-      ],
-      "tags": [
-        "music",
-        "release",
-        "single"
-      ],
-      "project": {
-        "headline": "second nick.am single",
-        "body": [
-          "“the second single from our project is out today ✈️🌐”. Made on a PlayStation (project lore).",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/C3sudVXOdA9/"
-          },
-          {
-            "label": "spotify",
-            "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
       "isSelectedWork": true,
       "showInWorks": false,
       "id": "feel-everything-ep-w-nick-am-2024-04-05",
@@ -1215,13 +1720,16 @@
         "ep",
         "music",
         "release",
-        "vinyl"
+        "vinyl",
+        "single"
       ],
       "project": {
         "headline": "feel everything EP (w/ nick.am)",
         "body": [
           "3+ years in the making. Cover art @bubbltek, world-building @lordstingray. EP lore series on IG (PlayStation production, ‘circles’ origin story). 12” vinyl announced 2024-04-22, stocked at @humanheadnyc.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Release history",
+          "walk2me (w/ nick.am) — 2024-02-02. First single of the nick.am project. “just put out this tune with my friend @nick.am.”",
+          "second nick.am single — 2024-02-23. “the second single from our project is out today ✈️🌐”. Made on a PlayStation (project lore)."
         ],
         "links": [
           {
@@ -1231,9 +1739,128 @@
           {
             "label": "spotify",
             "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+          },
+          {
+            "label": "walk2me (w/ nick.am) — instagram source",
+            "url": "https://www.instagram.com/p/C23Eq4sOGzy/"
+          },
+          {
+            "label": "walk2me (w/ nick.am) — spotify",
+            "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+          },
+          {
+            "label": "second nick.am single — instagram source",
+            "url": "https://www.instagram.com/p/C3sudVXOdA9/"
+          },
+          {
+            "label": "second nick.am single — spotify",
+            "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
           }
         ]
-      }
+      },
+      "relatedEntries": [
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "walk2me-w-nick-am-2024-02-02",
+          "type": "releases",
+          "year": "2024",
+          "date": "2024-02-02",
+          "title": "walk2me (w/ nick.am)",
+          "dek": "Single release.",
+          "description": "First single of the nick.am project. “just put out this tune with my friend @nick.am.”",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c200017312cad8d5a5b8cde4",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/p/C23Eq4sOGzy/"
+            },
+            {
+              "label": "spotify",
+              "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+            }
+          ],
+          "tags": [
+            "music",
+            "release",
+            "single"
+          ],
+          "project": {
+            "headline": "walk2me (w/ nick.am)",
+            "body": [
+              "First single of the nick.am project. “just put out this tune with my friend @nick.am.”",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/p/C23Eq4sOGzy/"
+              },
+              {
+                "label": "spotify",
+                "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+              }
+            ]
+          }
+        },
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "second-nick-am-single-2024-02-23",
+          "type": "releases",
+          "year": "2024",
+          "date": "2024-02-23",
+          "title": "second nick.am single",
+          "dek": "Single release.",
+          "description": "“the second single from our project is out today ✈️🌐”. Made on a PlayStation (project lore).",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c200017312cad8d5a5b8cde4",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/p/C3sudVXOdA9/"
+            },
+            {
+              "label": "spotify",
+              "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+            }
+          ],
+          "tags": [
+            "music",
+            "release",
+            "single"
+          ],
+          "project": {
+            "headline": "second nick.am single",
+            "body": [
+              "“the second single from our project is out today ✈️🌐”. Made on a PlayStation (project lore).",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/p/C3sudVXOdA9/"
+              },
+              {
+                "label": "spotify",
+                "url": "https://open.spotify.com/album/5R2UA1UYqEBQUqz3RH0j6i"
+              }
+            ]
+          }
+        }
+      ],
+      "gallery": []
     },
     {
       "showInArchive": true,
@@ -1283,56 +1910,6 @@
           {
             "label": "spotify",
             "url": "https://open.spotify.com/album/6uJILMCaPM24MYElPqZWoI"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "start-something-2024-08-09",
-      "type": "releases",
-      "year": "2024",
-      "date": "2024-08-09",
-      "title": "start something",
-      "dek": "Single release.",
-      "description": "“out now everywhere + my favorite mix i’ve ever recorded for @thirdfloorsounds.” Tagged @marcjacobs.",
-      "image": "https://i.scdn.co/image/ab67616d0000b273984fe2ca7ac9a1d4f7502b05",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/reel/C-kv0onu8Jx/"
-        },
-        {
-          "label": "spotify",
-          "url": "https://open.spotify.com/album/0uG1I6xF87XXT25dWuloo0"
-        }
-      ],
-      "tags": [
-        "music",
-        "release",
-        "single"
-      ],
-      "project": {
-        "headline": "start something",
-        "body": [
-          "“out now everywhere + my favorite mix i’ve ever recorded for @thirdfloorsounds.” Tagged @marcjacobs.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/reel/C-kv0onu8Jx/"
-          },
-          {
-            "label": "spotify",
-            "url": "https://open.spotify.com/album/0uG1I6xF87XXT25dWuloo0"
           }
         ]
       }
@@ -1494,112 +2071,6 @@
       "showInArchive": true,
       "isSelectedWork": true,
       "showInWorks": false,
-      "id": "shigoto-werk-2025-03-24",
-      "type": "releases",
-      "year": "2025",
-      "date": "2025-03-24",
-      "title": "shigoto werk",
-      "dek": "Single release.",
-      "description": "Made on tour in Japan (summer 2024) in a home studio. “have been rinsing it in my sets since then, and now it’s yours.” Later: Rocket League Season 21 soundtrack + in-game feature.",
-      "image": "https://i.scdn.co/image/ab67616d0000b273585add987f773ae3f85640bc",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/DHlkVxnO4FB/"
-        },
-        {
-          "label": "spotify",
-          "url": "https://open.spotify.com/album/5EpGMUkh0letnOqx4GhuHz"
-        }
-      ],
-      "tags": [
-        "game",
-        "japan",
-        "music",
-        "release",
-        "Rocket League",
-        "single",
-        "tour"
-      ],
-      "project": {
-        "headline": "shigoto werk",
-        "body": [
-          "Made on tour in Japan (summer 2024) in a home studio. “have been rinsing it in my sets since then, and now it’s yours.” Later: Rocket League Season 21 soundtrack + in-game feature.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/DHlkVxnO4FB/"
-          },
-          {
-            "label": "spotify",
-            "url": "https://open.spotify.com/album/5EpGMUkh0letnOqx4GhuHz"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "acid-in-tokyo-feat-yinyo-tyo-2025-04-03",
-      "type": "releases",
-      "year": "2025",
-      "date": "2025-04-03",
-      "title": "acid in tokyo (feat. yinyo_tyo)",
-      "dek": "Single release.",
-      "description": "Japan-only release. Camcorder music video shot in Tokyo (released Nov 2025).",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/46/bd/0846bd7c-c913-e208-f189-5caad037ba4e/663918135204.jpg/1000x1000bb.jpg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/DIAMSqMz6GV/"
-        },
-        {
-          "label": "apple music",
-          "url": "https://music.apple.com/us/album/acid-in-tokyo-feat-yinyo/1801396263?i=1801396273"
-        }
-      ],
-      "tags": [
-        "japan",
-        "music",
-        "release",
-        "single",
-        "tokyo"
-      ],
-      "project": {
-        "headline": "acid in tokyo (feat. yinyo_tyo)",
-        "body": [
-          "Japan-only release. Camcorder music video shot in Tokyo (released Nov 2025).",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/DIAMSqMz6GV/"
-          },
-          {
-            "label": "apple music",
-            "url": "https://music.apple.com/us/album/acid-in-tokyo-feat-yinyo/1801396263?i=1801396273"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": true,
-      "showInWorks": false,
       "id": "start-something-ep-2025-04-16",
       "type": "releases",
       "year": "2025",
@@ -1630,13 +2101,24 @@
         "release",
         "remix",
         "tokyo",
-        "vinyl"
+        "vinyl",
+        "single",
+        "game",
+        "japan",
+        "Rocket League",
+        "tour",
+        "music video",
+        "releases"
       ],
       "project": {
         "headline": "start something EP",
         "body": [
           "Six acid tracks, “made between new york and tokyo over the last year.” 12” white-label vinyl ed. 100, hand-stamped/numbered in Brooklyn (Dec 2025). Bonus @castillonaire remix.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Release history",
+          "start something — 2024-08-09. “out now everywhere + my favorite mix i’ve ever recorded for @thirdfloorsounds.” Tagged @marcjacobs.",
+          "shigoto werk — 2025-03-24. Made on tour in Japan (summer 2024) in a home studio. “have been rinsing it in my sets since then, and now it’s yours.” Later: Rocket League Season 21 soundtrack + in-game feature.",
+          "acid in tokyo (feat. yinyo_tyo) — 2025-04-03. Japan-only release. Camcorder music video shot in Tokyo (released Nov 2025).",
+          "acid in tokyo (feat. YINYO) — 2025-01-01. Official music video directed in Tokyo. Featuring YINYO."
         ],
         "links": [
           {
@@ -1646,61 +2128,258 @@
           {
             "label": "spotify",
             "url": "https://open.spotify.com/album/5sOR6YEvoUWPRZDDmRIirR"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "technochronic-feat-yoshitee-2026-02-19",
-      "type": "releases",
-      "year": "2026",
-      "date": "2026-02-19",
-      "title": "TECHNOCHRONIC (feat. yoshitee_)",
-      "dek": "Single release.",
-      "description": "“the second or third time yoshi pulled up… his scratch flow reminded me of daft punk’s ‘technologic’.” Visuals @lordstingray.",
-      "image": "assets/technochronic-cover-art.jpg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/DU9MlSJkfQv/"
-        },
-        {
-          "label": "spotify",
-          "url": "https://open.spotify.com/album/3hayQmXiv1NyCk8ibHGqAb"
-        }
-      ],
-      "tags": [
-        "apparel",
-        "music",
-        "release",
-        "single"
-      ],
-      "project": {
-        "headline": "TECHNOCHRONIC (feat. yoshitee_)",
-        "body": [
-          "“the second or third time yoshi pulled up… his scratch flow reminded me of daft punk’s ‘technologic’.” Visuals @lordstingray.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/DU9MlSJkfQv/"
           },
           {
-            "label": "spotify",
-            "url": "https://open.spotify.com/album/3hayQmXiv1NyCk8ibHGqAb"
+            "label": "start something — instagram source",
+            "url": "https://www.instagram.com/reel/C-kv0onu8Jx/"
+          },
+          {
+            "label": "start something — spotify",
+            "url": "https://open.spotify.com/album/0uG1I6xF87XXT25dWuloo0"
+          },
+          {
+            "label": "shigoto werk — instagram source",
+            "url": "https://www.instagram.com/p/DHlkVxnO4FB/"
+          },
+          {
+            "label": "shigoto werk — spotify",
+            "url": "https://open.spotify.com/album/5EpGMUkh0letnOqx4GhuHz"
+          },
+          {
+            "label": "acid in tokyo (feat. yinyo_tyo) — instagram source",
+            "url": "https://www.instagram.com/p/DIAMSqMz6GV/"
+          },
+          {
+            "label": "acid in tokyo (feat. yinyo_tyo) — apple music",
+            "url": "https://music.apple.com/us/album/acid-in-tokyo-feat-yinyo/1801396263?i=1801396273"
+          },
+          {
+            "label": "acid in tokyo (feat. YINYO) — youtube",
+            "url": "https://www.youtube.com/watch?v=26axV92xe4c"
           }
         ]
       },
-      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQDAf/EAB8QAAIDAAICAwAAAAAAAAAAAAECAAMRITESQQRhcf/EABcBAQEBAQAAAAAAAAAAAAAAAAADAQT/xAAYEQEBAQEBAAAAAAAAAAAAAAAAAQIRMv/aAAwDAQACEQMRAD8Ax+PUqAMyhiR79TVvFlIKhtA7HU7W6Mi6M3oiEKgN5afqdEk4IbaSjkLyIlN16rYQQN/Ik7nImotZWCg8GU3WsqaM5iJufIhJJOnkxESQ/9k="
+      "relatedEntries": [
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "start-something-2024-08-09",
+          "type": "releases",
+          "year": "2024",
+          "date": "2024-08-09",
+          "title": "start something",
+          "dek": "Single release.",
+          "description": "“out now everywhere + my favorite mix i’ve ever recorded for @thirdfloorsounds.” Tagged @marcjacobs.",
+          "image": "https://i.scdn.co/image/ab67616d0000b273984fe2ca7ac9a1d4f7502b05",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/reel/C-kv0onu8Jx/"
+            },
+            {
+              "label": "spotify",
+              "url": "https://open.spotify.com/album/0uG1I6xF87XXT25dWuloo0"
+            }
+          ],
+          "tags": [
+            "music",
+            "release",
+            "single"
+          ],
+          "project": {
+            "headline": "start something",
+            "body": [
+              "“out now everywhere + my favorite mix i’ve ever recorded for @thirdfloorsounds.” Tagged @marcjacobs.",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/reel/C-kv0onu8Jx/"
+              },
+              {
+                "label": "spotify",
+                "url": "https://open.spotify.com/album/0uG1I6xF87XXT25dWuloo0"
+              }
+            ]
+          }
+        },
+        {
+          "showInArchive": true,
+          "isSelectedWork": true,
+          "showInWorks": false,
+          "id": "shigoto-werk-2025-03-24",
+          "type": "releases",
+          "year": "2025",
+          "date": "2025-03-24",
+          "title": "shigoto werk",
+          "dek": "Single release.",
+          "description": "Made on tour in Japan (summer 2024) in a home studio. “have been rinsing it in my sets since then, and now it’s yours.” Later: Rocket League Season 21 soundtrack + in-game feature.",
+          "image": "https://i.scdn.co/image/ab67616d0000b273585add987f773ae3f85640bc",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/p/DHlkVxnO4FB/"
+            },
+            {
+              "label": "spotify",
+              "url": "https://open.spotify.com/album/5EpGMUkh0letnOqx4GhuHz"
+            }
+          ],
+          "tags": [
+            "game",
+            "japan",
+            "music",
+            "release",
+            "Rocket League",
+            "single",
+            "tour"
+          ],
+          "project": {
+            "headline": "shigoto werk",
+            "body": [
+              "Made on tour in Japan (summer 2024) in a home studio. “have been rinsing it in my sets since then, and now it’s yours.” Later: Rocket League Season 21 soundtrack + in-game feature.",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/p/DHlkVxnO4FB/"
+              },
+              {
+                "label": "spotify",
+                "url": "https://open.spotify.com/album/5EpGMUkh0letnOqx4GhuHz"
+              }
+            ]
+          }
+        },
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "acid-in-tokyo-feat-yinyo-tyo-2025-04-03",
+          "type": "releases",
+          "year": "2025",
+          "date": "2025-04-03",
+          "title": "acid in tokyo (feat. yinyo_tyo)",
+          "dek": "Single release.",
+          "description": "Japan-only release. Camcorder music video shot in Tokyo (released Nov 2025).",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/46/bd/0846bd7c-c913-e208-f189-5caad037ba4e/663918135204.jpg/1000x1000bb.jpg",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/p/DIAMSqMz6GV/"
+            },
+            {
+              "label": "apple music",
+              "url": "https://music.apple.com/us/album/acid-in-tokyo-feat-yinyo/1801396263?i=1801396273"
+            }
+          ],
+          "tags": [
+            "japan",
+            "music",
+            "release",
+            "single",
+            "tokyo"
+          ],
+          "project": {
+            "headline": "acid in tokyo (feat. yinyo_tyo)",
+            "body": [
+              "Japan-only release. Camcorder music video shot in Tokyo (released Nov 2025).",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/p/DIAMSqMz6GV/"
+              },
+              {
+                "label": "apple music",
+                "url": "https://music.apple.com/us/album/acid-in-tokyo-feat-yinyo/1801396263?i=1801396273"
+              }
+            ]
+          }
+        },
+        {
+          "showInArchive": true,
+          "isSelectedWork": true,
+          "showInWorks": false,
+          "id": "acid-in-tokyo-2025",
+          "type": "releases",
+          "year": "2025",
+          "date": "2025-01-01",
+          "title": "acid in tokyo (feat. YINYO)",
+          "dek": "Official music video.",
+          "description": "Official music video directed in Tokyo. Featuring YINYO.",
+          "image": "https://img.youtube.com/vi/26axV92xe4c/maxresdefault.jpg",
+          "links": [
+            {
+              "label": "watch",
+              "url": "https://www.youtube.com/watch?v=26axV92xe4c"
+            },
+            {
+              "label": "spotify",
+              "url": "https://open.spotify.com/track/7jETAeMftEv9LQHNSmMa8C"
+            }
+          ],
+          "tags": [
+            "music video",
+            "releases"
+          ],
+          "blocks": [
+            {
+              "type": "youtube",
+              "id": "26axV92xe4c",
+              "caption": "acid in tokyo feat. YINYO — official video"
+            }
+          ],
+          "project": {
+            "headline": "acid in tokyo",
+            "body": [
+              "Official music video shot in Tokyo featuring YINYO."
+            ],
+            "links": [
+              {
+                "label": "youtube",
+                "url": "https://www.youtube.com/watch?v=26axV92xe4c"
+              }
+            ]
+          }
+        }
+      ],
+      "gallery": [
+        "https://i.scdn.co/image/ab67616d0000b273984fe2ca7ac9a1d4f7502b05",
+        "https://i.scdn.co/image/ab67616d0000b273585add987f773ae3f85640bc",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/46/bd/0846bd7c-c913-e208-f189-5caad037ba4e/663918135204.jpg/1000x1000bb.jpg",
+        "https://img.youtube.com/vi/26axV92xe4c/maxresdefault.jpg"
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Music videos and release visuals"
+        },
+        {
+          "type": "youtube",
+          "id": "26axV92xe4c",
+          "caption": "acid in tokyo feat. YINYO — official video"
+        }
+      ]
     },
     {
       "showInArchive": true,
@@ -1755,108 +2434,6 @@
     },
     {
       "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "get-w-this-2026-04-03",
-      "type": "releases",
-      "year": "2026",
-      "date": "2026-04-03",
-      "title": "GET W THIS",
-      "dek": "Single release.",
-      "description": "Lead single; OST album announced same day. 3,453 likes — biggest announcement post to date. Visualizer @lordstingray.",
-      "image": "assets/get-w-this-cover-art.jpg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/DWrccYJFfvb/"
-        },
-        {
-          "label": "spotify",
-          "url": "https://open.spotify.com/album/2ZpQqO3Oa0ZWuYKZZPqr8o"
-        }
-      ],
-      "tags": [
-        "album",
-        "music",
-        "release",
-        "single"
-      ],
-      "project": {
-        "headline": "GET W THIS",
-        "body": [
-          "Lead single; OST album announced same day. 3,453 likes — biggest announcement post to date. Visualizer @lordstingray.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/DWrccYJFfvb/"
-          },
-          {
-            "label": "spotify",
-            "url": "https://open.spotify.com/album/2ZpQqO3Oa0ZWuYKZZPqr8o"
-          }
-        ]
-      }
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "spectrum-w-sc-ruz-2026-05-15",
-      "type": "releases",
-      "year": "2026",
-      "date": "2026-05-15",
-      "title": "SPECTRUM (w/ sc.ruz)",
-      "dek": "Single release.",
-      "description": "“easily the most requested ID i’ve had since starting to rinse it a couple years ago… over the next 2 years there were more [versions].” OST single.",
-      "image": "assets/spectrum-cover-art.jpg",
-      "links": [
-        {
-          "label": "open project",
-          "url": "#",
-          "action": "open-project"
-        },
-        {
-          "label": "instagram source",
-          "url": "https://www.instagram.com/p/DYXqMIVmu15/"
-        },
-        {
-          "label": "spotify",
-          "url": "https://open.spotify.com/album/0efHSSeL9EvkNEAYwLW00N"
-        }
-      ],
-      "tags": [
-        "music",
-        "release",
-        "single"
-      ],
-      "project": {
-        "headline": "SPECTRUM (w/ sc.ruz)",
-        "body": [
-          "“easily the most requested ID i’ve had since starting to rinse it a couple years ago… over the next 2 years there were more [versions].” OST single.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
-        ],
-        "links": [
-          {
-            "label": "instagram source",
-            "url": "https://www.instagram.com/p/DYXqMIVmu15/"
-          },
-          {
-            "label": "spotify",
-            "url": "https://open.spotify.com/album/0efHSSeL9EvkNEAYwLW00N"
-          }
-        ]
-      },
-      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAGQABAQADAQAAAAAAAAAAAAAAAAUBAgQD/8QAHxAAAgICAwEBAQAAAAAAAAAAAQIAAwQREiExYUFR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwD0wsRK61d1Bcjff5Ol60sXi6hh9ExWwetXU7BG5so7PZPe+z5EI+RiMlpFakoex8iUMnKrps4t7rcQTgwsmypwgIKk+GUMy96aeSAbP9ERFIzMzsWYkk+kxEQL/9k="
-    },
-    {
-      "showInArchive": true,
       "isSelectedWork": true,
       "showInWorks": false,
       "id": "ost-2026-05-29",
@@ -1888,13 +2465,17 @@
         "music",
         "radio",
         "release",
-        "vinyl"
+        "vinyl",
+        "single"
       ],
       "project": {
         "headline": "OST",
         "body": [
           "Debut album. Mixed by @nosajkrap, mastered by @joshuapleeter. Contributors include @lordstingray, @sc.ruz, @nick.am, @yoshitee_ and more. Early listening @dimension.70. Release set @thelotradio 2026-06-02. 12” translucent purple vinyl pre-order (Aug 2026). “a record which captures the spirit i feel living and working in new york.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Release history",
+          "TECHNOCHRONIC (feat. yoshitee_) — 2026-02-19. “the second or third time yoshi pulled up… his scratch flow reminded me of daft punk’s ‘technologic’.” Visuals @lordstingray.",
+          "GET W THIS — 2026-04-03. Lead single; OST album announced same day. 3,453 likes — biggest announcement post to date. Visualizer @lordstingray.",
+          "SPECTRUM (w/ sc.ruz) — 2026-05-15. “easily the most requested ID i’ve had since starting to rinse it a couple years ago… over the next 2 years there were more [versions].” OST single."
         ],
         "links": [
           {
@@ -1904,6 +2485,30 @@
           {
             "label": "spotify",
             "url": "https://open.spotify.com/album/0bW9pf2djC7kJKs0b2GWUi"
+          },
+          {
+            "label": "TECHNOCHRONIC (feat. yoshitee_) — instagram source",
+            "url": "https://www.instagram.com/p/DU9MlSJkfQv/"
+          },
+          {
+            "label": "TECHNOCHRONIC (feat. yoshitee_) — spotify",
+            "url": "https://open.spotify.com/album/3hayQmXiv1NyCk8ibHGqAb"
+          },
+          {
+            "label": "GET W THIS — instagram source",
+            "url": "https://www.instagram.com/p/DWrccYJFfvb/"
+          },
+          {
+            "label": "GET W THIS — spotify",
+            "url": "https://open.spotify.com/album/2ZpQqO3Oa0ZWuYKZZPqr8o"
+          },
+          {
+            "label": "SPECTRUM (w/ sc.ruz) — instagram source",
+            "url": "https://www.instagram.com/p/DYXqMIVmu15/"
+          },
+          {
+            "label": "SPECTRUM (w/ sc.ruz) — spotify",
+            "url": "https://open.spotify.com/album/0efHSSeL9EvkNEAYwLW00N"
           }
         ]
       },
@@ -1947,7 +2552,166 @@
         "assets/ost-release-party-4.jpg",
         "assets/ost-release-party-5.jpg",
         "assets/ost-release-party-6.jpg",
-        "assets/ost-release-party-7.jpg"
+        "assets/ost-release-party-7.jpg",
+        "assets/technochronic-cover-art.jpg",
+        "assets/get-w-this-cover-art.jpg",
+        "assets/spectrum-cover-art.jpg"
+      ],
+      "relatedEntries": [
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "technochronic-feat-yoshitee-2026-02-19",
+          "type": "releases",
+          "year": "2026",
+          "date": "2026-02-19",
+          "title": "TECHNOCHRONIC (feat. yoshitee_)",
+          "dek": "Single release.",
+          "description": "“the second or third time yoshi pulled up… his scratch flow reminded me of daft punk’s ‘technologic’.” Visuals @lordstingray.",
+          "image": "assets/technochronic-cover-art.jpg",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/p/DU9MlSJkfQv/"
+            },
+            {
+              "label": "spotify",
+              "url": "https://open.spotify.com/album/3hayQmXiv1NyCk8ibHGqAb"
+            }
+          ],
+          "tags": [
+            "apparel",
+            "music",
+            "release",
+            "single"
+          ],
+          "project": {
+            "headline": "TECHNOCHRONIC (feat. yoshitee_)",
+            "body": [
+              "“the second or third time yoshi pulled up… his scratch flow reminded me of daft punk’s ‘technologic’.” Visuals @lordstingray.",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/p/DU9MlSJkfQv/"
+              },
+              {
+                "label": "spotify",
+                "url": "https://open.spotify.com/album/3hayQmXiv1NyCk8ibHGqAb"
+              }
+            ]
+          },
+          "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQDAf/EAB8QAAIDAAICAwAAAAAAAAAAAAECAAMRITESQQRhcf/EABcBAQEBAQAAAAAAAAAAAAAAAAADAQT/xAAYEQEBAQEBAAAAAAAAAAAAAAAAAQIRMv/aAAwDAQACEQMRAD8Ax+PUqAMyhiR79TVvFlIKhtA7HU7W6Mi6M3oiEKgN5afqdEk4IbaSjkLyIlN16rYQQN/Ik7nImotZWCg8GU3WsqaM5iJufIhJJOnkxESQ/9k="
+        },
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "get-w-this-2026-04-03",
+          "type": "releases",
+          "year": "2026",
+          "date": "2026-04-03",
+          "title": "GET W THIS",
+          "dek": "Single release.",
+          "description": "Lead single; OST album announced same day. 3,453 likes — biggest announcement post to date. Visualizer @lordstingray.",
+          "image": "assets/get-w-this-cover-art.jpg",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/p/DWrccYJFfvb/"
+            },
+            {
+              "label": "spotify",
+              "url": "https://open.spotify.com/album/2ZpQqO3Oa0ZWuYKZZPqr8o"
+            }
+          ],
+          "tags": [
+            "album",
+            "music",
+            "release",
+            "single"
+          ],
+          "project": {
+            "headline": "GET W THIS",
+            "body": [
+              "Lead single; OST album announced same day. 3,453 likes — biggest announcement post to date. Visualizer @lordstingray.",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/p/DWrccYJFfvb/"
+              },
+              {
+                "label": "spotify",
+                "url": "https://open.spotify.com/album/2ZpQqO3Oa0ZWuYKZZPqr8o"
+              }
+            ]
+          }
+        },
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "spectrum-w-sc-ruz-2026-05-15",
+          "type": "releases",
+          "year": "2026",
+          "date": "2026-05-15",
+          "title": "SPECTRUM (w/ sc.ruz)",
+          "dek": "Single release.",
+          "description": "“easily the most requested ID i’ve had since starting to rinse it a couple years ago… over the next 2 years there were more [versions].” OST single.",
+          "image": "assets/spectrum-cover-art.jpg",
+          "links": [
+            {
+              "label": "open project",
+              "url": "#",
+              "action": "open-project"
+            },
+            {
+              "label": "instagram source",
+              "url": "https://www.instagram.com/p/DYXqMIVmu15/"
+            },
+            {
+              "label": "spotify",
+              "url": "https://open.spotify.com/album/0efHSSeL9EvkNEAYwLW00N"
+            }
+          ],
+          "tags": [
+            "music",
+            "release",
+            "single"
+          ],
+          "project": {
+            "headline": "SPECTRUM (w/ sc.ruz)",
+            "body": [
+              "“easily the most requested ID i’ve had since starting to rinse it a couple years ago… over the next 2 years there were more [versions].” OST single.",
+              "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+            ],
+            "links": [
+              {
+                "label": "instagram source",
+                "url": "https://www.instagram.com/p/DYXqMIVmu15/"
+              },
+              {
+                "label": "spotify",
+                "url": "https://open.spotify.com/album/0efHSSeL9EvkNEAYwLW00N"
+              }
+            ]
+          },
+          "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAGQABAQADAQAAAAAAAAAAAAAAAAUBAgQD/8QAHxAAAgICAwEBAQAAAAAAAAAAAQIAAwQREiExYUFR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwD0wsRK61d1Bcjff5Ol60sXi6hh9ExWwetXU7BG5so7PZPe+z5EI+RiMlpFakoex8iUMnKrps4t7rcQTgwsmypwgIKk+GUMy96aeSAbP9ERFIzMzsWYkk+kxEQL/9k="
+        }
       ]
     },
     {
@@ -3842,85 +4606,183 @@
       "id": "1cpPujuAgx4",
       "title": "wev OST album release @ The Lot Radio May 2026",
       "url": "https://www.youtube.com/watch?v=1cpPujuAgx4&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
-      "caption": "from the public YouTube playlist"
+      "caption": "from the public YouTube playlist",
+      "publishedDate": "2026-07-13",
+      "date": "2026-05",
+      "year": "2026",
+      "dateSource": {
+        "url": "https://www.youtube.com/watch?v=1cpPujuAgx4",
+        "basis": "performance date in video title"
+      }
     },
     {
       "id": "_NAxAdTfZGE",
       "title": "TIJOLO BUS @ WEV",
       "url": "https://www.youtube.com/watch?v=_NAxAdTfZGE",
-      "caption": ""
+      "caption": "",
+      "publishedDate": "2026-10-06",
+      "date": "2026-10-06",
+      "year": "2026",
+      "dateSource": {
+        "url": "https://www.youtube.com/watch?v=_NAxAdTfZGE",
+        "basis": "YouTube publication date"
+      }
     },
     {
       "id": "pzMV4IEmhk4",
       "title": "ENERGETIC HOUSE & UKG || NYC BRIDGE TAKEOVER || @worldwidewev || 4K",
       "url": "https://www.youtube.com/watch?v=pzMV4IEmhk4&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
-      "caption": "from the public YouTube playlist"
+      "caption": "from the public YouTube playlist",
+      "publishedDate": "2025-06-04",
+      "date": "2025-06-04",
+      "year": "2025",
+      "dateSource": {
+        "url": "https://www.youtube.com/watch?v=pzMV4IEmhk4",
+        "basis": "YouTube publication date"
+      }
     },
     {
       "id": "jxgpqFETDSY",
       "title": "wev (USA, New York) l SCR Guestmix l SCR",
       "url": "https://www.youtube.com/watch?v=jxgpqFETDSY&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
-      "caption": "from the public YouTube playlist"
+      "caption": "from the public YouTube playlist",
+      "publishedDate": "2025-07-10",
+      "date": "2025-07-10",
+      "year": "2025",
+      "dateSource": {
+        "url": "https://www.youtube.com/watch?v=jxgpqFETDSY",
+        "basis": "YouTube publication date"
+      }
     },
     {
       "id": "DZDFlSFrzDM",
       "title": "wev @TheLotRadio 04-17-2025",
       "url": "https://www.youtube.com/watch?v=DZDFlSFrzDM&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
-      "caption": "from the public YouTube playlist"
+      "caption": "from the public YouTube playlist",
+      "publishedDate": "2025-04-18",
+      "date": "2025-04-17",
+      "year": "2025",
+      "dateSource": {
+        "url": "https://www.youtube.com/watch?v=DZDFlSFrzDM",
+        "basis": "performance date in video title"
+      }
     },
     {
       "id": "UajrfXY1qvI",
       "title": "UNDER THE DISCO BALL 050 FT WEV",
       "url": "https://www.youtube.com/watch?v=UajrfXY1qvI&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
-      "caption": "from the public YouTube playlist"
+      "caption": "from the public YouTube playlist",
+      "publishedDate": "2025-08-25",
+      "date": "2025-08-25",
+      "year": "2025",
+      "dateSource": {
+        "url": "https://www.youtube.com/watch?v=UajrfXY1qvI",
+        "basis": "YouTube publication date"
+      }
     },
     {
       "id": "Yna9bhU6qJk",
       "title": "Third Floor Sounds Volume 5 | wev | Acid House, UK Garage, Dance Music",
       "url": "https://www.youtube.com/watch?v=Yna9bhU6qJk&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
-      "caption": "from the public YouTube playlist"
+      "caption": "from the public YouTube playlist",
+      "publishedDate": "2024-08-08",
+      "date": "2024-08-08",
+      "year": "2024",
+      "dateSource": {
+        "url": "https://www.youtube.com/watch?v=Yna9bhU6qJk",
+        "basis": "YouTube publication date"
+      }
     },
     {
       "id": "kvpCX2ET4fY",
       "title": "Swami Sound b2b wev House, UKG, Jungle, Trance, Techno DJ Set | Renegade NYC",
       "url": "https://www.youtube.com/watch?v=kvpCX2ET4fY&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
-      "caption": "from the public YouTube playlist"
+      "caption": "from the public YouTube playlist",
+      "publishedDate": "2024-02-13",
+      "date": "2024-02-13",
+      "year": "2024",
+      "dateSource": {
+        "url": "https://www.youtube.com/watch?v=kvpCX2ET4fY",
+        "basis": "YouTube publication date"
+      }
     },
     {
       "id": "_Mln2zZr8v0",
       "title": "wev @ TOHA Radio 03.07.2025",
       "url": "https://www.youtube.com/watch?v=_Mln2zZr8v0&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
-      "caption": "from the public YouTube playlist"
+      "caption": "from the public YouTube playlist",
+      "publishedDate": "2025-08-05",
+      "date": "2025-07-03",
+      "year": "2025",
+      "dateSource": {
+        "url": "https://www.youtube.com/watch?v=_Mln2zZr8v0",
+        "basis": "performance date in video title"
+      }
     },
     {
       "id": "NByfv4OUoPU",
       "title": "wev | Ice Cream Social by Sundae Sauuce",
       "url": "https://www.youtube.com/watch?v=NByfv4OUoPU&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
-      "caption": "from the public YouTube playlist"
+      "caption": "from the public YouTube playlist",
+      "publishedDate": "2022-12-07",
+      "date": "2022-12-07",
+      "year": "2022",
+      "dateSource": {
+        "url": "https://www.youtube.com/watch?v=NByfv4OUoPU",
+        "basis": "YouTube publication date"
+      }
     },
     {
       "id": "--GFLrIsehI",
       "title": "wev DJ set @ SPEEDSTAR Los Angeles 3.16.24 | House, UKG, Speed Garage, Jungle Mix 2024",
       "url": "https://www.youtube.com/watch?v=--GFLrIsehI&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
-      "caption": "from the public YouTube playlist"
+      "caption": "from the public YouTube playlist",
+      "publishedDate": "2024-04-25",
+      "date": "2024-03-16",
+      "year": "2024",
+      "dateSource": {
+        "url": "https://www.youtube.com/watch?v=--GFLrIsehI",
+        "basis": "performance date in video title"
+      }
     },
     {
       "id": "Dcf7quokJsY",
       "title": "groovy deep house vinyl mix by wev | Technica House, NYC [4K]",
       "url": "https://www.youtube.com/watch?v=Dcf7quokJsY&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
-      "caption": "from the public YouTube playlist"
+      "caption": "from the public YouTube playlist",
+      "publishedDate": "2024-04-29",
+      "date": "2024-04-29",
+      "year": "2024",
+      "dateSource": {
+        "url": "https://www.youtube.com/watch?v=Dcf7quokJsY",
+        "basis": "YouTube publication date"
+      }
     },
     {
       "id": "C_gN9Es9KPI",
       "title": "wev | Garage & Vocal House 2023 Mix @lucidradionyc",
       "url": "https://www.youtube.com/watch?v=C_gN9Es9KPI&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
-      "caption": "from the public YouTube playlist"
+      "caption": "from the public YouTube playlist",
+      "publishedDate": "2023-06-11",
+      "date": "2023-06-11",
+      "year": "2023",
+      "dateSource": {
+        "url": "https://www.youtube.com/watch?v=C_gN9Es9KPI",
+        "basis": "YouTube publication date"
+      }
     },
     {
       "id": "2H2A3zYsvmA",
       "title": "wev b2b Nick AM | Elsewhere Hall: Brooklyn, NY",
       "url": "https://www.youtube.com/watch?v=2H2A3zYsvmA&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
-      "caption": "from the public YouTube playlist"
+      "caption": "from the public YouTube playlist",
+      "publishedDate": "2024-09-09",
+      "date": "2024-09-09",
+      "year": "2024",
+      "dateSource": {
+        "url": "https://www.youtube.com/watch?v=2H2A3zYsvmA",
+        "basis": "YouTube publication date"
+      }
     }
   ],
   "dates": [
