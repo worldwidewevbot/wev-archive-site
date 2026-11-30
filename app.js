@@ -390,11 +390,11 @@ function renderProjectDetail(item) {
           <div>${escapeHtml(item.year)}</div>
         </div>
         <div class="project-copy-body">
-          <h2>${escapeHtml(item.project.headline)}</h2>
-          ${item.project.body.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("")}
+          <h2>${escapeHtml(item.project?.headline || item.title)}</h2>
+          ${(item.project?.body || []).map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("")}
           ${renderProjectBlocks(item)}
           <div class="link-row" aria-label="Links">
-            ${item.project.links.map((link) => `<a class="text-link" href="${escapeAttribute(link.url)}" target="_blank" rel="noreferrer">${escapeHtml(link.label)}</a>`).join("")}
+            ${(item.project?.links || []).map((link) => `<a class="text-link" href="${escapeAttribute(link.url)}" target="_blank" rel="noreferrer">${escapeHtml(link.label)}</a>`).join("")}
           </div>
         </div>
       </div>
@@ -416,9 +416,17 @@ function renderProjectGallery(item) {
   `;
 }
 
+function renderInstagramEmbed(block) {
+  const match = /^https:\/\/(?:www\.)?instagram\.com\/(?:p|reel|reels)\/([A-Za-z0-9_-]+)\/?(?:[?#].*)?$/.exec(block.url || "");
+  if (!match) return "";
+  const postUrl = `https://www.instagram.com/p/${match[1]}/`;
+  return `<figure class="instagram-figure"><iframe src="${postUrl}embed/" title="${escapeAttribute(block.caption || "Instagram campaign")}" loading="lazy" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe><figcaption><a class="text-link" href="${postUrl}" target="_blank" rel="noreferrer">View original on Instagram</a>${block.caption ? ` — ${escapeHtml(block.caption)}` : ""}</figcaption></figure>`;
+}
+
 function renderProjectMedia(item) {
   // If first block is a youtube embed, show it as the hero media
   const firstBlock = Array.isArray(item.blocks) && item.blocks[0];
+  if (firstBlock?.type === "instagram") return renderInstagramEmbed(firstBlock);
   if (firstBlock?.type === "youtube") {
     const thumbUrl = `https://img.youtube.com/vi/${escapeAttribute(firstBlock.id)}/hqdefault.jpg`;
     return `<div class="yt-embed yt-hero" style="background-image:url(${thumbUrl});background-size:cover;background-position:center"><iframe src="https://www.youtube.com/embed/${escapeAttribute(firstBlock.id)}" title="${escapeAttribute(item.title)}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`;
@@ -435,12 +443,13 @@ function renderProjectBlocks(item) {
   let blocks = item.blocks || [];
   if (!blocks.length) return "";
   // Skip first block if it's a youtube embed (already rendered as hero media)
-  if (blocks[0]?.type === "youtube") blocks = blocks.slice(1);
+  if (["youtube", "instagram"].includes(blocks[0]?.type)) blocks = blocks.slice(1);
   if (!blocks.length) return "";
   return `<div class="project-blocks">${blocks.map(renderProjectBlock).join("")}</div>`;
 }
 
 function renderProjectBlock(block) {
+  if (block.type === "instagram") return renderInstagramEmbed(block);
   if (block.type === "image") return `<figure><img src="${escapeAttribute(block.src || "")}" alt="" /><figcaption>${escapeHtml(block.caption || "")}</figcaption></figure>`;
   if (block.type === "video") return `<figure><video src="${escapeAttribute(block.src || "")}" controls playsinline preload="metadata"${block.poster ? ` poster="${escapeAttribute(block.poster)}"` : ""}></video><figcaption>${escapeHtml(block.caption || "")}</figcaption></figure>`;
   if (block.type === "youtube") return `<figure class="yt-figure"><div class="yt-embed"><iframe src="https://www.youtube.com/embed/${escapeAttribute(block.id || "")}" title="${escapeAttribute(block.caption || "video")}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>${block.caption ? `<figcaption>${escapeHtml(block.caption)}</figcaption>` : ""}</figure>`;
@@ -510,7 +519,7 @@ function bindProjectGallery(panel) {
   lightbox._keyHandler && document.removeEventListener("keydown", lightbox._keyHandler);
   lightbox._keyHandler = (e) => {
     if (lightbox.hidden) return;
-    if (e.key === "Escape") closeLightbox();
+    if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); closeLightbox(); }
     if (e.key === "ArrowLeft") showPhoto(current - 1);
     if (e.key === "ArrowRight") showPhoto(current + 1);
   };
@@ -719,7 +728,7 @@ function renderAdminBlockRows(item) {
   return blocks.map((block, index) => `
     <div class="admin-block-row" data-block-index="${index}">
       <select data-block-field="type">
-        ${["text", "quote", "link", "embed", "image", "video", "youtube"].map((type) => `<option ${block.type === type ? "selected" : ""}>${type}</option>`).join("")}
+        ${["text", "quote", "link", "embed", "image", "video", "youtube", "instagram"].map((type) => `<option ${block.type === type ? "selected" : ""}>${type}</option>`).join("")}
       </select>
       <input data-block-field="text" value="${escapeAttribute(block.text || block.caption || block.label || "")}" placeholder="text / caption / label" />
       <input data-block-field="url" value="${escapeAttribute(block.url || block.src || block.id || "")}" placeholder="${block.type === "youtube" ? "youtube video id" : "url or media path"}" />
@@ -874,6 +883,7 @@ function parseBlocksFromEdit(value) {
     const [typeRaw, contentRaw] = line.split("|");
     const type = (typeRaw || "text").trim().toLowerCase();
     const content = (contentRaw || "").trim();
+    if (type === "instagram") return { type, url: content };
     if (type === "link" || type === "embed") return { type, label: content, url: content };
     if (type === "quote") return { type, text: content };
     return { type: "text", text: content || line };

@@ -2007,12 +2007,12 @@
       "showInWorks": false,
       "id": "tokyo-debut-japan-run-2023-08-29-09-2023",
       "type": "live",
-      "year": "2023",
-      "date": "2023-08-29 → 09-2023",
-      "title": "Tokyo debut + Japan run",
-      "dek": "Live Moment.",
-      "description": "First Tokyo show; “in 2016 i was in japan taking photos for DJs, dreaming of being behind the decks | 7 years later i was booked at that same club to play my own songs.” @entershibuya, @music_bar_lion.",
-      "image": "assets/placeholder-flier.svg",
+      "year": "2024",
+      "date": "2024-06-07",
+      "title": "Japan tour 2024",
+      "dek": "World Wide Wev ’24 Tour — Japan.",
+      "description": "June 7–22, 2024: Tokyo and Fukuoka.",
+      "image": "assets/user-input-2026-11-30/tokyo-debut-japan-run-2023-08-29-09-2023.webp",
       "links": [
         {
           "label": "open project",
@@ -2030,10 +2030,10 @@
         "tokyo"
       ],
       "project": {
-        "headline": "Tokyo debut + Japan run",
+        "headline": "Japan tour 2024",
         "body": [
-          "First Tokyo show; “in 2016 i was in japan taking photos for DJs, dreaming of being behind the decks | 7 years later i was booked at that same club to play my own songs.” @entershibuya, @music_bar_lion.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "World Wide Wev ’24 Tour — Japan.",
+          "June 7: Bloody Angle, Tokyo. June 10: Kieth Flack, Fukuoka. June 11: Enter Shibuya, Tokyo. June 15: Studio Freedom, Tokyo. June 16: Bar Lion, Tokyo. June 22: White Space, Tokyo."
         ],
         "links": [
           {
@@ -2041,7 +2041,8 @@
             "url": "https://www.instagram.com/p/CwytU-FSNc7/"
           }
         ]
-      }
+      },
+      "thumbnail": "assets/user-input-2026-11-30/tokyo-debut-japan-run-2023-08-29-09-2023.webp"
     },
     {
       "showInArchive": true,
@@ -2054,7 +2055,7 @@
       "title": "Supporting Sammy Virji @ Elsewhere",
       "dek": "Live Moment.",
       "description": "“big one… been dreaming about playing my tunes here since i moved to brooklyn.” Recap (1,078 likes): “this night will be living rent free in my head forever.”",
-      "image": "assets/placeholder-flier.svg",
+      "image": "assets/user-input-2026-11-30/sammy-virji-ra.webp",
       "links": [
         {
           "label": "open project",
@@ -2064,6 +2065,10 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/p/C28T_HlOb3x/"
+        },
+        {
+          "label": "Resident Advisor event",
+          "url": "https://ra.co/events/1775257"
         }
       ],
       "tags": [
@@ -2072,16 +2077,20 @@
       "project": {
         "headline": "Supporting Sammy Virji @ Elsewhere",
         "body": [
-          "“big one… been dreaming about playing my tunes here since i moved to brooklyn.” Recap (1,078 likes): “this night will be living rent free in my head forever.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "“big one… been dreaming about playing my tunes here since i moved to brooklyn.” Recap (1,078 likes): “this night will be living rent free in my head forever.”"
         ],
         "links": [
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/p/C28T_HlOb3x/"
+          },
+          {
+            "label": "Resident Advisor event",
+            "url": "https://ra.co/events/1775257"
           }
         ]
-      }
+      },
+      "thumbnail": "assets/user-input-2026-11-30/sammy-virji-ra.webp"
     },
     {
       "showInArchive": true,
@@ -2094,7 +2103,7 @@
       "title": "First LA headline @ fountain.la",
       "dek": "Live Moment.",
       "description": "“first LA show was a movie.”",
-      "image": "assets/placeholder-flier.svg",
+      "image": "assets/user-input-2026-11-30/speedstar-la-ra.webp",
       "links": [
         {
           "label": "open project",
@@ -2104,6 +2113,14 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/reel/C5BbIbuO1ca/"
+        },
+        {
+          "label": "SPEED.STAR at Fountain LA — Resident Advisor",
+          "url": "https://ra.co/events/1869513"
+        },
+        {
+          "label": "watch the set",
+          "url": "https://www.youtube.com/watch?v=--GFLrIsehI"
         }
       ],
       "tags": [
@@ -2113,16 +2130,24 @@
       "project": {
         "headline": "First LA headline @ fountain.la",
         "body": [
-          "“first LA show was a movie.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "“first LA show was a movie.”"
         ],
         "links": [
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/reel/C5BbIbuO1ca/"
+          },
+          {
+            "label": "SPEED.STAR at Fountain LA — Resident Advisor",
+            "url": "https://ra.co/events/1869513"
+          },
+          {
+            "label": "watch the set",
+            "url": "https://www.youtube.com/watch?v=--GFLrIsehI"
           }
         ]
-      }
+      },
+      "thumbnail": "assets/user-input-2026-11-30/speedstar-la-ra.webp"
     },
     {
       "showInArchive": true,
@@ -2320,7 +2345,7 @@
       "title": "Worldwide summer tour",
       "dek": "Live Moment.",
       "description": "Taipei (toha.radio, rabbithole), Tokyo (circus_tokyo), Seoul (scr_radio), Fukuoka, SF, NYC, Denver (club vinyl), Chicago, Miami, Seattle (madame lous). Announced: https://www.instagram.com/p/DLYDnDRRxkD/ — recap: https://www.instagram.com/p/DO6bIFEkX3p/",
-      "image": "assets/placeholder-flier.svg",
+      "image": "assets/user-input-2026-11-30/worldwide-summer-tour-0.webp",
       "links": [
         {
           "label": "open project",
@@ -2346,8 +2371,7 @@
       "project": {
         "headline": "Worldwide summer tour",
         "body": [
-          "Taipei (toha.radio, rabbithole), Tokyo (circus_tokyo), Seoul (scr_radio), Fukuoka, SF, NYC, Denver (club vinyl), Chicago, Miami, Seattle (madame lous). Announced: https://www.instagram.com/p/DLYDnDRRxkD/ — recap: https://www.instagram.com/p/DO6bIFEkX3p/",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Taipei (toha.radio, rabbithole), Tokyo (circus_tokyo), Seoul (scr_radio), Fukuoka, SF, NYC, Denver (club vinyl), Chicago, Miami, Seattle (madame lous). Announced: https://www.instagram.com/p/DLYDnDRRxkD/ — recap: https://www.instagram.com/p/DO6bIFEkX3p/"
         ],
         "links": [
           {
@@ -2359,7 +2383,12 @@
             "url": "https://www.instagram.com/p/DO6bIFEkX3p/"
           }
         ]
-      }
+      },
+      "gallery": [
+        "assets/user-input-2026-11-30/worldwide-summer-tour-0.webp",
+        "assets/user-input-2026-11-30/worldwide-summer-tour-1.webp"
+      ],
+      "thumbnail": "assets/user-input-2026-11-30/worldwide-summer-tour-0.webp"
     },
     {
       "showInArchive": true,
@@ -2619,7 +2648,7 @@
       "title": "re-mesh reflector oversized tee (w/ @__phylo__)",
       "dek": "Good.",
       "description": "First merch collab.",
-      "image": "assets/placeholder-goods.svg",
+      "image": "assets/user-input-2026-11-30/phylo-wev-re-mesh-reflector-print-oversized-t-shirt-1.webp",
       "links": [
         {
           "label": "open project",
@@ -2629,6 +2658,10 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/p/CJ_2XQ8JV2m/"
+        },
+        {
+          "label": "PHYLO — re-mesh reflector tee",
+          "url": "https://phylo-label.com/products/phylo-wev-re-mesh-reflector-print-oversized-t-shirt"
         }
       ],
       "tags": [
@@ -2638,16 +2671,26 @@
       "project": {
         "headline": "re-mesh reflector oversized tee (w/ @__phylo__)",
         "body": [
-          "First merch collab.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "First merch collab."
         ],
         "links": [
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/p/CJ_2XQ8JV2m/"
+          },
+          {
+            "label": "PHYLO — re-mesh reflector tee",
+            "url": "https://phylo-label.com/products/phylo-wev-re-mesh-reflector-print-oversized-t-shirt"
           }
         ]
-      }
+      },
+      "gallery": [
+        "assets/user-input-2026-11-30/phylo-wev-re-mesh-reflector-print-oversized-t-shirt-0.webp",
+        "assets/user-input-2026-11-30/phylo-wev-re-mesh-reflector-print-oversized-t-shirt-1.webp",
+        "assets/user-input-2026-11-30/phylo-wev-re-mesh-reflector-print-oversized-t-shirt-2.webp",
+        "assets/user-input-2026-11-30/phylo-wev-re-mesh-reflector-print-oversized-t-shirt-3.webp"
+      ],
+      "thumbnail": "assets/user-input-2026-11-30/phylo-wev-re-mesh-reflector-print-oversized-t-shirt-1.webp"
     },
     {
       "showInArchive": true,
@@ -2660,7 +2703,7 @@
       "title": "First vinyl via @__phylo__",
       "dek": "Good.",
       "description": "“my music now lives on vinyl 🤯”.",
-      "image": "assets/placeholder-goods.svg",
+      "image": "assets/user-input-2026-11-30/phylo-compilation-vinyl-n-1-new-decade-0.webp",
       "links": [
         {
           "label": "open project",
@@ -2670,6 +2713,10 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/p/CLPt8HlJ1IL/"
+        },
+        {
+          "label": "PHYLO — New Decade compilation vinyl",
+          "url": "https://phylo-label.com/products/phylo-compilation-vinyl-n-1-new-decade"
         }
       ],
       "tags": [
@@ -2679,16 +2726,20 @@
       "project": {
         "headline": "First vinyl via @__phylo__",
         "body": [
-          "“my music now lives on vinyl 🤯”.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "“my music now lives on vinyl 🤯”."
         ],
         "links": [
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/p/CLPt8HlJ1IL/"
+          },
+          {
+            "label": "PHYLO — New Decade compilation vinyl",
+            "url": "https://phylo-label.com/products/phylo-compilation-vinyl-n-1-new-decade"
           }
         ]
-      }
+      },
+      "thumbnail": "assets/user-input-2026-11-30/phylo-compilation-vinyl-n-1-new-decade-0.webp"
     },
     {
       "showInArchive": true,
@@ -3072,7 +3123,7 @@
       "title": "ZOZO Villa SS22 fashion film",
       "dek": "Placement.",
       "description": "Music by wev + @nick.am, produced by @backcoltd.",
-      "image": "assets/placeholder-license.svg",
+      "image": "assets/user-input-2026-11-30/zozo-poster.webp",
       "links": [
         {
           "label": "open project",
@@ -3082,6 +3133,10 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/reel/CdMK32jvJ0G/"
+        },
+        {
+          "label": "original campaign",
+          "url": "https://www.instagram.com/p/CdMK32jvJ0G/"
         }
       ],
       "tags": [
@@ -3098,9 +3153,21 @@
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/reel/CdMK32jvJ0G/"
+          },
+          {
+            "label": "original campaign",
+            "url": "https://www.instagram.com/p/CdMK32jvJ0G/"
           }
         ]
-      }
+      },
+      "blocks": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/p/CdMK32jvJ0G/",
+          "caption": "ZOZOVILLA SS22 — produced by BACK Co., Ltd. / Naruki PHYLO; music by wev and Nick AM."
+        }
+      ],
+      "thumbnail": "assets/user-input-2026-11-30/zozo-poster.webp"
     },
     {
       "showInArchive": true,
@@ -3113,7 +3180,7 @@
       "title": "Highsnobiety x adidas — ‘hot’",
       "dek": "Placement.",
       "description": "Visual by @lordstingray.",
-      "image": "assets/placeholder-license.svg",
+      "image": "assets/user-input-2026-11-30/highsnobiety-poster.webp",
       "links": [
         {
           "label": "open project",
@@ -3123,6 +3190,10 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/reel/CjGfg4MsdYd/"
+        },
+        {
+          "label": "original campaign",
+          "url": "https://www.instagram.com/p/CjGfg4MsdYd/"
         }
       ],
       "tags": [
@@ -3133,16 +3204,27 @@
       "project": {
         "headline": "Highsnobiety x adidas — ‘hot’",
         "body": [
-          "Visual by @lordstingray.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Visual by @lordstingray."
         ],
         "links": [
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/reel/CjGfg4MsdYd/"
+          },
+          {
+            "label": "original campaign",
+            "url": "https://www.instagram.com/p/CjGfg4MsdYd/"
           }
         ]
-      }
+      },
+      "blocks": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/p/CjGfg4MsdYd/",
+          "caption": "“hot” for Highsnobiety × adidas — visual by Lord Stingray."
+        }
+      ],
+      "thumbnail": "assets/user-input-2026-11-30/highsnobiety-poster.webp"
     },
     {
       "showInArchive": true,
@@ -3165,6 +3247,14 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/reel/CtaDUtFNBXh/"
+        },
+        {
+          "label": "original BBC ICECREAM × G-SHOCK campaign",
+          "url": "https://www.instagram.com/p/CtaDUtFNBXh/"
+        },
+        {
+          "label": "Billionaire Boys Club × G-SHOCK launch",
+          "url": "https://www.bbcicecream.com/blogs/news/bbc-g-shock-launch"
         }
       ],
       "tags": [
@@ -3186,6 +3276,14 @@
           {
             "label": "campaign coverage",
             "url": "https://www.highsnobiety.com/p/bbc-icecream-g-shock"
+          },
+          {
+            "label": "original BBC ICECREAM × G-SHOCK campaign",
+            "url": "https://www.instagram.com/p/CtaDUtFNBXh/"
+          },
+          {
+            "label": "Billionaire Boys Club × G-SHOCK launch",
+            "url": "https://www.bbcicecream.com/blogs/news/bbc-g-shock-launch"
           }
         ]
       },
@@ -3276,7 +3374,7 @@
       "title": "Forbes feature",
       "dek": "Placement.",
       "description": "w/ @swamisound for @renegade.nyc — b2b off the back of a box truck.",
-      "image": "assets/placeholder-license.svg",
+      "image": "assets/user-input-2026-11-30/forbes-feature.webp",
       "links": [
         {
           "label": "open project",
@@ -3310,7 +3408,8 @@
             "url": "https://www.forbes.com/sites/lisakocay/2024/12/19/how-streets-raves-culture-and-community-define-powerhouse-party-brand-renegade/"
           }
         ]
-      }
+      },
+      "thumbnail": "assets/user-input-2026-11-30/forbes-feature.webp"
     },
     {
       "showInArchive": true,
@@ -3368,16 +3467,20 @@
       "id": "start-something-for-marc-jacobs-2024-10-09-highlight",
       "type": "placements",
       "year": "2024",
-      "date": "2024-10-09 (highlight)",
+      "date": "2024-08-08",
       "title": "‘start something’ for Marc Jacobs",
       "dek": "Placement.",
       "description": "Placement listed in the “placements” highlight; visual by @lordstingray. Confirms the Marc Jacobs brand relationship beyond the 2024-08-09 grid tag.",
-      "image": "assets/placeholder-license.svg",
+      "image": "assets/user-input-2026-11-30/marc-jacobs-poster.webp",
       "links": [
         {
           "label": "open project",
           "url": "#",
           "action": "open-project"
+        },
+        {
+          "label": "original campaign",
+          "url": "https://www.instagram.com/p/C-awU-Wuer3/"
         }
       ],
       "tags": [
@@ -3388,11 +3491,23 @@
       "project": {
         "headline": "‘start something’ for Marc Jacobs",
         "body": [
-          "Placement listed in the “placements” highlight; visual by @lordstingray. Confirms the Marc Jacobs brand relationship beyond the 2024-08-09 grid tag.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Placement listed in the “placements” highlight; visual by @lordstingray. Confirms the Marc Jacobs brand relationship beyond the 2024-08-09 grid tag."
         ],
-        "links": []
-      }
+        "links": [
+          {
+            "label": "original campaign",
+            "url": "https://www.instagram.com/p/C-awU-Wuer3/"
+          }
+        ]
+      },
+      "blocks": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/p/C-awU-Wuer3/",
+          "caption": "“start something” for Marc Jacobs Fall 2024 — visual by Lord Stingray."
+        }
+      ],
+      "thumbnail": "assets/user-input-2026-11-30/marc-jacobs-poster.webp"
     },
     {
       "showInArchive": true,
@@ -3405,12 +3520,16 @@
       "title": "‘hash joint’ (w/ birocratic) for GU Japan",
       "dek": "Placement.",
       "description": "Placement listed in the “placements” highlight; cc @backcoltd. (GU = Uniqlo’s sister brand.)",
-      "image": "assets/placeholder-license.svg",
+      "image": "assets/user-input-2026-11-30/gu-japan-poster.webp",
       "links": [
         {
           "label": "open project",
           "url": "#",
           "action": "open-project"
+        },
+        {
+          "label": "original placements highlight",
+          "url": "https://www.instagram.com/stories/highlights/18007011839467552/"
         }
       ],
       "tags": [
@@ -3422,11 +3541,23 @@
       "project": {
         "headline": "‘hash joint’ (w/ birocratic) for GU Japan",
         "body": [
-          "Placement listed in the “placements” highlight; cc @backcoltd. (GU = Uniqlo’s sister brand.)",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "“hash joint” with birocratic for GU Japan. Campaign animation shared in wev’s placements highlight; BACK Co., Ltd."
         ],
-        "links": []
-      }
+        "links": [
+          {
+            "label": "original placements highlight",
+            "url": "https://www.instagram.com/stories/highlights/18007011839467552/"
+          }
+        ]
+      },
+      "thumbnail": "assets/user-input-2026-11-30/gu-japan-poster.webp",
+      "media": [
+        {
+          "kind": "video",
+          "src": "assets/user-input-2026-11-30/gu-japan-hash-joint.webm",
+          "poster": "assets/user-input-2026-11-30/gu-japan-poster.webp"
+        }
+      ]
     },
     {
       "showInArchive": true,
@@ -3434,17 +3565,21 @@
       "showInWorks": true,
       "id": "hero-for-heavn-2024-10-09-highlight",
       "type": "placements",
-      "year": "2024",
-      "date": "2024-10-09 (highlight)",
+      "year": "2022",
+      "date": "2022-07-05",
       "title": "‘hero’ for heavn",
       "dek": "Placement.",
-      "description": "Placement listed in the “placements” highlight; visual by @lordstingray.",
+      "description": "Heaven by Marc Jacobs’ first online archive sale. Animation by Lord Stingray; music by perfectchao and wev.",
       "image": "assets/user-input-2026-11-29/hero-for-heavn-2024-10-09-highlight-poster-036cf7e318.webp",
       "links": [
         {
           "label": "open project",
           "url": "#",
           "action": "open-project"
+        },
+        {
+          "label": "original Heaven campaign",
+          "url": "https://www.instagram.com/p/Cfo16FEJJch/"
         }
       ],
       "tags": [
@@ -3454,12 +3589,17 @@
       "project": {
         "headline": "‘hero’ for heavn",
         "body": [
-          "Placement listed in the “placements” highlight; visual by @lordstingray."
+          "Heaven by Marc Jacobs’ first online archive sale. Animation by Lord Stingray; music by perfectchao and wev.",
+          "Campaign posted July 5, 2022, for the July 7 online archive sale."
         ],
         "links": [
           {
             "label": "campaign coverage",
             "url": "https://culted.com/fashion/heaven-marc-jacobs-gen-z-fashion-mia-khalifa-lil-uzi-vert-grunge-y2k-paris-hilton"
+          },
+          {
+            "label": "original Heaven campaign",
+            "url": "https://www.instagram.com/p/Cfo16FEJJch/"
           }
         ]
       },
@@ -3483,7 +3623,7 @@
       "title": "Paralympics x Toyota animation sync",
       "dek": "Placement.",
       "description": "‘shigoto werk’ featured in @biibocc animation for @paralympics w/ @toyota_jp. 1,246 likes.",
-      "image": "assets/placeholder-license.svg",
+      "image": "assets/user-input-2026-11-30/toyota-paralympics-poster.webp",
       "links": [
         {
           "label": "open project",
@@ -3505,8 +3645,7 @@
       "project": {
         "headline": "Paralympics x Toyota animation sync",
         "body": [
-          "‘shigoto werk’ featured in @biibocc animation for @paralympics w/ @toyota_jp. 1,246 likes.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "‘shigoto werk’ featured in @biibocc animation for @paralympics w/ @toyota_jp. 1,246 likes."
         ],
         "links": [
           {
@@ -3514,7 +3653,15 @@
             "url": "https://www.instagram.com/p/DHuKDbtSOU0/"
           }
         ]
-      }
+      },
+      "thumbnail": "assets/user-input-2026-11-30/toyota-paralympics-poster.webp",
+      "media": [
+        {
+          "kind": "video",
+          "src": "assets/user-input-2026-11-30/paralympics-x-toyota-animation-sync-2025-03-27.mp4",
+          "poster": "assets/user-input-2026-11-30/toyota-paralympics-poster.webp"
+        }
+      ]
     },
     {
       "showInArchive": true,
@@ -3527,7 +3674,7 @@
       "title": "Rocket League — wev flag in-game",
       "dek": "Placement.",
       "description": "“you can now fly the wev flag in @rocketleague 🤯… ‘shigoto werk’ also featured in game.” 578 likes.",
-      "image": "assets/placeholder-license.svg",
+      "image": "assets/user-input-2026-11-30/rocket-league-flag.webp",
       "links": [
         {
           "label": "open project",
@@ -3555,8 +3702,7 @@
       "project": {
         "headline": "Rocket League — wev flag in-game",
         "body": [
-          "“you can now fly the wev flag in @rocketleague 🤯… ‘shigoto werk’ also featured in game.” 578 likes.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "“you can now fly the wev flag in @rocketleague 🤯… ‘shigoto werk’ also featured in game.” 578 likes."
         ],
         "links": [
           {
@@ -3572,7 +3718,15 @@
             "url": "https://soundcloud.com/worldwidewev/shigoto-werk"
           }
         ]
-      }
+      },
+      "blocks": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/p/DVy-A5FFcid/",
+          "caption": "The wev flag in Rocket League — March 12, 2026."
+        }
+      ],
+      "thumbnail": "assets/user-input-2026-11-30/rocket-league-flag.webp"
     },
     {
       "showInArchive": true,
@@ -3623,11 +3777,11 @@
       "showInWorks": false,
       "id": "selected-fliers",
       "type": "fliers",
-      "year": "2025-2026",
+      "year": "2024–2026",
       "title": "Selected Show Fliers",
       "dek": "A rotating wall of event graphics, posters, and one-offs.",
-      "description": "The archive keeps the page quiet and lets the images carry the color. Each entry can include venue, city, collaborator credits, and ticket or recap links.",
-      "image": "assets/user-input-2026-11-29/feel-everything-immersive-release-show-2024-05-09.webp",
+      "description": "Tour posters, show flyers, and event graphics.",
+      "image": "assets/user-input-2026-11-30/tokyo-debut-japan-run-2023-08-29-09-2023.webp",
       "links": [
         {
           "label": "view set",
@@ -3639,12 +3793,23 @@
         "live"
       ],
       "project": {
-        "body": []
+        "headline": "Selected Show Fliers",
+        "body": [
+          "Tour posters, show flyers, and event graphics."
+        ],
+        "links": []
       },
       "gallery": [
+        "assets/user-input-2026-11-30/tokyo-debut-japan-run-2023-08-29-09-2023.webp",
+        "assets/user-input-2026-11-30/sammy-virji-ra.webp",
+        "assets/user-input-2026-11-30/speedstar-la-ra.webp",
+        "assets/user-input-2026-11-30/worldwide-summer-tour-0.webp",
         "assets/user-input-2026-11-29/feel-everything-immersive-release-show-2024-05-09.webp",
-        "assets/user-input-2026-11-29/animenyc-official-afterparty-headliner-2026-08-20.webp"
-      ]
+        "assets/user-input-2026-11-29/animenyc-official-afterparty-headliner-2026-08-20.webp",
+        "assets/ost-release-party-8.jpg",
+        "assets/ost-listening-party-6.jpg"
+      ],
+      "thumbnail": "assets/user-input-2026-11-30/tokyo-debut-japan-run-2023-08-29-09-2023.webp"
     },
     {
       "showInArchive": true,

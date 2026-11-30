@@ -2065,3 +2065,8 @@ body.lightbox-open { overflow: hidden; }
 .project-panorama { max-width: calc(100vw - 4px); }
 /* Component display rules must not override native UI visibility. */
 [hidden] { display: none !important; }
+
+.instagram-figure { margin: 0 auto; width: min(100%, 540px); background: white; color: #111; }
+.instagram-figure iframe { display: block; width: 100%; height: 720px; max-height: 85vh; border: 0; }
+.instagram-figure figcaption { padding: 10px 12px; font-size: 13px; }
+.instagram-figure a { color: inherit; }
