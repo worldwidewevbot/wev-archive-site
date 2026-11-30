@@ -348,7 +348,7 @@ h1 {
 /* Grid view */
 .archive-list.grid-mode {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 2px;
 }
 
@@ -2070,3 +2070,8 @@ body.lightbox-open { overflow: hidden; }
 .instagram-figure iframe { display: block; width: 100%; height: 720px; max-height: 85vh; border: 0; }
 .instagram-figure figcaption { padding: 10px 12px; font-size: 13px; }
 .instagram-figure a { color: inherit; }
+
+/* Denser archive grid; keep touch-friendly two-column cards on phones. */
+@media (min-width: 561px) and (max-width: 1000px) {
+  .archive-list.grid-mode { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

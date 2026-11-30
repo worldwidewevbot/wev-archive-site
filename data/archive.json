@@ -50,8 +50,7 @@
       "project": {
         "headline": "watchyaback!",
         "body": [
-          "Collab + visual with @lordstingray for @ronindivision 10th anniversary. Teaser did 1,432 likes.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Collab + visual with @lordstingray for @ronindivision 10th anniversary. Teaser did 1,432 likes."
         ],
         "links": [
           {
@@ -73,7 +72,7 @@
       "type": "releases",
       "year": "2024",
       "date": "2024-04-05",
-      "title": "feel everything EP (w/ nick.am)",
+      "title": "feel everything — wev & Nick AM",
       "dek": "Ep release.",
       "description": "3+ years in the making. Cover art @bubbltek, world-building @lordstingray. EP lore series on IG (PlayStation production, ‘circles’ origin story). 12” vinyl announced 2024-04-22, stocked at @humanheadnyc.",
       "image": "https://i.scdn.co/image/ab67616d0000b273c200017312cad8d5a5b8cde4",
@@ -101,7 +100,7 @@
         "single"
       ],
       "project": {
-        "headline": "feel everything EP (w/ nick.am)",
+        "headline": "feel everything — wev & Nick AM",
         "body": [
           "3+ years in the making. Cover art @bubbltek, world-building @lordstingray. EP lore series on IG (PlayStation production, ‘circles’ origin story). 12” vinyl announced 2024-04-22, stocked at @humanheadnyc.",
           "Release history",
@@ -237,7 +236,8 @@
           }
         }
       ],
-      "gallery": []
+      "gallery": [],
+      "sourceTitle": "feel everything EP (w/ nick.am)"
     },
     {
       "showInArchive": true,
@@ -843,10 +843,10 @@
       "type": "live",
       "year": "2024",
       "date": "2024-05-30",
-      "title": "Williamsburg Bridge secret rave",
+      "title": "Renegade NYC — Williamsburg Bridge",
       "dek": "Live Moment.",
       "description": "Guest set; full set on YouTube. “DJ set of the year, on the williamsburg bridge. i love my city.”",
-      "image": "https://img.youtube.com/vi/pzMV4IEmhk4/hqdefault.jpg",
+      "image": "assets/video-thumbnails/pzMV4IEmhk4.webp",
       "links": [
         {
           "label": "open project",
@@ -856,13 +856,17 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/reel/DKhanrjsWnv/"
+        },
+        {
+          "label": "watch the set",
+          "url": "https://www.youtube.com/watch?v=pzMV4IEmhk4"
         }
       ],
       "tags": [
         "live moment"
       ],
       "project": {
-        "headline": "Williamsburg Bridge secret rave",
+        "headline": "Renegade NYC — Williamsburg Bridge",
         "body": [
           "Guest set; full set on YouTube. “DJ set of the year, on the williamsburg bridge. i love my city.”"
         ],
@@ -870,6 +874,10 @@
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/reel/DKhanrjsWnv/"
+          },
+          {
+            "label": "watch the set",
+            "url": "https://www.youtube.com/watch?v=pzMV4IEmhk4"
           }
         ]
       },
@@ -878,7 +886,8 @@
           "type": "youtube",
           "id": "pzMV4IEmhk4"
         }
-      ]
+      ],
+      "thumbnail": "assets/video-thumbnails/pzMV4IEmhk4.webp"
     }
   ],
   "items": [
@@ -959,8 +968,7 @@
       "project": {
         "headline": "poly",
         "body": [
-          "“first single and title track of my album… poly reflects the many people, places, and things that have influenced me over the last 3 years.” Announced 2020-03-04, out 2020-03-11.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "“first single and title track of my album… poly reflects the many people, places, and things that have influenced me over the last 3 years.” Announced 2020-03-04, out 2020-03-11."
         ],
         "links": [
           {
@@ -1009,8 +1017,7 @@
       "project": {
         "headline": "OUT OF MY MIND (feat. birocratic + revvtheband)",
         "body": [
-          "“been waiting a long time to share it w yall, its a song i made w some of my closest friends.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "“been waiting a long time to share it w yall, its a song i made w some of my closest friends.”"
         ],
         "links": [
           {
@@ -1032,7 +1039,7 @@
       "type": "releases",
       "year": "2021",
       "date": "2021-03-10",
-      "title": "technobody (w/ djhoodboi)",
+      "title": "technobody — wev & Hoodboi",
       "dek": "Single release.",
       "description": "Premiere stream night before; IG filter made for the release. Visuals: @lordstingray. “so pumped for this song to finally be in the world.”",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/91/2e/32/912e3274-d760-a894-fa01-3fcf027eccb1/625612857639.png/1000x1000bb.jpg",
@@ -1057,10 +1064,9 @@
         "single"
       ],
       "project": {
-        "headline": "technobody (w/ djhoodboi)",
+        "headline": "technobody — wev & Hoodboi",
         "body": [
-          "Premiere stream night before; IG filter made for the release. Visuals: @lordstingray. “so pumped for this song to finally be in the world.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Premiere stream night before; IG filter made for the release. Visuals: @lordstingray. “so pumped for this song to finally be in the world.”"
         ],
         "links": [
           {
@@ -1072,7 +1078,8 @@
             "url": "https://music.apple.com/us/album/technobody/1603489396?i=1603489397"
           }
         ]
-      }
+      },
+      "sourceTitle": "technobody (w/ djhoodboi)"
     },
     {
       "showInArchive": true,
@@ -1111,8 +1118,7 @@
       "project": {
         "headline": "technobody remix pack",
         "body": [
-          "Remixers: John Tejada, Kenta Cats, Kazuma Takahashi, littledeadgirl, kaizoslumber.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Remixers: John Tejada, Kenta Cats, Kazuma Takahashi, littledeadgirl, kaizoslumber."
         ],
         "links": [
           {
@@ -1248,7 +1254,7 @@
       "type": "releases",
       "year": "2022",
       "date": "2022-05-20",
-      "title": "tek it (wev remix) for cafune",
+      "title": "Cafuné — Tek It (wev remix)",
       "dek": "Remix release.",
       "description": "“@wearecafune tek it remix out now 🌐💫”.",
       "image": "https://i.scdn.co/image/ab67616d0000b2733bc3729b4296779fb7966df8",
@@ -1274,10 +1280,9 @@
         "remix"
       ],
       "project": {
-        "headline": "tek it (wev remix) for cafune",
+        "headline": "Cafuné — Tek It (wev remix)",
         "body": [
-          "“@wearecafune tek it remix out now 🌐💫”.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "“@wearecafune tek it remix out now 🌐💫”."
         ],
         "links": [
           {
@@ -1289,7 +1294,8 @@
             "url": "https://open.spotify.com/album/7L4YbGMRpxPpz3Pck79BIa"
           }
         ]
-      }
+      },
+      "sourceTitle": "tek it (wev remix) for cafune"
     },
     {
       "showInArchive": true,
@@ -1623,8 +1629,7 @@
       "project": {
         "headline": "watchyaback!",
         "body": [
-          "Collab + visual with @lordstingray for @ronindivision 10th anniversary. Teaser did 1,432 likes.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Collab + visual with @lordstingray for @ronindivision 10th anniversary. Teaser did 1,432 likes."
         ],
         "links": [
           {
@@ -1673,8 +1678,7 @@
       "project": {
         "headline": "higher",
         "body": [
-          "“higher 💥💫🌐 out now everywhere”, visuals by @ch4ch__. “been rinsing it in my sets for quite a while.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "“higher 💥💫🌐 out now everywhere”, visuals by @ch4ch__. “been rinsing it in my sets for quite a while.”"
         ],
         "links": [
           {
@@ -1696,7 +1700,7 @@
       "type": "releases",
       "year": "2024",
       "date": "2024-04-05",
-      "title": "feel everything EP (w/ nick.am)",
+      "title": "feel everything — wev & Nick AM",
       "dek": "Ep release.",
       "description": "3+ years in the making. Cover art @bubbltek, world-building @lordstingray. EP lore series on IG (PlayStation production, ‘circles’ origin story). 12” vinyl announced 2024-04-22, stocked at @humanheadnyc.",
       "image": "https://i.scdn.co/image/ab67616d0000b273c200017312cad8d5a5b8cde4",
@@ -1724,7 +1728,7 @@
         "single"
       ],
       "project": {
-        "headline": "feel everything EP (w/ nick.am)",
+        "headline": "feel everything — wev & Nick AM",
         "body": [
           "3+ years in the making. Cover art @bubbltek, world-building @lordstingray. EP lore series on IG (PlayStation production, ‘circles’ origin story). 12” vinyl announced 2024-04-22, stocked at @humanheadnyc.",
           "Release history",
@@ -1860,7 +1864,8 @@
           }
         }
       ],
-      "gallery": []
+      "gallery": [],
+      "sourceTitle": "feel everything EP (w/ nick.am)"
     },
     {
       "showInArchive": true,
@@ -1899,8 +1904,7 @@
       "project": {
         "headline": "feel everything (remixes)",
         "body": [
-          "Remixers incl. Discord remix-contest winner.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Remixers incl. Discord remix-contest winner."
         ],
         "links": [
           {
@@ -1922,7 +1926,7 @@
       "type": "releases",
       "year": "2024",
       "date": "2024-09-18",
-      "title": "mazeworld (wev remix) for nextdimensional",
+      "title": "nextdimensional — mazeworld (wev remix)",
       "dek": "Remix release.",
       "description": "“my remix for @nextdimensional mazeworld 🌐💫”.",
       "image": "https://i.scdn.co/image/ab67616d0000b27356a4c5ab97dddf7965e73dd7",
@@ -1947,10 +1951,9 @@
         "remix"
       ],
       "project": {
-        "headline": "mazeworld (wev remix) for nextdimensional",
+        "headline": "nextdimensional — mazeworld (wev remix)",
         "body": [
-          "“my remix for @nextdimensional mazeworld 🌐💫”.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "“my remix for @nextdimensional mazeworld 🌐💫”."
         ],
         "links": [
           {
@@ -1962,7 +1965,8 @@
             "url": "https://open.spotify.com/album/7ktbEr9DdTZfVlkQTBB7YA"
           }
         ]
-      }
+      },
+      "sourceTitle": "mazeworld (wev remix) for nextdimensional"
     },
     {
       "showInArchive": true,
@@ -2001,8 +2005,7 @@
       "project": {
         "headline": "timesup! (w/ carbike000)",
         "body": [
-          "“New single timesup! Out everywhere with @worldwidewev.” Lore post: vocal scratch recorded from hotel-room demos on Japan tour.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "“New single timesup! Out everywhere with @worldwidewev.” Lore post: vocal scratch recorded from hotel-room demos on Japan tour."
         ],
         "links": [
           {
@@ -2024,7 +2027,7 @@
       "type": "releases",
       "year": "2025",
       "date": "2025-03-07",
-      "title": "savestate (wev’s metro acid mix) for boy.2ooo",
+      "title": "boy.2ooo — savestate (wev’s metro acid mix)",
       "dek": "Remix release.",
       "description": "“have been rinsing this heavy in my sets lately.” How-i-made-it reel exists.",
       "image": "assets/savestate-wevs-metro-acid-mix-cover.jpg",
@@ -2049,10 +2052,9 @@
         "remix"
       ],
       "project": {
-        "headline": "savestate (wev’s metro acid mix) for boy.2ooo",
+        "headline": "boy.2ooo — savestate (wev’s metro acid mix)",
         "body": [
-          "“have been rinsing this heavy in my sets lately.” How-i-made-it reel exists.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "“have been rinsing this heavy in my sets lately.” How-i-made-it reel exists."
         ],
         "links": [
           {
@@ -2065,7 +2067,8 @@
           }
         ]
       },
-      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAAMAAAAAAAAAAAAAAAAAAAEDBP/EAB0QAAIDAAIDAAAAAAAAAAAAAAABAgMREhMhMWH/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A3XW9MU+LlrzwWJ6kw/pRXKUbXDjkF6k3ugaAQmABGLQAG4AAP//Z"
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAAMAAAAAAAAAAAAAAAAAAAEDBP/EAB0QAAIDAAIDAAAAAAAAAAAAAAABAgMREhMhMWH/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A3XW9MU+LlrzwWJ6kw/pRXKUbXDjkF6k3ugaAQmABGLQAG4AAP//Z",
+      "sourceTitle": "savestate (wev’s metro acid mix) for boy.2ooo"
     },
     {
       "showInArchive": true,
@@ -2389,7 +2392,7 @@
       "type": "releases",
       "year": "2026",
       "date": "2026-02-04",
-      "title": "remix for fifi zhang x",
+      "title": "FiFi Zhang — Run Away, My Lover (wev remix)",
       "dek": "Remix release.",
       "description": "wev's remix of 'Run Away, My Lover' for FiFi Zhang, featured on the FLEETING HEARTS: REBIRTH compilation (2026).",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/f5/4e/4df54e13-de59-34ae-ba65-9c0404c9a6f1/5063904813935_cover.jpg/1000x1000bb.jpg",
@@ -2415,7 +2418,7 @@
         "remix"
       ],
       "project": {
-        "headline": "remix for fifi zhang x",
+        "headline": "FiFi Zhang — Run Away, My Lover (wev remix)",
         "body": [
           "wev's remix of 'Run Away, My Lover' for FiFi Zhang, featured on the FLEETING HEARTS: REBIRTH compilation (2026).",
           "“new remix for @fifizhangx icymi”."
@@ -2430,7 +2433,8 @@
             "url": "https://music.apple.com/us/album/run-away-my-lover-wev-remix/1874910664?i=1874910767"
           }
         ]
-      }
+      },
+      "sourceTitle": "remix for fifi zhang x"
     },
     {
       "showInArchive": true,
@@ -2749,8 +2753,7 @@
       "project": {
         "headline": "shiki no uta (wev edit)",
         "body": [
-          "Samurai Champloo ending-theme edit, teased on reels for ~2 years (“sorry it took 2 years lol”). Released on Bandcamp Friday; announcement reel did 885 likes / 64 comments. Discography now 33 releases.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Samurai Champloo ending-theme edit, teased on reels for ~2 years (“sorry it took 2 years lol”). Released on Bandcamp Friday; announcement reel did 885 likes / 64 comments. Discography now 33 releases."
         ],
         "links": [
           {
@@ -2816,7 +2819,7 @@
       "type": "live",
       "year": "2024",
       "date": "2024-02-01",
-      "title": "Supporting Sammy Virji @ Elsewhere",
+      "title": "Sammy Virji — Elsewhere",
       "dek": "Live Moment.",
       "description": "“big one… been dreaming about playing my tunes here since i moved to brooklyn.” Recap (1,078 likes): “this night will be living rent free in my head forever.”",
       "image": "assets/user-input-2026-11-30/sammy-virji-ra.webp",
@@ -2839,7 +2842,7 @@
         "live moment"
       ],
       "project": {
-        "headline": "Supporting Sammy Virji @ Elsewhere",
+        "headline": "Sammy Virji — Elsewhere",
         "body": [
           "“big one… been dreaming about playing my tunes here since i moved to brooklyn.” Recap (1,078 likes): “this night will be living rent free in my head forever.”"
         ],
@@ -2854,7 +2857,8 @@
           }
         ]
       },
-      "thumbnail": "assets/user-input-2026-11-30/sammy-virji-ra.webp"
+      "thumbnail": "assets/user-input-2026-11-30/sammy-virji-ra.webp",
+      "sourceTitle": "Supporting Sammy Virji @ Elsewhere"
     },
     {
       "showInArchive": true,
@@ -2864,10 +2868,10 @@
       "type": "live",
       "year": "2024",
       "date": "2024-03-16",
-      "title": "First LA headline @ fountain.la",
+      "title": "SPEED.STAR — Fountain LA",
       "dek": "Live Moment.",
       "description": "“first LA show was a movie.”",
-      "image": "assets/user-input-2026-11-30/speedstar-la-ra.webp",
+      "image": "assets/video-thumbnails/--GFLrIsehI.webp",
       "links": [
         {
           "label": "open project",
@@ -2892,7 +2896,7 @@
         "live moment"
       ],
       "project": {
-        "headline": "First LA headline @ fountain.la",
+        "headline": "SPEED.STAR — Fountain LA",
         "body": [
           "“first LA show was a movie.”"
         ],
@@ -2911,7 +2915,14 @@
           }
         ]
       },
-      "thumbnail": "assets/user-input-2026-11-30/speedstar-la-ra.webp"
+      "thumbnail": "assets/user-input-2026-11-30/speedstar-la-ra.webp",
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "--GFLrIsehI"
+        }
+      ],
+      "archiveVideoId": "--GFLrIsehI"
     },
     {
       "showInArchive": true,
@@ -2963,10 +2974,10 @@
       "type": "live",
       "year": "2024",
       "date": "2024-05-30",
-      "title": "Williamsburg Bridge secret rave",
+      "title": "Renegade NYC — Williamsburg Bridge",
       "dek": "Live Moment.",
       "description": "Guest set; full set on YouTube. “DJ set of the year, on the williamsburg bridge. i love my city.”",
-      "image": "https://img.youtube.com/vi/pzMV4IEmhk4/hqdefault.jpg",
+      "image": "assets/video-thumbnails/pzMV4IEmhk4.webp",
       "links": [
         {
           "label": "open project",
@@ -2976,13 +2987,17 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/reel/DKhanrjsWnv/"
+        },
+        {
+          "label": "watch the set",
+          "url": "https://www.youtube.com/watch?v=pzMV4IEmhk4"
         }
       ],
       "tags": [
         "live moment"
       ],
       "project": {
-        "headline": "Williamsburg Bridge secret rave",
+        "headline": "Renegade NYC — Williamsburg Bridge",
         "body": [
           "Guest set; full set on YouTube. “DJ set of the year, on the williamsburg bridge. i love my city.”"
         ],
@@ -2990,6 +3005,10 @@
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/reel/DKhanrjsWnv/"
+          },
+          {
+            "label": "watch the set",
+            "url": "https://www.youtube.com/watch?v=pzMV4IEmhk4"
           }
         ]
       },
@@ -2998,7 +3017,9 @@
           "type": "youtube",
           "id": "pzMV4IEmhk4"
         }
-      ]
+      ],
+      "thumbnail": "assets/video-thumbnails/pzMV4IEmhk4.webp",
+      "archiveVideoId": "pzMV4IEmhk4"
     },
     {
       "showInArchive": true,
@@ -3008,10 +3029,10 @@
       "type": "live",
       "year": "2024",
       "date": "2024-07-30",
-      "title": "Elsewhere headline",
+      "title": "Elsewhere Hall — wev b2b Nick AM",
       "dek": "Live Moment.",
       "description": "wev b2b Nick AM headline set at Elsewhere Hall, Brooklyn NY, September 2024 — the feel everything EP release show.",
-      "image": "https://img.youtube.com/vi/2H2A3zYsvmA/maxresdefault.jpg",
+      "image": "assets/video-thumbnails/2H2A3zYsvmA.webp",
       "links": [
         {
           "label": "open project",
@@ -3032,7 +3053,7 @@
         "live moment"
       ],
       "project": {
-        "headline": "Elsewhere headline",
+        "headline": "Elsewhere Hall — wev b2b Nick AM",
         "body": [
           "wev b2b Nick AM headline set at Elsewhere Hall, Brooklyn NY, September 2024 — the feel everything EP release show.",
           "“have dreamed of headlining this room since moving to brooklyn.”"
@@ -3047,7 +3068,15 @@
             "url": "https://www.youtube.com/watch?v=2H2A3zYsvmA"
           }
         ]
-      }
+      },
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "2H2A3zYsvmA"
+        }
+      ],
+      "thumbnail": "assets/video-thumbnails/2H2A3zYsvmA.webp",
+      "archiveVideoId": "2H2A3zYsvmA"
     },
     {
       "showInArchive": true,
@@ -3056,11 +3085,11 @@
       "id": "first-thelotradio-set-2025-04-21",
       "type": "live",
       "year": "2025",
-      "date": "2025-04-21",
-      "title": "First @thelotradio set",
+      "date": "2025-04-17",
+      "title": "The Lot Radio — 17 April 2025",
       "dek": "Live Moment.",
       "description": "“rinsed some tracks from the EP, japanese CD shop finds, cutty OST tracks.”",
-      "image": "https://img.youtube.com/vi/DZDFlSFrzDM/hqdefault.jpg",
+      "image": "assets/video-thumbnails/DZDFlSFrzDM.webp",
       "links": [
         {
           "label": "open project",
@@ -3070,6 +3099,10 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/p/DIuDZg4RXwc/"
+        },
+        {
+          "label": "watch the set",
+          "url": "https://www.youtube.com/watch?v=DZDFlSFrzDM"
         }
       ],
       "tags": [
@@ -3080,7 +3113,7 @@
         "radio"
       ],
       "project": {
-        "headline": "First @thelotradio set",
+        "headline": "The Lot Radio — 17 April 2025",
         "body": [
           "“rinsed some tracks from the EP, japanese CD shop finds, cutty OST tracks.”"
         ],
@@ -3088,6 +3121,10 @@
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/p/DIuDZg4RXwc/"
+          },
+          {
+            "label": "watch the set",
+            "url": "https://www.youtube.com/watch?v=DZDFlSFrzDM"
           }
         ]
       },
@@ -3096,7 +3133,9 @@
           "type": "youtube",
           "id": "DZDFlSFrzDM"
         }
-      ]
+      ],
+      "thumbnail": "assets/video-thumbnails/DZDFlSFrzDM.webp",
+      "archiveVideoId": "DZDFlSFrzDM"
     },
     {
       "showInArchive": true,
@@ -3161,11 +3200,11 @@
       "id": "speedstar-x-2-2025-09-15",
       "type": "live",
       "year": "2025",
-      "date": "2025-09-15",
+      "date": "2025-09-27",
       "title": "SPEEDSTAR X-2",
       "dek": "Live Moment.",
-      "description": "wev's DJ set at SPEEDSTAR Los Angeles, March 16, 2024. A blend of house, UKG, speed garage, and jungle.",
-      "image": "https://img.youtube.com/vi/--GFLrIsehI/maxresdefault.jpg",
+      "description": "SPEEDSTAR X-2 — PURE.RAVE.DANCE.UTOPIA. Downtown Los Angeles, 27 September 2025.",
+      "image": "assets/video-thumbnails/speedstar-x2.webp",
       "links": [
         {
           "label": "open project",
@@ -3175,10 +3214,6 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/reel/DOokV5vktmo/"
-        },
-        {
-          "label": "watch on youtube",
-          "url": "https://www.youtube.com/watch?v=--GFLrIsehI"
         }
       ],
       "tags": [
@@ -3187,20 +3222,24 @@
       "project": {
         "headline": "SPEEDSTAR X-2",
         "body": [
-          "wev's DJ set at SPEEDSTAR Los Angeles, March 16, 2024. A blend of house, UKG, speed garage, and jungle.",
-          "“PURE.RAVE.DANCE.UTOPIA” sequel w/ @perfectchao + more. 1,459 likes."
+          "SPEEDSTAR X-2 — PURE.RAVE.DANCE.UTOPIA. Downtown Los Angeles, 27 September 2025.",
+          "With perfectchao and more."
         ],
         "links": [
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/reel/DOokV5vktmo/"
-          },
-          {
-            "label": "watch on youtube",
-            "url": "https://www.youtube.com/watch?v=--GFLrIsehI"
           }
         ]
-      }
+      },
+      "thumbnail": "assets/video-thumbnails/speedstar-x2.webp",
+      "blocks": [
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/p/DOokV5vktmo/",
+          "caption": "SPEEDSTAR X-2 — original event announcement"
+        }
+      ]
     },
     {
       "showInArchive": true,
@@ -3209,11 +3248,11 @@
       "id": "ost-release-set-thelotradio-2026-06-02",
       "type": "live",
       "year": "2026",
-      "date": "2026-06-02",
-      "title": "OST release set @ thelotradio",
+      "date": "2026-05-29",
+      "title": "The Lot Radio — OST release set",
       "dek": "Live Moment.",
       "description": "wev's OST album release set at The Lot Radio, Brooklyn NY, May 29, 2026 — a 1-hour mix exploring the confluence of electronic music, video game worlds, and contemporary club culture.",
-      "image": "https://img.youtube.com/vi/1cpPujuAgx4/maxresdefault.jpg",
+      "image": "assets/video-thumbnails/1cpPujuAgx4.webp",
       "links": [
         {
           "label": "open project",
@@ -3244,7 +3283,7 @@
         "release"
       ],
       "project": {
-        "headline": "OST release set @ thelotradio",
+        "headline": "The Lot Radio — OST release set",
         "body": [
           "wev's OST album release set at The Lot Radio, Brooklyn NY, May 29, 2026 — a 1-hour mix exploring the confluence of electronic music, video game worlds, and contemporary club culture.",
           "Full album tracklist w/ guests."
@@ -3267,7 +3306,15 @@
             "url": "https://www.thelotradio.com/shows/special-guests/2026-05-29-1900"
           }
         ]
-      }
+      },
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "1cpPujuAgx4"
+        }
+      ],
+      "thumbnail": "assets/video-thumbnails/1cpPujuAgx4.webp",
+      "archiveVideoId": "1cpPujuAgx4"
     },
     {
       "showInArchive": true,
@@ -3277,7 +3324,7 @@
       "type": "live",
       "year": "2026",
       "date": "2026-07-02",
-      "title": "OST release party @ market.hotel",
+      "title": "OST release party — Market Hotel",
       "dek": "Live Moment.",
       "description": "w/ @nextdimensional + @ossx_nj + secret guests; OST CDs exclusive to the show. “a special one… still buzzing a week later.”",
       "image": "assets/ost-release-party-8.jpg",
@@ -3298,10 +3345,9 @@
         "release"
       ],
       "project": {
-        "headline": "OST release party @ market.hotel",
+        "headline": "OST release party — Market Hotel",
         "body": [
-          "w/ @nextdimensional + @ossx_nj + secret guests; OST CDs exclusive to the show. “a special one… still buzzing a week later.”",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "w/ @nextdimensional + @ossx_nj + secret guests; OST CDs exclusive to the show. “a special one… still buzzing a week later.”"
         ],
         "links": [
           {
@@ -3319,7 +3365,8 @@
         "assets/ost-release-party-6.jpg",
         "assets/ost-release-party-7.jpg"
       ],
-      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAZABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAEDAv/EACQQAAEDAgYCAwAAAAAAAAAAAAEAAhEDIRIiMTJRcTORQYHw/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwC9WqWvLQYKQJLtT7TqvhxEA9hZbIOWPSUrsGXdKEUwQ28fSEKRq4MZJZJ5lJtnHLM/M3Sf5XdrTNP3ASFqWy4jtC0NAhSX/9k="
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAZABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAEDAv/EACQQAAEDAgYCAwAAAAAAAAAAAAEAAhEDIRIiMTJRcTORQYHw/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwC9WqWvLQYKQJLtT7TqvhxEA9hZbIOWPSUrsGXdKEUwQ28fSEKRq4MZJZJ5lJtnHLM/M3Sf5XdrTNP3ASFqWy4jtC0NAhSX/9k=",
+      "sourceTitle": "OST release party @ market.hotel"
     },
     {
       "showInArchive": true,
@@ -3369,7 +3416,7 @@
       "type": "live",
       "year": "2026",
       "date": "2026-08-20",
-      "title": "AnimeNYC official afterparty headliner",
+      "title": "AnimeNYC — official afterparty",
       "dek": "Live Moment.",
       "description": "@slateny. “best anime intro mixes.”",
       "image": "assets/user-input-2026-11-29/animenyc-official-afterparty-headliner-2026-08-20.webp",
@@ -3389,7 +3436,7 @@
         "live moment"
       ],
       "project": {
-        "headline": "AnimeNYC official afterparty headliner",
+        "headline": "AnimeNYC — official afterparty",
         "body": [
           "@slateny. “best anime intro mixes.”"
         ],
@@ -3399,7 +3446,8 @@
             "url": "https://www.instagram.com/p/Da-2lUQjtss/"
           }
         ]
-      }
+      },
+      "sourceTitle": "AnimeNYC official afterparty headliner"
     },
     {
       "showInArchive": true,
@@ -3409,7 +3457,7 @@
       "type": "goods",
       "year": "2021",
       "date": "2021-01-13",
-      "title": "re-mesh reflector oversized tee (w/ @__phylo__)",
+      "title": "re-mesh reflector tee — PHYLO",
       "dek": "Good.",
       "description": "First merch collab.",
       "image": "assets/user-input-2026-11-30/phylo-wev-re-mesh-reflector-print-oversized-t-shirt-1.webp",
@@ -3433,7 +3481,7 @@
         "good"
       ],
       "project": {
-        "headline": "re-mesh reflector oversized tee (w/ @__phylo__)",
+        "headline": "re-mesh reflector tee — PHYLO",
         "body": [
           "First merch collab."
         ],
@@ -3454,7 +3502,8 @@
         "assets/user-input-2026-11-30/phylo-wev-re-mesh-reflector-print-oversized-t-shirt-2.webp",
         "assets/user-input-2026-11-30/phylo-wev-re-mesh-reflector-print-oversized-t-shirt-3.webp"
       ],
-      "thumbnail": "assets/user-input-2026-11-30/phylo-wev-re-mesh-reflector-print-oversized-t-shirt-1.webp"
+      "thumbnail": "assets/user-input-2026-11-30/phylo-wev-re-mesh-reflector-print-oversized-t-shirt-1.webp",
+      "sourceTitle": "re-mesh reflector oversized tee (w/ @__phylo__)"
     },
     {
       "showInArchive": true,
@@ -3464,7 +3513,7 @@
       "type": "goods",
       "year": "2021",
       "date": "2021-02-13",
-      "title": "First vinyl via @__phylo__",
+      "title": "New Decade — PHYLO compilation vinyl",
       "dek": "Good.",
       "description": "“my music now lives on vinyl 🤯”.",
       "image": "assets/user-input-2026-11-30/phylo-compilation-vinyl-n-1-new-decade-0.webp",
@@ -3488,7 +3537,7 @@
         "vinyl"
       ],
       "project": {
-        "headline": "First vinyl via @__phylo__",
+        "headline": "New Decade — PHYLO compilation vinyl",
         "body": [
           "“my music now lives on vinyl 🤯”."
         ],
@@ -3503,7 +3552,8 @@
           }
         ]
       },
-      "thumbnail": "assets/user-input-2026-11-30/phylo-compilation-vinyl-n-1-new-decade-0.webp"
+      "thumbnail": "assets/user-input-2026-11-30/phylo-compilation-vinyl-n-1-new-decade-0.webp",
+      "sourceTitle": "First vinyl via @__phylo__"
     },
     {
       "showInArchive": true,
@@ -3555,7 +3605,7 @@
       "type": "goods",
       "year": "2022",
       "date": "2022-12-09",
-      "title": "watchyaback! tees via @ronindivision",
+      "title": "watchyaback! tees — Ronin Division",
       "dek": "Good.",
       "description": "",
       "image": "assets/user-input-2026-11-29/ronin-0.webp",
@@ -3575,7 +3625,7 @@
         "good"
       ],
       "project": {
-        "headline": "watchyaback! tees via @ronindivision",
+        "headline": "watchyaback! tees — Ronin Division",
         "body": [],
         "links": [
           {
@@ -3600,7 +3650,8 @@
           "poster": "assets/user-input-2026-11-29/watchyaback-tees-via-ronindivision-2022-12-09-poster-5effa972a0.webp"
         }
       ],
-      "thumbnail": "assets/user-input-2026-11-29/ronin-0.webp"
+      "thumbnail": "assets/user-input-2026-11-29/ronin-0.webp",
+      "sourceTitle": "watchyaback! tees via @ronindivision"
     },
     {
       "showInArchive": true,
@@ -3774,8 +3825,7 @@
       "project": {
         "headline": "OST CDs + 7oz OST shirts",
         "body": [
-          "CDs exclusive to 7/2 release party; shirts limited. Designed w/ @n8mandreza.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "CDs exclusive to 7/2 release party; shirts limited. Designed w/ @n8mandreza."
         ],
         "links": [
           {
@@ -3801,7 +3851,7 @@
       "type": "goods",
       "year": "2026",
       "date": "2026-08-03",
-      "title": "OST 12” translucent purple vinyl",
+      "title": "OST — translucent purple 12-inch LP",
       "dek": "Good.",
       "description": "Pre-order on Bandcamp; first 100 at $30 pre-order price.",
       "image": "assets/ost-vinyl-preorder-mockup.jpg",
@@ -3814,6 +3864,10 @@
         {
           "label": "instagram source",
           "url": "https://www.instagram.com/p/DbmCbk4Gksp/"
+        },
+        {
+          "label": "pre-order",
+          "url": "https://shop.wev.world"
         }
       ],
       "tags": [
@@ -3821,19 +3875,52 @@
         "vinyl"
       ],
       "project": {
-        "headline": "OST 12” translucent purple vinyl",
+        "headline": "OST — translucent purple 12-inch LP",
         "body": [
-          "Pre-order on Bandcamp; first 100 at $30 pre-order price.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "Pre-order on Bandcamp; first 100 at $30 pre-order price."
         ],
         "links": [
           {
             "label": "instagram source",
             "url": "https://www.instagram.com/p/DbmCbk4Gksp/"
+          },
+          {
+            "label": "pre-order",
+            "url": "https://shop.wev.world"
           }
         ]
       },
-      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQCA//EAB8QAAICAgMAAwAAAAAAAAAAAAECAAMREgQhMRRRgf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABcRAQEBAQAAAAAAAAAAAAAAAAABESH/2gAMAwEAAhEDEQA/AL79goKtqB71Jbb7airB8qT4R7KeRY1agriSvyWDKzKjY+x3+TUhL3F8REyMvWtgAYZxMfGq2B0yR5kxEujrERIP/9k="
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQCA//EAB8QAAICAgMAAwAAAAAAAAAAAAECAAMREgQhMRRRgf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABcRAQEBAQAAAAAAAAAAAAAAAAABESH/2gAMAwEAAhEDEQA/AL79goKtqB71Jbb7airB8qT4R7KeRY1agriSvyWDKzKjY+x3+TUhL3F8REyMvWtgAYZxMfGq2B0yR5kxEujrERIP/9k=",
+      "relatedEntries": [
+        {
+          "showInArchive": true,
+          "isSelectedWork": false,
+          "showInWorks": false,
+          "id": "goods-system",
+          "type": "goods",
+          "year": "2026",
+          "title": "OST 12\" LP",
+          "dek": "Vinyl pre-order for the OST full-length.",
+          "description": "A physical edition archive entry for the OST 12-inch LP, with pre-order link, product artwork, edition notes, and future stock status.",
+          "image": "assets/ost-12-lp-preorder.jpg",
+          "links": [
+            {
+              "label": "pre-order",
+              "url": "https://shop.wev.world"
+            }
+          ],
+          "tags": [
+            "vinyl",
+            "pre-order",
+            "goods"
+          ],
+          "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQCA//EAB8QAAICAgMAAwAAAAAAAAAAAAECAAMREgQhMRRRgf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABcRAQEBAQAAAAAAAAAAAAAAAAABESH/2gAMAwEAAhEDEQA/AL79goKtqB71Jbb7airB8qT4R7KeRY1agriSvyWDKzKjY+x3+TUhL3F8REyMvWtgAYZxMfGq2B0yR5kxEujrERIP/9k=",
+          "project": {}
+        }
+      ],
+      "gallery": [
+        "assets/ost-12-lp-preorder.jpg"
+      ]
     },
     {
       "showInArchive": true,
@@ -3865,8 +3952,7 @@
       "project": {
         "headline": "The New Order Magazine 025 interview",
         "body": [
-          "w/ @nick.am.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "w/ @nick.am."
         ],
         "links": [
           {
@@ -4104,8 +4190,7 @@
       "project": {
         "headline": "Bomb Rush Cyberfunk (Team Reptile)",
         "body": [
-          "“my first tune in a video game 🥲” — Switch + Steam. 1,416 likes.",
-          "Source-ready archive entry imported from the Release & Moments Archive document. Add final visuals, credits, embeds, and captions through the CMS."
+          "“my first tune in a video game 🥲” — Switch + Steam. 1,416 likes."
         ],
         "links": [
           {
@@ -4186,7 +4271,7 @@
       "title": "Audio-Technica vinyl mix",
       "dek": "Placement.",
       "description": "wev and Nick AM featured in Audio-Technica's Headliner series (Ep 7), recorded at Technica House NY. An interview and storytelling session covering their rise through NYC's music scene.",
-      "image": "https://img.youtube.com/vi/Q6nKsPo9468/maxresdefault.jpg",
+      "image": "assets/video-thumbnails/Q6nKsPo9468.webp",
       "links": [
         {
           "label": "open project",
@@ -4331,7 +4416,7 @@
       "type": "placements",
       "year": "2022",
       "date": "2022-07-05",
-      "title": "‘hero’ for heavn",
+      "title": "Heaven by Marc Jacobs — hero",
       "dek": "Placement.",
       "description": "Heaven by Marc Jacobs’ first online archive sale. Animation by Lord Stingray; music by perfectchao and wev.",
       "image": "assets/user-input-2026-11-29/hero-for-heavn-2024-10-09-highlight-poster-036cf7e318.webp",
@@ -4351,7 +4436,7 @@
         "placement"
       ],
       "project": {
-        "headline": "‘hero’ for heavn",
+        "headline": "Heaven by Marc Jacobs — hero",
         "body": [
           "Heaven by Marc Jacobs’ first online archive sale. Animation by Lord Stingray; music by perfectchao and wev.",
           "Campaign posted July 5, 2022, for the July 7 online archive sale."
@@ -4374,7 +4459,8 @@
           "poster": "assets/user-input-2026-11-29/hero-for-heavn-2024-10-09-highlight-poster-036cf7e318.webp"
         }
       ],
-      "thumbnail": "assets/user-input-2026-11-29/hero-for-heavn-2024-10-09-highlight-poster-036cf7e318.webp"
+      "thumbnail": "assets/user-input-2026-11-29/hero-for-heavn-2024-10-09-highlight-poster-036cf7e318.webp",
+      "sourceTitle": "‘hero’ for heavn"
     },
     {
       "showInArchive": true,
@@ -4574,50 +4660,28 @@
         "assets/ost-listening-party-6.jpg"
       ],
       "thumbnail": "assets/user-input-2026-11-30/tokyo-debut-japan-run-2023-08-29-09-2023.webp"
-    },
-    {
-      "showInArchive": true,
-      "isSelectedWork": false,
-      "showInWorks": false,
-      "id": "goods-system",
-      "type": "goods",
-      "year": "2026",
-      "title": "OST 12\" LP",
-      "dek": "Vinyl pre-order for the OST full-length.",
-      "description": "A physical edition archive entry for the OST 12-inch LP, with pre-order link, product artwork, edition notes, and future stock status.",
-      "image": "assets/ost-12-lp-preorder.jpg",
-      "links": [
-        {
-          "label": "pre-order",
-          "url": "https://shop.wev.world"
-        }
-      ],
-      "tags": [
-        "vinyl",
-        "pre-order",
-        "goods"
-      ],
-      "placeholder": "data:image/jpeg;base64,/9j/2wBDADUlKC8oITUvKy88OTU/UIVXUElJUKN1e2GFwarLyL6qurfV8P//1eL/5re6////////////zv//////////////2wBDATk8PFBGUJ1XV53/3Lrc////////////////////////////////////////////////////////////////////wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQCA//EAB8QAAICAgMAAwAAAAAAAAAAAAECAAMREgQhMRRRgf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABcRAQEBAQAAAAAAAAAAAAAAAAABESH/2gAMAwEAAhEDEQA/AL79goKtqB71Jbb7airB8qT4R7KeRY1agriSvyWDKzKjY+x3+TUhL3F8REyMvWtgAYZxMfGq2B0yR5kxEujrERIP/9k=",
-      "project": {}
     }
   ],
   "videos": [
     {
       "id": "1cpPujuAgx4",
-      "title": "wev OST album release @ The Lot Radio May 2026",
+      "title": "The Lot Radio — OST release set",
       "url": "https://www.youtube.com/watch?v=1cpPujuAgx4&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
       "caption": "from the public YouTube playlist",
       "publishedDate": "2026-07-13",
-      "date": "2026-05",
+      "date": "2026-05-29",
       "year": "2026",
       "dateSource": {
-        "url": "https://www.youtube.com/watch?v=1cpPujuAgx4",
-        "basis": "performance date in video title"
-      }
+        "url": "https://www.thelotradio.com/shows/special-guests/2026-05-29-1900",
+        "basis": "The Lot Radio show listing"
+      },
+      "sourceTitle": "wev OST album release @ The Lot Radio May 2026",
+      "thumbnail": "assets/video-thumbnails/1cpPujuAgx4.webp",
+      "archiveItemId": "ost-release-set-thelotradio-2026-06-02"
     },
     {
       "id": "_NAxAdTfZGE",
-      "title": "TIJOLO BUS @ WEV",
+      "title": "Tijolo Bus — wev",
       "url": "https://www.youtube.com/watch?v=_NAxAdTfZGE",
       "caption": "",
       "publishedDate": "2026-10-06",
@@ -4626,11 +4690,13 @@
       "dateSource": {
         "url": "https://www.youtube.com/watch?v=_NAxAdTfZGE",
         "basis": "YouTube publication date"
-      }
+      },
+      "sourceTitle": "TIJOLO BUS @ WEV",
+      "thumbnail": "assets/video-thumbnails/_NAxAdTfZGE.webp"
     },
     {
       "id": "pzMV4IEmhk4",
-      "title": "ENERGETIC HOUSE & UKG || NYC BRIDGE TAKEOVER || @worldwidewev || 4K",
+      "title": "Renegade NYC — Williamsburg Bridge",
       "url": "https://www.youtube.com/watch?v=pzMV4IEmhk4&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
       "caption": "from the public YouTube playlist",
       "publishedDate": "2025-06-04",
@@ -4639,11 +4705,14 @@
       "dateSource": {
         "url": "https://www.youtube.com/watch?v=pzMV4IEmhk4",
         "basis": "YouTube publication date"
-      }
+      },
+      "sourceTitle": "ENERGETIC HOUSE & UKG || NYC BRIDGE TAKEOVER || @worldwidewev || 4K",
+      "thumbnail": "assets/video-thumbnails/pzMV4IEmhk4.webp",
+      "archiveItemId": "williamsburg-bridge-secret-rave-2024-05-30"
     },
     {
       "id": "jxgpqFETDSY",
-      "title": "wev (USA, New York) l SCR Guestmix l SCR",
+      "title": "Seoul Community Radio — guest mix",
       "url": "https://www.youtube.com/watch?v=jxgpqFETDSY&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
       "caption": "from the public YouTube playlist",
       "publishedDate": "2025-07-10",
@@ -4652,11 +4721,13 @@
       "dateSource": {
         "url": "https://www.youtube.com/watch?v=jxgpqFETDSY",
         "basis": "YouTube publication date"
-      }
+      },
+      "sourceTitle": "wev (USA, New York) l SCR Guestmix l SCR",
+      "thumbnail": "assets/video-thumbnails/jxgpqFETDSY.webp"
     },
     {
       "id": "DZDFlSFrzDM",
-      "title": "wev @TheLotRadio 04-17-2025",
+      "title": "The Lot Radio — 17 April 2025",
       "url": "https://www.youtube.com/watch?v=DZDFlSFrzDM&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
       "caption": "from the public YouTube playlist",
       "publishedDate": "2025-04-18",
@@ -4665,11 +4736,14 @@
       "dateSource": {
         "url": "https://www.youtube.com/watch?v=DZDFlSFrzDM",
         "basis": "performance date in video title"
-      }
+      },
+      "sourceTitle": "wev @TheLotRadio 04-17-2025",
+      "thumbnail": "assets/video-thumbnails/DZDFlSFrzDM.webp",
+      "archiveItemId": "first-thelotradio-set-2025-04-21"
     },
     {
       "id": "UajrfXY1qvI",
-      "title": "UNDER THE DISCO BALL 050 FT WEV",
+      "title": "Under the Disco Ball 050",
       "url": "https://www.youtube.com/watch?v=UajrfXY1qvI&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
       "caption": "from the public YouTube playlist",
       "publishedDate": "2025-08-25",
@@ -4678,11 +4752,13 @@
       "dateSource": {
         "url": "https://www.youtube.com/watch?v=UajrfXY1qvI",
         "basis": "YouTube publication date"
-      }
+      },
+      "sourceTitle": "UNDER THE DISCO BALL 050 FT WEV",
+      "thumbnail": "assets/video-thumbnails/UajrfXY1qvI.webp"
     },
     {
       "id": "Yna9bhU6qJk",
-      "title": "Third Floor Sounds Volume 5 | wev | Acid House, UK Garage, Dance Music",
+      "title": "Third Floor Sounds — Volume 5",
       "url": "https://www.youtube.com/watch?v=Yna9bhU6qJk&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
       "caption": "from the public YouTube playlist",
       "publishedDate": "2024-08-08",
@@ -4691,11 +4767,13 @@
       "dateSource": {
         "url": "https://www.youtube.com/watch?v=Yna9bhU6qJk",
         "basis": "YouTube publication date"
-      }
+      },
+      "sourceTitle": "Third Floor Sounds Volume 5 | wev | Acid House, UK Garage, Dance Music",
+      "thumbnail": "assets/video-thumbnails/Yna9bhU6qJk.webp"
     },
     {
       "id": "kvpCX2ET4fY",
-      "title": "Swami Sound b2b wev House, UKG, Jungle, Trance, Techno DJ Set | Renegade NYC",
+      "title": "Renegade NYC — Swami Sound b2b wev",
       "url": "https://www.youtube.com/watch?v=kvpCX2ET4fY&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
       "caption": "from the public YouTube playlist",
       "publishedDate": "2024-02-13",
@@ -4704,11 +4782,13 @@
       "dateSource": {
         "url": "https://www.youtube.com/watch?v=kvpCX2ET4fY",
         "basis": "YouTube publication date"
-      }
+      },
+      "sourceTitle": "Swami Sound b2b wev House, UKG, Jungle, Trance, Techno DJ Set | Renegade NYC",
+      "thumbnail": "assets/video-thumbnails/kvpCX2ET4fY.webp"
     },
     {
       "id": "_Mln2zZr8v0",
-      "title": "wev @ TOHA Radio 03.07.2025",
+      "title": "TOHA Radio — 3 July 2025",
       "url": "https://www.youtube.com/watch?v=_Mln2zZr8v0&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
       "caption": "from the public YouTube playlist",
       "publishedDate": "2025-08-05",
@@ -4717,11 +4797,13 @@
       "dateSource": {
         "url": "https://www.youtube.com/watch?v=_Mln2zZr8v0",
         "basis": "performance date in video title"
-      }
+      },
+      "sourceTitle": "wev @ TOHA Radio 03.07.2025",
+      "thumbnail": "assets/video-thumbnails/_Mln2zZr8v0.webp"
     },
     {
       "id": "NByfv4OUoPU",
-      "title": "wev | Ice Cream Social by Sundae Sauuce",
+      "title": "Ice Cream Social — Sundae Sauuce",
       "url": "https://www.youtube.com/watch?v=NByfv4OUoPU&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
       "caption": "from the public YouTube playlist",
       "publishedDate": "2022-12-07",
@@ -4730,11 +4812,13 @@
       "dateSource": {
         "url": "https://www.youtube.com/watch?v=NByfv4OUoPU",
         "basis": "YouTube publication date"
-      }
+      },
+      "sourceTitle": "wev | Ice Cream Social by Sundae Sauuce",
+      "thumbnail": "assets/video-thumbnails/NByfv4OUoPU.webp"
     },
     {
       "id": "--GFLrIsehI",
-      "title": "wev DJ set @ SPEEDSTAR Los Angeles 3.16.24 | House, UKG, Speed Garage, Jungle Mix 2024",
+      "title": "SPEED.STAR — Fountain LA",
       "url": "https://www.youtube.com/watch?v=--GFLrIsehI&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
       "caption": "from the public YouTube playlist",
       "publishedDate": "2024-04-25",
@@ -4743,11 +4827,14 @@
       "dateSource": {
         "url": "https://www.youtube.com/watch?v=--GFLrIsehI",
         "basis": "performance date in video title"
-      }
+      },
+      "sourceTitle": "wev DJ set @ SPEEDSTAR Los Angeles 3.16.24 | House, UKG, Speed Garage, Jungle Mix 2024",
+      "thumbnail": "assets/video-thumbnails/--GFLrIsehI.webp",
+      "archiveItemId": "first-la-headline-fountain-la-2024-03-16"
     },
     {
       "id": "Dcf7quokJsY",
-      "title": "groovy deep house vinyl mix by wev | Technica House, NYC [4K]",
+      "title": "Technica House — vinyl mix",
       "url": "https://www.youtube.com/watch?v=Dcf7quokJsY&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
       "caption": "from the public YouTube playlist",
       "publishedDate": "2024-04-29",
@@ -4756,11 +4843,13 @@
       "dateSource": {
         "url": "https://www.youtube.com/watch?v=Dcf7quokJsY",
         "basis": "YouTube publication date"
-      }
+      },
+      "sourceTitle": "groovy deep house vinyl mix by wev | Technica House, NYC [4K]",
+      "thumbnail": "assets/video-thumbnails/Dcf7quokJsY.webp"
     },
     {
       "id": "C_gN9Es9KPI",
-      "title": "wev | Garage & Vocal House 2023 Mix @lucidradionyc",
+      "title": "Lucid Radio — garage & vocal house mix",
       "url": "https://www.youtube.com/watch?v=C_gN9Es9KPI&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
       "caption": "from the public YouTube playlist",
       "publishedDate": "2023-06-11",
@@ -4769,11 +4858,13 @@
       "dateSource": {
         "url": "https://www.youtube.com/watch?v=C_gN9Es9KPI",
         "basis": "YouTube publication date"
-      }
+      },
+      "sourceTitle": "wev | Garage & Vocal House 2023 Mix @lucidradionyc",
+      "thumbnail": "assets/video-thumbnails/C_gN9Es9KPI.webp"
     },
     {
       "id": "2H2A3zYsvmA",
-      "title": "wev b2b Nick AM | Elsewhere Hall: Brooklyn, NY",
+      "title": "Elsewhere Hall — wev b2b Nick AM",
       "url": "https://www.youtube.com/watch?v=2H2A3zYsvmA&list=PLll0g51V72motiodQbSB8hIncvZBBSSZ3",
       "caption": "from the public YouTube playlist",
       "publishedDate": "2024-09-09",
@@ -4782,7 +4873,10 @@
       "dateSource": {
         "url": "https://www.youtube.com/watch?v=2H2A3zYsvmA",
         "basis": "YouTube publication date"
-      }
+      },
+      "sourceTitle": "wev b2b Nick AM | Elsewhere Hall: Brooklyn, NY",
+      "thumbnail": "assets/video-thumbnails/2H2A3zYsvmA.webp",
+      "archiveItemId": "elsewhere-headline-2024-07-30"
     }
   ],
   "dates": [

@@ -79,17 +79,21 @@ function render() {
 
 function mergeArchiveItems(selectedWorks, items, videos = []) {
   const seen = new Set();
-  const videoItems = videos.map((video, index) => ({
+  const videoItems = videos.filter((video) => !items.some((item) => item.id === video.archiveItemId && item.showInArchive !== false)).map((video, index) => ({
     id: `video-${video.id}`,
     type: "video",
     year: video.year || String(video.date || video.publishedDate || "").slice(0, 4) || "video",
     date: video.date || video.publishedDate,
     title: video.title,
+    thumbnail: video.thumbnail,
     dek: video.caption,
     description: "Selected public video embed.",
     links: [{ label: "youtube", url: video.url }],
     tags: ["video", "youtube"],
     video,
+    image: video.thumbnail,
+    blocks: [{ type: "youtube", id: video.id }],
+    project: { headline: video.title, body: [], links: [{ label: "watch on YouTube", url: video.url }] },
     sortIndex: index
   }));
   return [...selectedWorks, ...items, ...videoItems].filter((item) => item.showInArchive !== false).filter((item) => {
@@ -209,7 +213,7 @@ function renderFilters(filters) {
 
 function renderItems(items) {
   if (!els.archiveList) return;
-  const visible = state.filter === "all" ? items : items.filter((item) => item.type === state.filter);
+  const visible = state.filter === "all" ? items : items.filter((item) => item.type === state.filter || (state.filter === "video" && item.archiveVideoId));
   if (state.view === "grid") {
     els.archiveList.classList.add("grid-mode");
     els.archiveList.replaceChildren(...visible.map(renderGridItem));
@@ -226,7 +230,7 @@ function renderGridItem(item) {
   card.dataset.type = item.type;
   const media = getPrimaryMedia(item);
   const youtubeId = item.video?.id || (item.blocks?.[0]?.type === "youtube" ? item.blocks[0].id : null);
-  const src = item.thumbnail || media?.poster || (youtubeId ? `https://img.youtube.com/vi/${youtubeId}/hqdefault.jpg` : null) || (media?.kind !== "video" ? media?.src : null) || item.image || "assets/placeholder-release.svg";
+  const src = item.thumbnail || media?.poster || (youtubeId ? `https://img.youtube.com/vi/${youtubeId}/maxresdefault.jpg` : null) || (media?.kind !== "video" ? media?.src : null) || item.image || "assets/placeholder-release.svg";
   const ph = item.placeholder ? ` style="--ph:url(${item.placeholder})"` : "";
   card.innerHTML = `
     <div class="img-wrap"${ph}>
@@ -429,7 +433,7 @@ function renderProjectMedia(item) {
   const firstBlock = Array.isArray(item.blocks) && item.blocks[0];
   if (firstBlock?.type === "instagram") return renderInstagramEmbed(firstBlock);
   if (firstBlock?.type === "youtube") {
-    const thumbUrl = `https://img.youtube.com/vi/${escapeAttribute(firstBlock.id)}/hqdefault.jpg`;
+    const thumbUrl = escapeAttribute(item.thumbnail || item.image || `https://img.youtube.com/vi/${firstBlock.id}/maxresdefault.jpg`);
     return `<div class="yt-embed yt-hero" style="background-image:url(${thumbUrl});background-size:cover;background-position:center"><iframe src="https://www.youtube.com/embed/${escapeAttribute(firstBlock.id)}" title="${escapeAttribute(item.title)}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`;
   }
   const media = getPrimaryMedia(item);
